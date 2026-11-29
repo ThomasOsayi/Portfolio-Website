@@ -1189,21 +1189,101 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-11-27"
+    },
+    "https://thomasosayi.com/blog/restaurant-menu-on-website-without-pdf": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/website-for-a-side-business": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/squarespace-vs-shopify-for-small-store": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/github-actions-failing-after-ai-changes": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/nextjs-server-actions-not-working": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/expo-eas-build-failed": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/netlify-vs-vercel": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/feature-flags-for-saas-mvp": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/sso-saml-for-b2b-saas": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/stripe-usage-based-billing": {
+      "requested": [
+        "2026-11-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/prisma-vs-drizzle": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
+    },
+    "https://thomasosayi.com/blog/retool-vs-custom-admin-dashboard": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-11-29"
     }
   },
   "report": {
-    "date": "2026-11-26",
+    "date": "2026-11-29",
     "indexed": 177,
     "not_indexed": 20,
     "reasons": {
+      "Not found (404)": 1,
       "Crawled - currently not indexed": 18,
-      "Discovered - currently not indexed": 1,
-      "Not found (404)": 1
-    },
-    "note": "Pages report data lags (sitemap last read 11/22); URL Inspection shows several report-listed not-indexed pages are now indexed"
+      "Discovered - currently not indexed": 1
+    }
   },
   "quota_exceeded": [
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-11-29"
   ]
 }
