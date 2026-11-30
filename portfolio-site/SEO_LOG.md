@@ -446,3 +446,47 @@ Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallow
 Verify: tsc, eslint, next build pass; check.mjs ok on all 5 new files and both optimized posts; no duplicate slugs; no dashes.
 
 Expansion progress: 51/300
+
+## 2026-11-30 (Monday)
+
+Search Console (last 28 days, data through 11-28)
+- Clicks 5 (prev 4), impressions 10.5K (prev 7.11K), CTR 0% (rounded), avg position 16.4 (prev 13.0; dilution from many new pages at low positions). 341 queries (prev 253), 150 pages.
+- Clicks: firebase-security-rules-checklist 1 (first click, after the 11-27 retitle; 7,508 imp; "firebase best practices" 7,056 imp, pos 8.5), toast-vs-squarespace-vs-custom-restaurant-website 1 (38 imp), export-bolt-project-to-github 1 (27), saas-onboarding-flow 1 (22), homepage 1.
+- Other pages: how-much-does-a-saas-mvp-cost 515 (MVP cost cluster still pos 35 to 70), stripe-test-mode-to-live-mode-checklist 346 ("stripe live mode" pos 8.2, "stripe test mode" pos 39.5), website-maintenance-cost-small-business 126, firestore-missing-or-insufficient-permissions 120 ("missing or insufficient permissions" pos 9.5), how-to-get-your-business-mentioned-in-ai-search 104.
+- Near page one: "custom booking site" pos 18.5, "hipaa compliant contact form" pos 16.0, "quote request form" pos 14.1, "stripe webhook retry" pos 13.7. Friday 12-04 optimization candidates: firestore-missing-or-insufficient-permissions (pos 9.5, 0 clicks) and stripe-test-mode-to-live-mode-checklist ("stripe test mode" pos 39.5).
+- Generative AI report: totals mirror web search again (5 clicks, 10.5K imp, pos 16.4); no separate AI Overview/AI Mode figure this run (11-27 showed 128).
+- Sitemaps: /sitemap.xml Success, last read Nov 30, 238 discovered. No resubmit.
+- Page indexing: 219 indexed (prev 177), 13 not indexed: 12 Crawled - currently not indexed, 0 Discovered, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website, so AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed fell from 19 to 12 while 17 pages were published 11-27. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-11-30)
+- /blog/godaddy-website-builder-vs-custom-website (1,816 words, websites) "GoDaddy website builder vs custom website", comparison; GoDaddy Airo plans (Free, Starter $9.99/mo annual, Professional $24.99, Ultimate $99.99)
+- /blog/should-i-put-prices-on-my-website (1,775, websites) "should I put prices on my website"; CA SB 478 hidden fees (not legal advice)
+- /blog/what-happens-if-my-domain-expires (1,784, websites) ICANN ERRP (30-day RGP, DNS off last 8 days), registrar renewal grace 1 to 45 days
+- /blog/website-for-a-new-restaurant-before-opening (1,801, websites) "restaurant website before opening"; GBP opening date (up to 1 year ahead, visible 90 days before); New York Nook figures
+- /blog/lovable-vs-replit (2,197, fix) comparison; Lovable Pro $25, Replit Core $20 ($18 annual), Replit zip download / Git
+- /blog/contact-form-not-sending-email (2,150, fix) Resend test sender 403, SendGrid 60222, Google/Yahoo sender rules
+- /blog/supabase-infinite-recursion-policy (1,786, fix) "infinite recursion detected in policy for relation"
+- /blog/vite-build-fails-on-vercel (1,893, fix) Vercel Node 26.x default, 24.x, 22.x; VITE_ prefix
+- /blog/postgres-vs-mongodb-for-saas (2,023, saas) comparison; Atlas M0/Flex/M10, Supabase Pro $25, Neon Launch
+- /blog/inngest-vs-trigger-dev (1,830, saas) comparison; Inngest Free 50k exec, Pro from $99; Trigger.dev Free/Hobby $10/Pro $50
+- /blog/soft-delete-vs-hard-delete (1,862, saas) comparison; GDPR Art. 17, CCPA 45 days (not legal advice)
+- /blog/stripe-customer-portal (1,827, saas) Stripe portal config, sessions, flows
+- /blog/saas-email-notifications (1,811, saas) CAN-SPAM (10 business days opt-out), Knock and Novu pricing
+- /websites-for/optometrists (guide 1,330, 6 FAQs) FTC Contact Lens and Eyeglass Rules, HHS BAA; not legal advice; no claim of building for the industry
+- /websites-for/music-schools (guide 1,164, 6 FAQs) COPPA basics; distinct from tutoring-and-education
+- /fix/hostinger-horizons (guide 1,176) Horizons merged into Hostinger AI Builder (announced 2026-08-18); export zip limits
+- /fix/rocket (guide 1,140) Rocket.new; substituted for Mocha, which shut down 2026-08-01 (docs.getmocha.com)
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 5 comparisons), 2 industry, 2 fix pages.
+
+Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible about 2026-12-17).
+Optimization pass: Monday, skipped. AI visibility: Monday, skipped (Wednesday 12-02 runs panel A with dashboard rows).
+Verify: tsc, eslint, next build pass; check.mjs ok on all 5 new files; no duplicate slugs; no dashes; all image paths exist.
+Mention action suggested to Thomas: answer the Supabase GitHub discussion #32579 (github.com/orgs/supabase/discussions/32579, "Infinite Recursion Detected in Policy for Relation profiles") as himself with the security definer function fix, linking /blog/supabase-infinite-recursion-policy.
+
+### Topic backlog additions
+Wed 2026-12-02 (remaining from the 12-02 list): ai-app-security-audit-checklist (check overlap with review-ai-generated-code-checklist), supabase-realtime-not-working, upstash-vs-redis-cloud (verify demand), wix-vs-custom-website-cost (check overlap with nextjs-vs-webflow-vs-wix), website-accessibility-lawsuit-risk (check overlap). New ideas: google-sites-vs-custom-website (comparison), saas-trial-to-paid-conversion-emails, supabase-vs-firebase-storage-costs?, senior-living (industry), lovable-cloud vs own Supabase (check overlap with /fix/lovable).
+
+Expansion progress: 68/300
