@@ -1289,17 +1289,64 @@
       "requested": [],
       "status": "unknown",
       "checked": "2026-11-30"
+    },
+    "https://thomasosayi.com/blog/contact-form-not-sending-email": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/godaddy-website-builder-vs-custom-website": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/inngest-vs-trigger-dev": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/lovable-vs-replit": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/postgres-vs-mongodb-for-saas": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/saas-email-notifications": {
+      "requested": [
+        "2026-12-01"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
+    },
+    "https://thomasosayi.com/blog/soft-delete-vs-hard-delete": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-01"
     }
   },
   "report": {
+    "date": "2026-12-01",
     "indexed": 219,
     "not_indexed": 13,
     "reasons": {
       "Not found (404)": 1,
       "Crawled - currently not indexed": 12,
       "Discovered - currently not indexed": 0
-    },
-    "date": "2026-11-30"
+    }
   },
   "quota_exceeded": [
     "2026-11-24",
