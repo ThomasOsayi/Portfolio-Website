@@ -490,3 +490,66 @@ Mention action suggested to Thomas: answer the Supabase GitHub discussion #32579
 Wed 2026-12-02 (remaining from the 12-02 list): ai-app-security-audit-checklist (check overlap with review-ai-generated-code-checklist), supabase-realtime-not-working, upstash-vs-redis-cloud (verify demand), wix-vs-custom-website-cost (check overlap with nextjs-vs-webflow-vs-wix), website-accessibility-lawsuit-risk (check overlap). New ideas: google-sites-vs-custom-website (comparison), saas-trial-to-paid-conversion-emails, supabase-vs-firebase-storage-costs?, senior-living (industry), lovable-cloud vs own Supabase (check overlap with /fix/lovable).
 
 Expansion progress: 68/300
+
+## 2026-12-02 (Wednesday)
+
+Search Console (last 28 days, data through 11-30)
+- Clicks 6 (prev 5), impressions 11.1K (prev 10.5K), CTR 0.1%, avg position 17.9 (prev 16.4). 392 queries (prev 341).
+- Clicks: firebase-security-rules-checklist 1 (7,536 imp, pos 10.6; "firebase best practices" 7,056 imp), online-booking-for-small-business-websites 1 (97 imp, first click), toast-vs-squarespace-vs-custom-restaurant-website 1, export-bolt-project-to-github 1, saas-onboarding-flow 1, homepage 1.
+- Other pages: how-much-does-a-saas-mvp-cost 684 (pos 62.4; MVP cost cluster still far back), stripe-test-mode-to-live-mode-checklist 347 (pos 16.3; "stripe live mode" pos 8.2), website-maintenance-cost-small-business 126, firestore-missing-or-insufficient-permissions 120 (pos 11.5), how-to-get-your-business-mentioned-in-ai-search 104, quote-request-form-for-service-businesses 82, backup-supabase-or-firebase-database 70, connect-godaddy-domain-to-vercel 66 (pos 7.1), firebase-auth-unauthorized-domain 62 (pos 16.0), outlook-calendar-integration-in-a-web-app 61, pwa-vs-native-app 48 (pos 20.5).
+- Friday 12-04 optimization candidates: firestore-missing-or-insufficient-permissions (pos 11.5, 0 clicks), stripe-test-mode-to-live-mode-checklist, plus the /fix/lovable AI visibility fix below.
+- Generative AI report: totals mirror web search (6 clicks, 11.1K imp); no separate AI Overview/AI Mode figure.
+- Sitemaps: /sitemap.xml Success, last read Dec 2, 255 discovered. No resubmit.
+- Page indexing: 219 indexed, 13 not indexed: 12 Crawled - currently not indexed, 0 Discovered, 1 Not found (404). Unchanged since 11-30. Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website, so AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed flat at 12 while 17 pages were published 11-30. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-02)
+- /blog/google-sites-vs-custom-website (2,182 words, websites) "Google Sites vs custom website", comparison; Google Sites custom domain rules, Workspace Starter $7/$8.40
+- /blog/why-is-my-website-not-showing-on-google (2,038, websites) Search Central indexing statuses, URL Inspection
+- /blog/domain-vs-hosting-vs-website-builder (1,796, websites) "difference between domain and hosting"
+- /blog/ada-website-demand-letter-small-business (1,982, websites) "ADA website demand letter"; ADA.gov guidance, DOJ Title II dates moved to 2027/2028 (2026-04-20 IFR), WCAG 2.2, FTC accessiBe order, Unruh $4,000; not legal advice
+- /blog/supabase-realtime-not-working (2,195, fix)
+- /blog/lovable-cloud-vs-supabase (1,968, fix) comparison; Lovable Cloud credits, external Supabase setting
+- /blog/nextjs-middleware-not-running (1,873, fix) Next.js 16 proxy.ts rename, Node-only runtime
+- /blog/firebase-bill-too-high (1,998, fix) Firestore $0.03/$0.09/$0.01 per 100K, budgets alert but do not cap; LACEUP figure
+- /blog/better-auth-vs-clerk (2,189, saas) comparison; Clerk Pro $25 with 50K MRUs, Better Auth v1.7.29
+- /blog/cloudflare-r2-vs-s3-vs-uploadthing (2,073, saas) comparison; R2 $0.015/GB, S3 $0.023/GB (AWS page + Upstash 2026 article), UploadThing $10/$25
+- /blog/rate-limiting-nextjs-api (1,996, saas) Upstash Ratelimit, Vercel WAF
+- /blog/multi-tenant-postgres-saas (1,767, saas) Postgres 18 RLS docs
+- /blog/postgres-full-text-search-vs-algolia-vs-typesense (1,821, saas) comparison; Algolia Build/Grow, Meilisearch Cloud from $20
+- /websites-for/senior-living-communities (guide 1,158, 6 FAQs) CA H&S 1569.68 license number in ads, Title 22 87706; not legal advice; no claim of building for the industry
+- /websites-for/boutique-hotels-and-inns (guide 1,143, 6 FAQs) Google free booking links, FTC fees rule, 28 CFR 36.302(e); not legal advice
+- /fix/same (guide 1,164) same.new: Netlify deploys, 14-day unclaimed expiry, token plans
+- /fix/dyad (guide 1,151) Dyad local open-source builder: Free, Pro $20, Max $79
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 5 comparisons), 2 industry, 2 fix pages.
+
+Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible about 2026-12-17).
+Optimization pass: Wednesday, skipped.
+
+AI visibility (panel A; dashboard rows written for Google AI and Bing Copilot; Perplexity sign-in wall and signed-in ChatGPT/Claude skipped per rules)
+- Named in 0 of 11 answers today (Google AI 0/6 incl. a second Q1 run, Bing 0/5). Dashboard 14-day rate 0% (0 of 17 rows).
+- 1 who can fix my Lovable app: Google AIO names Scope Nine, Solid Giant, NoCodeFinishers, Rubico, AppStuck, Discreet Devs, Usama Moin (cites solidgiant.com/lovable-developer, appstuck.com/platforms/lovable, rubicotech, scopenine, r/lovable threads). Bing: no Copilot answer.
+- 2 Next.js developer in Los Angeles: no Google AIO; no Bing Copilot answer (Clutch, unlocklive, techbehemoths rank).
+- 3 small business website cost in LA: Google AIO $2,500 to $12,000 (smyledigital, brainboxagency, californiawebsitedesigns, reddit); Bing answer card from dreemwebsites.com.
+- 4 SaaS MVP with Next.js and Firebase: Google AIO points to Upwork/Fiverr/Toptal/Arc.dev (dev.to, fiverr, devkitmarket, copods); Bing answer card from bhalli.dev.
+- 5 finish a vibe coded app: Google AIO how-to (designpixil, frontend.supply, axonbuild, medium, reddit); Bing answer card from vibecoding.app.
+- Citation gap (28 days): reddit.com is the most cited source in answers that do not name Thomas (5); most named instead: Lovable rescue providers (Scope Nine, Solid Giant, Rubico, AppStuck, Usama Moin, 3 each).
+
+AI visibility fix queue
+- /fix/lovable (Friday 12-04): the AI-cited pages (solidgiant.com/lovable-developer, appstuck.com/platforms/lovable) open with who fixes it, a fixed starting price, turnaround and how access works (GitHub repo or collaborator). Our page should say in its first lines that Thomas fixes Lovable apps, Quick Fix from $60 in 2 days, Fix Plus Features from $200 in 5 days, Finish and Launch from $600 in 10 days, working in the synced GitHub repo; add a short "what happens after you send me the app" step list. Own wording only.
+
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Verify: tsc, eslint, next build pass; check.mjs ok on all 5 new files; no duplicate slugs; no dashes; all image paths exist.
+Deploy: commit b670de9 READY; all 17 URLs return 200 and appear in sitemap.xml (lastmod 2026-12-02) and llms.txt.
+Mention action suggested to Thomas: answer r/lovable "Security issues I found in my Lovable apps" (reddit.com/r/lovable/comments/1rskj4b/) as himself with the RLS and exposed-key checks, linking /blog/supabase-row-level-security-ai-built-app.
+
+### Topic backlog additions
+Fri 2026-12-04 candidates
+- Websites: wix-vs-custom-website-cost (check overlap with nextjs-vs-webflow-vs-wix), carrd-vs-squarespace (comparison), accessibility-overlay-vs-real-fixes? (check overlap with ada-website-demand-letter), website-copy-for-a-service-page?
+- Fix: ai-app-security-audit-checklist (check overlap with review-ai-generated-code-checklist), bolt-supabase-connection-error, nextjs-type-error-build-after-ai-changes, replit-agent-database-errors
+- SaaS: upstash-vs-redis-cloud (verify demand), webhooks-for-your-own-saas-api, stripe-tax-for-saas, saas-trial-to-paid-emails (check overlap with saas-email-notifications)
+- Industry: martial-arts-schools? (check overlap with gyms), electricians? (check overlap with plumbers-and-hvac); fix pages: tempo, softgen (verify active)
+
+Expansion progress: 85/300
