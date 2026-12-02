@@ -11,6 +11,8 @@ import { industriesGenF } from './gen/industries-f';
 import { toolFixesGen4 } from './gen/tools-gen-4';
 import { industriesGenG } from './gen/industries-g';
 import { toolFixesGen5 } from './gen/tools-gen-5';
+import { industriesGenH } from './gen/industries-h';
+import { toolFixesGen6 } from './gen/tools-gen-6';
 import { moreIndustries } from './industries-more';
 import { industriesBatch2 } from './industries-batch2';
 import { moreToolFixes } from './tools-more';
@@ -214,7 +216,7 @@ const baseIndustries: Industry[] = [
   },
 ];
 
-export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG];
+export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH];
 
 export interface ToolFix {
   slug: string;
@@ -384,6 +386,6 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
 ];
 
 export const industryBySlug = (s: string) => industries.find((x) => x.slug === s);
-export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5];
+export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6];
 
 export const toolBySlug = (s: string) => toolFixes.find((x) => x.slug === s);
