@@ -1188,7 +1188,7 @@
     "https://thomasosayi.com/blog/website-terms-and-conditions-small-business": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-11-27"
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/blog/restaurant-menu-on-website-without-pdf": {
       "requested": [
@@ -1263,32 +1263,32 @@
     "https://thomasosayi.com/blog/prisma-vs-drizzle": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-11-29"
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/blog/retool-vs-custom-admin-dashboard": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-11-29"
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/websites-for/breweries-and-wineries": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-11-30"
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/websites-for/funeral-homes": {
       "requested": [],
-      "status": "unknown",
-      "checked": "2026-11-30"
+      "status": "not_indexed",
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/fix/antigravity": {
       "requested": [],
-      "status": "unknown",
-      "checked": "2026-11-30"
+      "status": "not_indexed",
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/fix/manus": {
       "requested": [],
-      "status": "unknown",
-      "checked": "2026-11-30"
+      "status": "indexed",
+      "checked": "2026-12-02"
     },
     "https://thomasosayi.com/blog/contact-form-not-sending-email": {
       "requested": [
@@ -1335,11 +1335,77 @@
     "https://thomasosayi.com/blog/soft-delete-vs-hard-delete": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/what-happens-if-my-domain-expires": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/website-for-a-new-restaurant-before-opening": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/supabase-infinite-recursion-policy": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/vite-build-fails-on-vercel": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/stripe-customer-portal": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/websites-for/optometrists": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/websites-for/music-schools": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/fix/hostinger-horizons": {
+      "requested": [
+        "2026-12-02"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/should-i-put-prices-on-my-website": {
+      "requested": [],
+      "status": "indexed",
+      "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/fix/rocket": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-02"
     }
   },
   "report": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "indexed": 219,
     "not_indexed": 13,
     "reasons": {
