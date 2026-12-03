@@ -1402,21 +1402,127 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-02"
+    },
+    "https://thomasosayi.com/blog/google-sites-vs-custom-website": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/why-is-my-website-not-showing-on-google": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/domain-vs-hosting-vs-website-builder": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/ada-website-demand-letter-small-business": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/supabase-realtime-not-working": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/lovable-cloud-vs-supabase": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/nextjs-middleware-not-running": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/firebase-bill-too-high": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/better-auth-vs-clerk": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/cloudflare-r2-vs-s3-vs-uploadthing": {
+      "requested": [
+        "2026-12-03"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/rate-limiting-nextjs-api": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/multi-tenant-postgres-saas": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/postgres-full-text-search-vs-algolia-vs-typesense": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/websites-for/senior-living-communities": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/websites-for/boutique-hotels-and-inns": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/fix/same": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/fix/dyad": {
+      "requested": [],
+      "status": "unknown",
+      "checked": "2026-12-03"
     }
   },
   "report": {
-    "date": "2026-12-02",
-    "indexed": 219,
-    "not_indexed": 13,
+    "date": "2026-12-03",
+    "indexed": 235,
+    "not_indexed": 21,
     "reasons": {
       "Not found (404)": 1,
-      "Crawled - currently not indexed": 12,
-      "Discovered - currently not indexed": 0
+      "Crawled - currently not indexed": 13,
+      "Discovered - currently not indexed": 7
     }
   },
   "quota_exceeded": [
     "2026-11-24",
     "2026-11-25",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-03"
   ]
 }
