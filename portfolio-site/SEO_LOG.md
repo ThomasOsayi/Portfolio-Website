@@ -553,3 +553,54 @@ Fri 2026-12-04 candidates
 - Industry: martial-arts-schools? (check overlap with gyms), electricians? (check overlap with plumbers-and-hvac); fix pages: tempo, softgen (verify active)
 
 Expansion progress: 85/300
+
+## 2026-12-04 (Friday)
+
+Search Console (last 28 days, data through 12-02)
+- Clicks 9 (prev 6), impressions 12.6K (prev 11.1K), CTR 0.1%, avg position 18.5 (prev 17.9). 449 queries (prev 392), 173 pages.
+- Clicks: firebase-security-rules-checklist 1 (8,395 imp; "firebase best practices" 7,881 imp), online-booking-for-small-business-websites 1, stripe-usage-based-billing 1 (100 imp, new), toast-vs-squarespace 1, export-bolt-project-to-github 1, nextjs-server-actions-not-working 1 (new), saas-onboarding-flow 1, google-workspace-vs-microsoft-365-business-email 1 (new), homepage 1.
+- how-much-does-a-saas-mvp-cost 824 imp, 0 clicks (MVP cost cluster: "how much does an mvp cost" 130, "how much does it cost to build an mvp" 109, "mvp pricing" 98, "mvp cost" 89, "saas mvp development cost" 76). "stripe test mode" 65.
+- Generative AI report: 279 AI feature impressions, 1 click (first AI click, stripe-usage-based-billing); top AI pages stripe-test-mode-to-live-mode-checklist 40, firebase-security-rules-checklist 31, connect-godaddy-domain-to-vercel 19, firestore-missing-or-insufficient-permissions 16. (11-27: 128; 11-30 and 12-02 mirrored web totals.)
+- Sitemaps: /sitemap.xml Success, last read Dec 4, 272 discovered. No resubmit.
+- Page indexing: 235 indexed (prev 219), 21 not indexed: 13 Crawled - currently not indexed, 7 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website; AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed rose from 12 to 20 (+8) while 17 pages were published 12-02, so slower than publishing and only one run of growth. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-04)
+- /blog/carrd-vs-squarespace (1,909 words, websites) "Carrd vs Squarespace", comparison; Carrd Pro Lite $9/yr, Standard $19, Plus $49; Squarespace Basic $19 annual
+- /blog/stop-contact-form-spam (1,944, websites) Turnstile free plan and siteverify, reCAPTCHA Essentials 10K/mo
+- /blog/ai-chatbot-for-small-business-website (1,954, websites) Intercom Fin $0.99 per outcome
+- /blog/plausible-vs-google-analytics (1,837, websites) comparison; Plausible from $9, GA4 retention 2/14 months, Vercel Web Analytics limits, Fathom from $15
+- /blog/bolt-supabase-connection-error (2,146, fix) "Bolt Supabase not connecting"; Bolt Database default, Supabase on Pro/Teams, claim vs connect
+- /blog/replit-database-not-working-after-deploy (2,007, fix) Replit dev/prod databases, publish schema changes, deployment secrets
+- /blog/lovable-vs-base44 (2,005, fix) comparison; Lovable Pro $25, Base44 Starter $16 to Elite $160 (annual), GitHub sync on Builder+
+- /blog/supabase-project-paused (2,012, fix) 7-day inactivity pause, restore window (docs say 1 year; heading still says 90 days)
+- /blog/send-webhooks-from-your-saas (2,102, saas) comparison of Svix / Hookdeck Outpost / self-built; Standard Webhooks spec
+- /blog/stripe-tax-for-saas (2,079, saas) Stripe Tax Basic 0.5% / $0.50 API, threshold monitoring, Paddle 5% + 50c; not tax advice
+- /blog/convex-vs-supabase (1,886, saas) comparison; Convex Pro $25/dev, Supabase Pro $25
+- /blog/api-keys-for-saas-customers (1,874, saas) self-built vs Unkey (Free 150K verifications, Pro $25)
+- /blog/posthog-vs-mixpanel (1,889, saas) comparison incl. Amplitude; free tiers verified
+- /websites-for/martial-arts-schools (guide 1,385, 6 FAQs) CA Civil Code 1633.7 e-signatures, Automatic Renewal Law; not legal advice; no claim of building for the industry
+- /websites-for/electricians (guide 1,348, 6 FAQs) B&P 7030.5 license number in ads, CSLB advertising guidelines, PUC 740.20 EVITP; not legal advice
+- /fix/softgen (guide 1,173) Softgen: Next.js + Supabase on your own Vercel/GitHub, Starter $25, Pro $49
+- /fix/blink (guide 1,139) Blink (blink.new) substituted for Tempo, which has pivoted to a design canvas for existing codebases
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 6 comparisons), 2 industry, 2 fix pages.
+
+Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible 2026-12-17).
+Optimization pass (Friday)
+- /blog/firestore-missing-or-insufficient-permissions: retitled "FirebaseError: Missing or insufficient permissions in Firestore: 7 causes and the fix for each", new description, new first section "What is the fastest way to fix Missing or insufficient permissions?" (two minute triage list + tip against allow if true), new section on listeners after sign-out and collection group rules (verified on Firebase "Securely query data"). updated 2026-12-04. Body 2,471 words. Baseline: pos 11.5, 0 clicks, 16 AI impressions.
+- /fix/lovable (AI visibility fix queue, done): description now leads with who fixes it, prices and turnaround; new first guide sections "Who can fix my Lovable app?" (three packages, GitHub access, no password) and "What happens after I send you my Lovable app?" (step list). Own wording.
+AI visibility: Friday, skipped (Wednesday 12-09 runs panel B). Fix queue empty.
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Verify: tsc, eslint, next build pass; check.mjs ok on all 5 new files and both optimized pages; no duplicate slugs; no dashes; all image paths exist.
+Mention action suggested to Thomas: LinkedIn post on Supabase free projects pausing after 7 days of low activity (Bolt's Supabase databases too) with the restore steps, linking /blog/supabase-project-paused.
+
+### Topic backlog additions
+Mon 2026-12-07 candidates
+- Websites: wix-vs-custom-website-cost (check overlap with nextjs-vs-webflow-vs-wix), website-copy-for-a-service-page (check overlap with how-to-write-website-copy), accessibility-overlay-vs-real-fixes (check overlap with ada-website-demand-letter), squarespace-domain-to-vercel
+- Fix: nextjs-type-error-during-build (check overlap with vercel-build-failed), ai-app-security-audit (check overlap with review-ai-generated-code-checklist), supabase-legacy-api-keys-migration (legacy anon/service_role deprecation early 2027), cursor-vs-lovable-for-non-developers? (check overlap with lovable-vs-cursor; likely skip)
+- SaaS: upstash-vs-redis-cloud (verify demand), saas-trial-to-paid-emails (check overlap), stripe-checkout-vs-payment-element (comparison), background-removal of tenants? no; saas-data-export-feature
+- Industry: yoga-and-pilates-studios? (check overlap with gyms), solar-installers; fix pages: macaly (verified active 12-04), leap (verify)
+
+Expansion progress: 102/300

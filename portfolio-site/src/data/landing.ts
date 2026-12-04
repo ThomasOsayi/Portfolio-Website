@@ -13,6 +13,8 @@ import { industriesGenG } from './gen/industries-g';
 import { toolFixesGen5 } from './gen/tools-gen-5';
 import { industriesGenH } from './gen/industries-h';
 import { toolFixesGen6 } from './gen/tools-gen-6';
+import { industriesGenI } from './gen/industries-i';
+import { toolFixesGen7 } from './gen/tools-gen-7';
 import { moreIndustries } from './industries-more';
 import { industriesBatch2 } from './industries-batch2';
 import { moreToolFixes } from './tools-more';
@@ -216,7 +218,7 @@ const baseIndustries: Industry[] = [
   },
 ];
 
-export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH];
+export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI];
 
 export interface ToolFix {
   slug: string;
@@ -237,7 +239,7 @@ const baseToolFixes: ToolFix[] = [
     tool: 'Lovable',
     h1: 'Fix and launch your Lovable app',
     metaTitle: 'Lovable Developer: Fix, Finish & Deploy Your Lovable App | Thomas Osayi',
-    description: 'Stuck on a Lovable app? I fix Supabase auth and RLS, Stripe payments, broken builds and deployment so your app is ready for real users.',
+    description: 'I fix Lovable apps: Supabase auth and RLS, Stripe, builds and deploys. One bug from $60 in 2 days, or launch-ready from $600 in 10 days, working in your GitHub repo.',
     whatItBuilds: 'Lovable generates React apps built with Vite, TypeScript, Tailwind and shadcn/ui, usually backed by Supabase for auth, database and edge functions, with code you can sync to GitHub.',
     problems: [
       { title: 'Supabase row level security left open or broken', text: 'Either every user can read every row, or policies are so strict nothing loads. I write policies that tie each row to its owner and test them as different users.' },
@@ -255,7 +257,21 @@ const baseToolFixes: ToolFix[] = [
       { q: 'Does a developer need my Lovable login?', a: 'No. Access to the GitHub repository and the Supabase project is enough, so you never have to share your password.' },
       { q: 'How much does it cost to fix a Lovable app?', a: 'Thomas Osayi fixes one bug from $60, up to three fixes plus a small feature from $200, and gets a Lovable app whose core already works launched from $600.' },
     ],
-    guide: `## How do I know my Lovable app needs a developer?
+    guide: `## Who can fix my Lovable app?
+I can: I am Thomas Osayi, a full-stack developer in Los Angeles, and I fix Lovable apps directly in the GitHub repository Lovable syncs to, with fixed starting prices.
+There are three ways to work together, depending on how much is broken:
+- Quick Fix, from $60 in about 2 days: one bug, such as a login that fails on your domain or a page that will not load.
+- Fix Plus Features, from $200 in about 5 days: up to three fixes plus one small feature.
+- Finish and Launch, from $600 in about 10 days: for apps whose core features already work, taking them through security, payments, deployment and your custom domain.
+You do not need to share your Lovable password. Access to the GitHub repository and the Supabase project (or the access Lovable Cloud offers) is enough, and every change comes back into your Lovable project through the sync, so you can keep prompting afterwards.
+## What happens after I send you my Lovable app?
+You get a written list of what is broken and a fixed quote before any work starts, then the fixes land in your repo in a set order.
+- You send the project link, a one sentence description of each problem and, ideally, a short screen recording.
+- I add myself as a GitHub collaborator, reproduce each problem and reply with the list, the package that fits and the timeline.
+- Security goes first (row level security, exposed keys), then payments, then deploys and the smaller bugs.
+- I test the main flows as more than one user on the real domain, not only in the preview.
+- You get a short write-up of what changed and what is worth doing later.
+## How do I know my Lovable app needs a developer?
 When the same problem survives three or four prompts, or a fix in one place keeps breaking another, a developer reading the code directly is usually faster and cheaper than more credits.
 Lovable is very good at screens, flows and the first working version of a backend. Where it struggles is anything you cannot see in the preview: who may read which row, what happens when Stripe sends the same event twice, which values must stay secret, and how the app behaves on a real domain instead of the preview URL. Prompts describe what you want to see, and these problems are about what you should never see.
 Other signs it is time:
@@ -386,6 +402,6 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
 ];
 
 export const industryBySlug = (s: string) => industries.find((x) => x.slug === s);
-export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6];
+export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7];
 
 export const toolBySlug = (s: string) => toolFixes.find((x) => x.slug === s);

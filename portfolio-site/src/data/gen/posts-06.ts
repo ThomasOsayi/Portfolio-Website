@@ -304,8 +304,9 @@ A CORS error on a Next.js API route means the browser did not get permission hea
   },
   {
     slug: 'firestore-missing-or-insufficient-permissions',
-    title: 'Firestore "Missing or insufficient permissions": what triggers it and how to fix it',
-    description: 'Seeing FirebaseError: Missing or insufficient permissions in Firestore? Causes ranked, how to debug rules in the Rules Playground and emulator, and queries that match.',
+    title: 'FirebaseError: Missing or insufficient permissions in Firestore: 7 causes and the fix for each',
+    description: 'Fix FirebaseError: Missing or insufficient permissions fast: a 2 minute triage list, the 7 usual causes (test mode expiry, auth timing, queries vs rules) and how to debug.',
+    updated: '2026-12-04',
     date: d,
     keywords: ['Missing or insufficient permissions Firestore', 'Firestore permission-denied', 'Firestore security rules debugging', 'Firestore rules are not filters', 'Firebase emulator rules'],
     service: 'fix-ai-built-app',
@@ -331,6 +332,16 @@ A CORS error on a Next.js API route means the browser did not get permission hea
     ],
     body: `The console says "FirebaseError: Missing or insufficient permissions." In some SDKs it shows as "PERMISSION_DENIED: Missing or insufficient permissions." with the code permission-denied. The screen is empty, or a save button spins forever, and the same code worked yesterday.
 This error is Firestore doing its job. Every read and write from a client SDK is checked against your security rules, and this is what you get when the rules say no. The fix is always one of two things: change the rules so they allow what should be allowed, or change the request so it matches what the rules allow. Here is how to work out which, in the order I check things when someone brings me a Firebase app built with an AI tool.
+## What is the fastest way to fix Missing or insufficient permissions?
+Find the exact request that failed, then check four things in order: the deployed rules, whether a user is signed in at that moment, whether the query carries the same filter the rule checks, and whether the path has its own match block.
+Here is the two minute triage I run before touching any code:
+- Open Firestore, then Rules, in the Firebase console and read what is actually deployed. If you see allow read, write: if request.time < timestamp.date(...) with a date in the past, test mode has expired and that is your answer.
+- Open the browser console and find the first permission-denied error, not the last. The stack trace usually names the component and the collection it was reading.
+- Log request.auth on the client at the moment of the call. If the user object is null, the request ran before sign-in finished or after sign-out.
+- Compare the query to the rule. If the rule checks resource.data.ownerId == request.auth.uid, the query needs where('ownerId', '==', uid), or it is denied as a whole.
+- Check the path. A rule on /users/{userId} does not cover /users/{userId}/orders, and a collection group query needs its own rule.
+> Do not fix this by setting allow read, write: if true, even for a minute. That turns the error off by making every document public, and AI builders sometimes suggest it.
+Most cases end at the first or fourth check. The sections below go through each cause in detail.
 ## What triggers "Missing or insufficient permissions" in Firestore?
 Any client read or write that your rules do not explicitly allow, because Firestore denies everything by default.
 Ranked by how often I find them:
@@ -371,6 +382,14 @@ Two related traps:
 - Collection group queries need a rule that matches the collection group across all parents, written with the recursive wildcard at the top level of the database path.
 - A later prompt renamed a collection, say from bookings to appointments, and the rules still only mention bookings.
 Search your code for every collection and doc path string, list them, and confirm each has a match block.
+## Why do I get the error after signing out, or from a listener nobody is using?
+Because a real-time listener started with onSnapshot keeps running after the user signs out, and its next update is checked against rules that now see no signed-in user.
+This is the version of the error that appears in the console right after a logout click, or when a user switches accounts, and it often looks scary even though nothing is exposed. The rule did exactly what it should: request.auth is null, so the read is denied. The bug is in the client, which never detached the listener.
+The fix has two parts:
+- Keep the unsubscribe function that onSnapshot returns and call it when the component unmounts, and before you call signOut.
+- Start listeners only inside an auth state callback such as onAuthStateChanged, once a user exists, and stop them when it reports null.
+Pass an error callback as the second argument to onSnapshot too. Without one, a denied listener fails quietly and the screen just stays empty, which is how many AI-built apps end up with a blank dashboard and no visible error. With one, you can log the path and show a friendly message.
+Collection group queries are the other listener trap. Firebase's rules documentation says you must explicitly allow them with a rule written for the collection group, using the recursive wildcard (a path variable followed by two asterisks) in front of the collection name, and that rules_version = '2'; must be the first line of the ruleset. A collection group listener without that rule fails even when every individual collection is readable.
 ## How do I debug Firestore rules step by step?
 Reproduce the failing request in the Rules Playground or the emulator, where you can see which line allowed or denied it.
 ### The Rules Playground
