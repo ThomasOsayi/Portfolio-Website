@@ -230,7 +230,7 @@ export default function Reel({ products, clients, experience, ringWords, email, 
         </nav>
       </header>
 
-      <section id="work" className="rl-reel" ref={reel} style={{ height: mode === "static" ? undefined : `${N * 85 + 75}vh` }} aria-label="Selected work">
+      <section id="work" className="rl-reel" ref={reel} style={{ height: mode === "static" ? undefined : `${N * 55 + 75}vh` }} aria-label="Selected work">
         {mode !== "static" && (
           <div className="rl-stage">
             <canvas ref={canvas} className="rl-canvas" aria-hidden />
@@ -243,7 +243,7 @@ export default function Reel({ products, clients, experience, ringWords, email, 
             <div className="rl-open" aria-hidden={false}>
               <p className="rl-kicker">Showreel <span>/ 2026</span></p>
               <h1 className="rl-h1">
-                <span>Thomas</span> <em>Osayi</em>
+                <span>Thomas</span> <em>Osayi</em><span className="rl-sr">, full-stack Next.js developer and founder in Los Angeles</span>
               </h1>
               <p className="rl-open-sub">Software engineer and founder in Los Angeles. Products, portals and sites, built to be remembered. Scroll to roll the reel.</p>
             </div>
@@ -269,8 +269,8 @@ export default function Reel({ products, clients, experience, ringWords, email, 
 
             <div className="rl-hud" aria-hidden>
               <span className="rl-rec"><i /> TC <span ref={tc}>00:00:00:00</span></span>
-              <span className="rl-hint">Scroll</span>
             </div>
+            <a href="#credits" className="rl-skip">Skip to credits ↓</a>
             <div className="rl-rail" aria-hidden>
               <span className="rl-rail-fill" ref={bar} />
               {items.map((_, i) => <i key={i} className={i === idx ? "is-on" : ""} />)}
@@ -282,7 +282,7 @@ export default function Reel({ products, clients, experience, ringWords, email, 
           <div className="rl-static">
             <div className="rl-open is-static">
               <p className="rl-kicker">Showreel <span>/ 2026</span></p>
-              <h1 className="rl-h1"><span>Thomas</span> <em>Osayi</em></h1>
+              <h1 className="rl-h1"><span>Thomas</span> <em>Osayi</em><span className="rl-sr">, full-stack Next.js developer and founder in Los Angeles</span></h1>
               <p className="rl-open-sub">Software engineer and founder in Los Angeles. Products, portals and sites, built to be remembered.</p>
             </div>
             {items.map((it, i) => (
