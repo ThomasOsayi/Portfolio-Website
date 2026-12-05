@@ -1507,10 +1507,71 @@
       "requested": [],
       "status": "unknown",
       "checked": "2026-12-03"
+    },
+    "https://thomasosayi.com/blog/carrd-vs-squarespace": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/stop-contact-form-spam": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/ai-chatbot-for-small-business-website": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/plausible-vs-google-analytics": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/bolt-supabase-connection-error": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/replit-database-not-working-after-deploy": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/lovable-vs-base44": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/supabase-project-paused": {
+      "requested": [
+        "2026-12-04"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/send-webhooks-from-your-saas": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-04"
     }
   },
   "report": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "indexed": 235,
     "not_indexed": 21,
     "reasons": {
@@ -1523,6 +1584,7 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-29",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ]
 }
