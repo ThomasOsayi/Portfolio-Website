@@ -1186,9 +1186,11 @@
       "checked": "2026-11-26"
     },
     "https://thomasosayi.com/blog/website-terms-and-conditions-small-business": {
-      "requested": [],
+      "requested": [
+        "2026-12-05"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     "https://thomasosayi.com/blog/restaurant-menu-on-website-without-pdf": {
       "requested": [
@@ -1261,14 +1263,18 @@
       "checked": "2026-11-29"
     },
     "https://thomasosayi.com/blog/prisma-vs-drizzle": {
-      "requested": [],
+      "requested": [
+        "2026-12-05"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-05"
     },
     "https://thomasosayi.com/blog/retool-vs-custom-admin-dashboard": {
-      "requested": [],
+      "requested": [
+        "2026-12-05"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-05"
     },
     "https://thomasosayi.com/websites-for/breweries-and-wineries": {
       "requested": [],
@@ -1335,7 +1341,7 @@
     "https://thomasosayi.com/blog/soft-delete-vs-hard-delete": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-05"
     },
     "https://thomasosayi.com/blog/what-happens-if-my-domain-expires": {
       "requested": [
@@ -1568,10 +1574,66 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-04"
+    },
+    "https://thomasosayi.com/blog/stripe-tax-for-saas": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/blog/convex-vs-supabase": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/blog/api-keys-for-saas-customers": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/blog/posthog-vs-mixpanel": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/websites-for/martial-arts-schools": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/websites-for/electricians": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/fix/softgen": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/fix/blink": {
+      "requested": [
+        "2026-12-05"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-05"
     }
   },
   "report": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "indexed": 235,
     "not_indexed": 21,
     "reasons": {
