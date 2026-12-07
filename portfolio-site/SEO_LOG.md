@@ -604,3 +604,51 @@ Mon 2026-12-07 candidates
 - Industry: yoga-and-pilates-studios? (check overlap with gyms), solar-installers; fix pages: macaly (verified active 12-04), leap (verify)
 
 Expansion progress: 102/300
+
+## 2026-12-07 (Monday)
+
+Search Console (last 28 days, data through 12-05)
+- Clicks 11 (prev 9), impressions 14.3K (prev 12.6K), CTR 0.1%, avg position 21.7 (prev 18.5; dilution from new pages entering at low positions). 526 queries (prev 449).
+- Clicks: homepage 2, firebase-security-rules-checklist 1 (8,609 imp; "firebase best practices" 7,881 imp, pos 8.6), stripe-usage-based-billing 1 (268 imp), online-booking-for-small-business-websites 1 (146), toast-vs-squarespace 1 (93), nextjs-server-actions-not-working 1, export-bolt-project-to-github 1, saas-onboarding-flow 1, google-workspace-vs-microsoft-365-business-email 1, /fix/dyad 1 (first click on a fix page).
+- MVP cost cluster still pos 38 to 78 ("how much does an mvp cost" 165 imp pos 68). "stripe test mode" 65 imp pos 39.5, "stripe live mode" pos 8.2. Near page one: "how do enterprise saas vendors structure per-user seat licensing" pos 5.5, "missing or insufficient permissions" pos 9.5, "stripe webhook retry" pos 16.6, "hipaa compliant contact form" pos 16.0, "quote request form" pos 14.1, "custom booking site" pos 20.2.
+- Generative AI report: 310 AI feature impressions (prev 279), 1 click. Top AI pages: stripe-test-mode-to-live-mode-checklist 40, firebase-security-rules-checklist 31, connect-godaddy-domain-to-vercel 19, pwa-vs-native-app 18, firestore-missing-or-insufficient-permissions 16, shopify-app-vs-standalone-saas 14.
+- Sitemaps: /sitemap.xml Success, last read Dec 6, 289 discovered. No resubmit.
+- Page indexing: 262 indexed (prev 235), 23 not indexed: 16 Crawled - currently not indexed, 6 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website; AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed went from 20 to 22 (+2) while 17 pages were published 12-04. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-07)
+- /blog/is-wix-good-for-seo (2,080 words, websites) Wix technical SEO page (SSR, sitemap, structured data, 500-URL redirect import), /post/ blog prefix, no external hosting
+- /blog/accessibility-overlays-vs-real-fixes (1,814, websites) "do accessibility overlays work", comparison; FTC accessiBe final order (Apr 2025, $1M), UsableNet H1 2025 report; not legal advice
+- /blog/calendly-vs-acuity-vs-square-appointments (1,748, websites) "Calendly vs Acuity", comparison; Calendly Standard $10/seat, Teams $16; Acuity $16/$27/$55 annual; Square Appointments Free/$49/$149; Astiglow figure
+- /blog/how-to-transfer-a-domain-name (1,722, websites) "how to transfer a domain to another registrar"; ICANN Transfer Policy (2024-02-21), 60-day locks, 5-day windows, Cloudflare transfer docs
+- /blog/nextjs-type-error-during-build (2,179, fix) "Type error during next build"; Next.js 16 async params, ignoreBuildErrors docs
+- /blog/supabase-publishable-key-migration (2,139, fix) "Supabase publishable key vs anon key"; legacy keys deprecated early 2027 (docs updated 2026-11-20)
+- /blog/claude-code-vs-codex (2,031, fix) comparison; Claude Pro $20 / Max $100 / Ultra $200, Codex in ChatGPT Free/Go/Plus/Pro/Business; Cursor left out (pricing page now redirects, could not verify)
+- /blog/module-not-found-cant-resolve-nextjs (1,992, fix) "Module not found: Can't resolve"; Vercel case-sensitive Linux, two-step git mv
+- /blog/stripe-checkout-vs-payment-element (2,182, saas) comparison; ui_mode hosted_page/embedded_page/elements/form, Payment Links limits; SQWAD pricing figure
+- /blog/openai-vs-claude-api-for-saas (1,839, saas) "OpenAI API vs Claude API", comparison incl. Gemini; per-token prices from official pricing pages, data-use policies
+- /blog/magic-link-vs-password-login (1,950, saas) comparison incl. OTP, passkeys, Google sign-in; NIST SP 800-63B-4, FIDO Alliance; TheHoopGang login figure
+- /blog/stripe-failed-payments-dunning (1,806, saas) "Stripe failed payment retries"; Smart Retries default 8 in 2 weeks, custom up to 3, end states
+- /blog/saas-data-export-feature (1,965, saas) "how to add data export to a SaaS app"; GDPR Art. 20 (not legal advice), OWASP CSV injection; SQWAD attribution figure
+- /websites-for/solar-installers (guide 1,408, 6 FAQs) CPUC Solar Consumer Protection Guide v4 (contracts from 2026-12-15), CSLB disclosure document, C-46/C-10, Net Billing Tariff; not legal advice; no claim of building for the industry
+- /websites-for/pest-control-companies (guide 1,304, 6 FAQs) 16 CCR 1999.5 safety-claim rules, B&P 8538 pre-treatment notice; not legal advice; no claim of building for the industry
+- /fix/macaly (guide 1,163) Macaly: Convex database, Vercel hosting, GitHub on Pro $30, Stripe sandbox
+- /fix/leap (guide 1,139) Leap (leap.new): Encore.ts backend, Encore Cloud or own AWS/GCP, Clerk dev instance, Pro from $30
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 6 comparisons), 2 industry, 2 fix pages.
+Review fixes: removed an unverified claim about older Stripe ui_mode names; removed two decorative figures from the industry guides (no matching project).
+
+Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible 2026-12-17). Note: /websites-for/solar-installers is a refresh candidate after the CPUC v4 cutoff on 12-15.
+Optimization pass: Monday, skipped. AI visibility: Monday, skipped (Wednesday 12-09 runs panel B).
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files; no duplicate slugs; no dashes; all image paths exist.
+Mention action suggested to Thomas: answer Supabase GitHub discussion #29260 (github.com/orgs/supabase/discussions/29260, new API keys and legacy key deprecation) as himself with the migration order for Lovable/Bolt apps, linking /blog/supabase-publishable-key-migration.
+
+### Topic backlog additions
+Wed 2026-12-09 candidates
+- Websites: website-chat-widget vs contact form? (check overlap with ai-chatbot post), how-to-add-a-blog-to-an-existing-website, website-speed-test-tools-explained (check overlap with why-is-my-website-slow), squarespace-seo (mirror of is-wix-good-for-seo only if the content is genuinely Squarespace-specific)
+- Fix: lovable-github-sync-not-working, nextjs-404-on-vercel-after-deploy (check overlap with fix-404-on-refresh), env-file-committed-to-github (check overlap with api-key-exposed), bolt-vs-lovable-for-mobile? (verify demand)
+- SaaS: saas-in-app-notifications (check overlap with saas-email-notifications), stripe-annual-vs-monthly-pricing, idempotency-keys-for-payments, saas-status-page
+- Industry: pool-service-companies, dog-trainers? (check overlap with pet-groomers); fix pages: a0-dev, readdy (verify active)
+
+Expansion progress: 119/300

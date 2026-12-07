@@ -33,5 +33,8 @@ import { postsGen30 } from './posts-30';
 import { postsGen31 } from './posts-31';
 import { postsGen32 } from './posts-32';
 import { postsGen33 } from './posts-33';
+import { postsGen34 } from './posts-34';
+import { postsGen35 } from './posts-35';
+import { postsGen36 } from './posts-36';
 
-export const genPosts: Post[] = [...postsGen01, ...postsGen02, ...postsGen03, ...postsGen04, ...postsGen05, ...postsGen06, ...postsGen07, ...postsGen08, ...postsGen09, ...postsGen10, ...postsGen11, ...postsGen12, ...postsGen13, ...postsGen14, ...postsGen15, ...postsGen16, ...postsGen17, ...postsGen18, ...postsGen19, ...postsGen20, ...postsGen21, ...postsGen22, ...postsGen23, ...postsGen24, ...postsGen25, ...postsGen26, ...postsGen27, ...postsGen28, ...postsGen29, ...postsGen30, ...postsGen31, ...postsGen32, ...postsGen33];
+export const genPosts: Post[] = [...postsGen01, ...postsGen02, ...postsGen03, ...postsGen04, ...postsGen05, ...postsGen06, ...postsGen07, ...postsGen08, ...postsGen09, ...postsGen10, ...postsGen11, ...postsGen12, ...postsGen13, ...postsGen14, ...postsGen15, ...postsGen16, ...postsGen17, ...postsGen18, ...postsGen19, ...postsGen20, ...postsGen21, ...postsGen22, ...postsGen23, ...postsGen24, ...postsGen25, ...postsGen26, ...postsGen27, ...postsGen28, ...postsGen29, ...postsGen30, ...postsGen31, ...postsGen32, ...postsGen33, ...postsGen34, ...postsGen35, ...postsGen36];
