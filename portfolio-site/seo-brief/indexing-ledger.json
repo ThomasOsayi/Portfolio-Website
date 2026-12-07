@@ -1277,19 +1277,25 @@
       "checked": "2026-12-05"
     },
     "https://thomasosayi.com/websites-for/breweries-and-wineries": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/websites-for/funeral-homes": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/fix/antigravity": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-02"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/fix/manus": {
       "requested": [],
@@ -1339,9 +1345,11 @@
       "checked": "2026-12-01"
     },
     "https://thomasosayi.com/blog/soft-delete-vs-hard-delete": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/what-happens-if-my-domain-expires": {
       "requested": [
@@ -1406,8 +1414,8 @@
     },
     "https://thomasosayi.com/fix/rocket": {
       "requested": [],
-      "status": "not_indexed",
-      "checked": "2026-12-02"
+      "status": "indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/google-sites-vs-custom-website": {
       "requested": [
@@ -1480,39 +1488,51 @@
       "checked": "2026-12-03"
     },
     "https://thomasosayi.com/blog/rate-limiting-nextjs-api": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-03"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/multi-tenant-postgres-saas": {
-      "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "requested": [
+        "2026-12-06"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/postgres-full-text-search-vs-algolia-vs-typesense": {
-      "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "requested": [
+        "2026-12-06"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/websites-for/senior-living-communities": {
-      "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "requested": [
+        "2026-12-06"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/websites-for/boutique-hotels-and-inns": {
-      "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "requested": [
+        "2026-12-06"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/fix/same": {
-      "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "requested": [
+        "2026-12-06"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/fix/dyad": {
       "requested": [],
-      "status": "unknown",
-      "checked": "2026-12-03"
+      "status": "indexed",
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/carrd-vs-squarespace": {
       "requested": [
@@ -1571,9 +1591,11 @@
       "checked": "2026-12-04"
     },
     "https://thomasosayi.com/blog/send-webhooks-from-your-saas": {
-      "requested": [],
+      "requested": [
+        "2026-12-06"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-04"
+      "checked": "2026-12-06"
     },
     "https://thomasosayi.com/blog/stripe-tax-for-saas": {
       "requested": [
@@ -1633,13 +1655,13 @@
     }
   },
   "report": {
-    "date": "2026-12-05",
-    "indexed": 235,
-    "not_indexed": 21,
+    "date": "2026-12-06",
+    "indexed": 262,
+    "not_indexed": 23,
     "reasons": {
       "Not found (404)": 1,
-      "Crawled - currently not indexed": 13,
-      "Discovered - currently not indexed": 7
+      "Crawled - currently not indexed": 16,
+      "Discovered - currently not indexed": 6
     }
   },
   "quota_exceeded": [
