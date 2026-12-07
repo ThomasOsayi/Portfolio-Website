@@ -642,6 +642,8 @@ Review fixes: removed an unverified claim about older Stripe ui_mode names; remo
 Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible 2026-12-17). Note: /websites-for/solar-installers is a refresh candidate after the CPUC v4 cutoff on 12-15.
 Optimization pass: Monday, skipped. AI visibility: Monday, skipped (Wednesday 12-09 runs panel B).
 Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files; no duplicate slugs; no dashes; all image paths exist.
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Deploy: commit 26b17cb READY; all 17 URLs return 200 and appear in sitemap.xml (lastmod 2026-12-07) and llms.txt.
 Mention action suggested to Thomas: answer Supabase GitHub discussion #29260 (github.com/orgs/supabase/discussions/29260, new API keys and legacy key deprecation) as himself with the migration order for Lovable/Bolt apps, linking /blog/supabase-publishable-key-migration.
 
 ### Topic backlog additions
