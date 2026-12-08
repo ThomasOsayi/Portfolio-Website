@@ -1652,10 +1652,15 @@
       ],
       "status": "not_indexed",
       "checked": "2026-12-05"
+    },
+    "https://thomasosayi.com/blog/is-wix-good-for-seo": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-07"
     }
   },
   "report": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "indexed": 262,
     "not_indexed": 23,
     "reasons": {
