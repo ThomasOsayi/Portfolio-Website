@@ -1657,10 +1657,92 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-07"
+    },
+    "https://thomasosayi.com/blog/accessibility-overlays-vs-real-fixes": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/calendly-vs-acuity-vs-square-appointments": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/claude-code-vs-codex": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/how-to-transfer-a-domain-name": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/magic-link-vs-password-login": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/module-not-found-cant-resolve-nextjs": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/nextjs-type-error-during-build": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/openai-vs-claude-api-for-saas": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/saas-data-export-feature": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/stripe-checkout-vs-payment-element": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/stripe-failed-payments-dunning": {
+      "requested": [
+        "2026-12-08"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
+    },
+    "https://thomasosayi.com/blog/supabase-publishable-key-migration": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-08"
     }
   },
   "report": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "indexed": 262,
     "not_indexed": 23,
     "reasons": {
