@@ -654,3 +654,47 @@ Wed 2026-12-09 candidates
 - Industry: pool-service-companies, dog-trainers? (check overlap with pet-groomers); fix pages: a0-dev, readdy (verify active)
 
 Expansion progress: 119/300
+
+## 2026-12-09 (Wednesday)
+
+Search Console: NOT read this run. The built-in browser tools disconnected mid-run (Thomas's desktop app went offline), and the task names the built-in browser, so Search Console and the Wednesday AI visibility check were skipped rather than moved to Thomas's own Chrome.
+- Page indexing from the daily indexing task's ledger (report dated 2026-12-08): 262 indexed, 23 not indexed: 16 Crawled - currently not indexed, 6 Discovered - currently not indexed, 1 Not found (404). Same as the 12-07 reading. Manual actions / security issues: not checked this run (none as of 12-07).
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website; AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed flat at 22 (ledger 12-08) while 17 pages were published 12-07. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-09)
+- /blog/how-to-add-a-blog-to-an-existing-website (2,046 words, websites) "how to add a blog to an existing website"; Next.js MDX guide, Wix blog URL prefix, Squarespace and WordPress docs; Artistic Printing guides figure
+- /blog/is-squarespace-good-for-seo (1,777, websites) Squarespace SEO checklist, sitemap, URL mappings (400 KB cap), Crawlers setting
+- /blog/pagespeed-insights-score-explained (1,903, websites) PSI 28-day CrUX field data, 75th percentile, Lighthouse weights TBT 30 / LCP 25 / CLS 25 / FCP 10 / SI 10
+- /blog/live-chat-vs-contact-form (1,811, websites) comparison; Tidio free 50 conversations, Starter $29, Lyro $39; Crisp free 2 agents, Mini $45; tawk.to free, branding removal $29
+- /blog/lovable-github-sync-not-working (1,933, fix) Lovable GitHub integration and Git sync docs
+- /blog/vercel-404-not-found-after-deploy (1,753, fix) Vercel NOT_FOUND docs, 404 KB guide, Root Directory
+- /blog/remove-env-file-from-git-history (1,817, fix) "accidentally committed .env to GitHub"; GitHub sensitive data removal (git-filter-repo 2.47+), push protection
+- /blog/vercel-vs-cloudflare-pages (1,755, fix) comparison; Vercel Hobby non-commercial, Pro $20/seat, 100 vs 6,000 deployments/day; Workers $5 minimum, 100k req/day free; Pages 500 builds/mo; vinext (beta) vs OpenNext
+- /blog/saas-in-app-notifications (2,141, saas) build vs Knock (Starter $250), Novu (Pro $30), MagicBell (Startup $249)
+- /blog/monthly-vs-annual-pricing-saas (1,764, saas) comparison; ChartMogul 2025 billing report retention figures, Stripe price change docs; SQWAD pricing figure
+- /blog/stripe-idempotency-keys (1,757, saas) Stripe idempotent requests (255 chars, 24h), low-level error handling, webhook event dedupe
+- /blog/saas-status-page (1,729, saas) comparison of Atlassian Statuspage, Better Stack, Instatus, OpenStatus, Upptime (prices verified)
+- /blog/sentry-nextjs-setup (1,750, saas) Sentry wizard, Next.js 14+ requirement, sample rates, source maps; Developer free, Team $29, Business $89
+- /websites-for/pool-service-companies (guide 1,368, 6 FAQs) CSLB C-53 and D-35, AB 2622 $1,000 minor work limit (2025), CSLB advertising guidelines; not legal advice; no claim of building for the industry
+- /websites-for/dog-trainers (guide 1,279, 6 FAQs) CCPDT voluntary certification, Cal. H&S 121690 rabies, AVSAB puppy class timing; not legal advice; Astiglow packages figure as comparable example
+- /fix/a0-dev (guide 1,189) a0.dev (YC W25): Expo SDK 54, Convex push functions, a0-purchases; pricing not verified, so none given
+- /fix/readdy (guide 1,209) Readdy.ai plans Free to Ultimate, code export on paid plans, GitHub from Agency, DNS setup
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 5 comparisons), 2 industry, 2 fix pages.
+Review fixes: removed "most of my clients" frequency claim in vercel-vs-cloudflare-pages.
+
+Refresh: skipped, no post older than 30 days yet (oldest 2026-11-16; first eligible 2026-12-16/17). /websites-for/solar-installers still queued for after the CPUC v4 cutoff on 12-15.
+Optimization pass: Wednesday, skipped.
+AI visibility (panel B due): skipped, built-in browser unavailable. No dashboard rows written. Run panel B next Wednesday 12-16 (or Friday 12-11 if the browser is back, as a make-up).
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files; no duplicate slugs; no dashes; all image paths exist.
+
+### Topic backlog additions
+Fri 2026-12-11 candidates
+- Websites: website-chat-widget accessibility? no; google-business-profile-website-link, how-to-add-faq-schema-to-a-website, website-redesign-cost (check overlap with how-much-does-a-small-business-website-cost), squarespace-to-nextjs? (check overlap with migrate-from-wix)
+- Fix: lovable-edge-function-error, nextjs-image-not-loading-on-vercel, supabase-auth-redirect-url-localhost, bolt-vs-lovable-for-mobile? (verify demand)
+- SaaS: idempotent-webhook-handlers? (check overlap with stripe-idempotency-keys; likely skip), saas-audit-trail? (check overlap with audit-logs-for-saas), stripe-customer-portal-vs-custom-billing-page (comparison), saas-onboarding-emails? (check overlap), react-email-vs-mjml (comparison)
+- Industry: tattoo-studios, moving-companies; fix pages: create (create.xyz/anything: check existing), mocha (verify demand)
+
+Expansion progress: 136/300
