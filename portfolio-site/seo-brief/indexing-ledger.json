@@ -796,57 +796,57 @@
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/square-vs-stripe-vs-paypal-small-business-website": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/who-owns-my-website": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/edit-website-yourself-after-it-is-built": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/lovable-vs-cursor": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/supabase-storage-upload-not-working": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/too-many-redirects-nextjs": {
       "requested": [
         "2026-11-24"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/too-many-database-connections-serverless": {
       "requested": [
         "2026-11-24"
       ],
       "status": "not_indexed",
-      "checked": "2026-11-26"
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/clerk-vs-supabase-auth-vs-firebase-auth": {
       "requested": [],
@@ -1102,22 +1102,22 @@
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/should-my-business-website-have-a-blog": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/service-area-business-website-without-an-address": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/google-ads-landing-page-for-local-business": {
       "requested": [
@@ -1130,50 +1130,50 @@
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/bolt-vs-replit": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/javascript-heap-out-of-memory-nextjs-build": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/supabase-confirmation-email-not-sending": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/firebase-app-hosting-vs-vercel-for-nextjs": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/neon-vs-supabase": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/free-trial-vs-freemium": {
       "requested": [
         "2026-11-25"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-25"
+      "status": "indexed",
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/team-accounts-and-invites-in-saas": {
       "requested": [],
@@ -1656,7 +1656,7 @@
     "https://thomasosayi.com/blog/is-wix-good-for-seo": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-07"
+      "checked": "2026-12-09"
     },
     "https://thomasosayi.com/blog/accessibility-overlays-vs-real-fixes": {
       "requested": [
@@ -1738,17 +1738,17 @@
     "https://thomasosayi.com/blog/supabase-publishable-key-migration": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-08"
+      "checked": "2026-12-09"
     }
   },
   "report": {
-    "date": "2026-12-08",
-    "indexed": 262,
-    "not_indexed": 23,
+    "date": "2026-12-09",
+    "indexed": 283,
+    "not_indexed": 16,
     "reasons": {
+      "Crawled - currently not indexed": 15,
       "Not found (404)": 1,
-      "Crawled - currently not indexed": 16,
-      "Discovered - currently not indexed": 6
+      "Discovered - currently not indexed": 0
     }
   },
   "quota_exceeded": [
