@@ -19,6 +19,8 @@ import { industriesGenJ } from './gen/industries-j';
 import { toolFixesGen8 } from './gen/tools-gen-8';
 import { industriesGenK } from './gen/industries-k';
 import { toolFixesGen9 } from './gen/tools-gen-9';
+import { industriesGenL } from './gen/industries-l';
+import { toolFixesGen10 } from './gen/tools-gen-10';
 import { moreIndustries } from './industries-more';
 import { industriesBatch2 } from './industries-batch2';
 import { moreToolFixes } from './tools-more';
@@ -222,7 +224,7 @@ const baseIndustries: Industry[] = [
   },
 ];
 
-export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK];
+export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK, ...industriesGenL];
 
 export interface ToolFix {
   slug: string;
@@ -388,7 +390,7 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
     h1: 'Clean up and ship your Cursor-built codebase',
     metaTitle: 'Fix a Cursor or AI-Coded Codebase | Next.js & React Developer | Thomas Osayi',
     description: 'Code written with Cursor, Windsurf or Claude Code that got messy? I untangle it, fix the bugs and type errors, add the missing pieces and get it deployed.',
-    whatItBuilds: 'Cursor and similar AI editors write code directly into your own repository, in whatever stack you chose. The result is only as consistent as the prompts behind it.',
+    whatItBuilds: 'Cursor and similar AI editors write code directly into your own repository, in whatever stack you chose. The result is only as consistent as the prompts behind it. After SpaceX acquired its maker, Anysphere, the Cursor app was renamed Grok Build in late November 2026; the code it writes, and what it takes to fix it, did not change.',
     problems: [
       { title: 'Five ways of doing the same thing', text: 'Each session added its own pattern for fetching data, handling forms or styling. I consolidate to one.' },
       { title: 'Type errors and lint failures silenced', text: 'Errors suppressed with any types and disabled rules that hide real bugs. I fix them properly.' },
@@ -401,11 +403,12 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
       { q: 'Will you rewrite my app?', a: 'Only the parts that are genuinely cheaper to rewrite than fix. Most code stays.' },
       { q: 'Can you set it up so AI edits stay clean?', a: 'Yes. I leave a short conventions file and structure that keeps Cursor and similar tools consistent.' },
       { q: 'Which stacks do you take?', a: 'React, Next.js, React Native, Node, Firebase, Supabase and Postgres.' },
+      { q: 'Cursor is now called Grok Build. Does that change anything for my project?', a: 'No. Your code still lives in your own repository, so I work on it the same way whether it was written in Cursor or in Grok Build.' },
     ],
   },
 ];
 
 export const industryBySlug = (s: string) => industries.find((x) => x.slug === s);
-export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9];
+export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9, ...toolFixesGen10];
 
 export const toolBySlug = (s: string) => toolFixes.find((x) => x.slug === s);

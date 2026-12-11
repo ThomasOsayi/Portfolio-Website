@@ -698,3 +698,55 @@ Fri 2026-12-11 candidates
 - Industry: tattoo-studios, moving-companies; fix pages: create (create.xyz/anything: check existing), mocha (verify demand)
 
 Expansion progress: 136/300
+
+## 2026-12-11 (Friday)
+
+Search Console (last 28 days, data through 12-09)
+- Clicks 18 (prev 11 on 12-07), impressions 15.7K (prev 14.3K), CTR 0.1%, avg position 23.3 (prev 21.7). 683 queries (prev 526).
+- Clicks: homepage 3, stripe-usage-based-billing 2 (357 imp), nextjs-image-hostname-not-configured 2 (pos 6.8), firebase-security-rules-checklist 1 (8,625 imp; "firebase best practices" 7,882 imp, pos 8.6), online-booking 1, embed-google-reviews-on-website 1, github-actions-failing-after-ai-changes 1 (pos 12.6), toast-vs-squarespace 1, /fix/gemini-cli 1, nextjs-server-actions-not-working 1, export-bolt-project-to-github 1, saas-onboarding-flow 1, google-workspace-vs-microsoft-365 1, /fix/dyad 1.
+- how-much-does-a-saas-mvp-cost 1,014 imp, pos 64.6 (MVP cost cluster still pos 38 to 78). stripe-test-mode-to-live-mode-checklist 372 imp pos 15.6. New signal: "scim vs saml" 17 imp + "saml vs scim" 13 imp at pos 74 to 81 (sso-saml page), answered with the new scim-vs-saml post.
+- Generative AI report: 359 AI feature impressions (prev 310), 3 clicks (prev 1): stripe-usage-based-billing 2, embed-google-reviews-on-website 1. Top AI pages: stripe-test-mode-to-live-mode-checklist 41, firebase-security-rules-checklist 31, connect-godaddy-domain-to-vercel 19, pwa-vs-native-app 19, firestore-missing-or-insufficient-permissions 16, shopify-app-vs-standalone-saas 16, stripe-tax-for-saas 15.
+- Sitemaps: /sitemap.xml Success, last read Dec 11, 323 discovered. No resubmit.
+- Page indexing: 283 indexed (prev 262), 16 not indexed: 15 Crawled - currently not indexed, 0 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website; AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed fell from 22 to 15 while 17 pages were published 12-09. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-11)
+- /blog/how-to-set-up-google-search-console (2,067 words, websites) domain vs URL-prefix property, DNS TXT, Vercel DNS tab only with Vercel nameservers, Wix SEO setup needs Premium; Artistic Printing figure
+- /blog/web-design-contract-what-to-include (1,840, websites) "web design contract"; Copyright Office Circular 30 (work for hire), AIGA standard agreement; not legal advice
+- /blog/wordpress-vs-wix (1,717, websites) comparison; Wix Light $17.77 / Core $29.77 / Business $39.77 / Elite $159.77 (yearly, US); WordPress.com Personal $4 to Commerce $45 (yearly); Astiglow figure
+- /blog/small-business-website-security-checklist (1,854, websites) FTC, CISA MFA, OWASP headers, ICANN hijacking tips
+- /blog/nextjs-window-is-not-defined (2,128, fix) ssr: false only in Client Components, prerendering of Client Components
+- /blog/firestore-query-requires-an-index (1,979, fix) 200/1,000 composite index limits, 100 fields, index build time; LACEUP figure
+- /blog/blank-white-screen-after-deploy (1,862, fix) VITE_ env vars at build time, base path, vite:preloadError, no-cache HTML
+- /blog/replit-vs-cursor (1,832, fix) comparison; Cursor renamed Grok Build (SpaceX/Anysphere, Nov 30 2026), Grok Build plans Free/Plus $8/Premium $30/Super $100/Ultra $200; Replit Core $20, Pro $100
+- /blog/scim-vs-saml (1,958, saas) comparison; RFC 7643/7644, OASIS SAML; WorkOS $125 per connection (1 to 15); Clerk Directory Sync GA Apr 2026; Auth0 inbound SCIM
+- /blog/nextjs-vs-react-router-v7 (1,763, saas) comparison; React Router v8 shipped 2026-06-17, Next.js 16.5 current; Vercel Pro $20, Workers $5
+- /blog/pgvector-vs-pinecone (1,797, saas) comparison incl. Qdrant; pgvector 0.8.7 limits; Pinecone Starter free / Builder $20 / Standard $50 min
+- /blog/trpc-vs-server-actions (1,763, saas) comparison incl. Route Handlers; Next.js data security guide (actions are public POST endpoints)
+- /blog/saas-plan-limits-and-entitlements (1,740, saas) "SaaS plan limits"; Stripe Entitlements API; SQWAD pricing figure
+- /websites-for/mortgage-brokers (guide 1,496, 6 FAQs) Reg G 1007.105 NMLS ID, B&P 10235.5, 10 CCR 1550, Reg Z 1026.24 trigger terms, FTC Safeguards Rule; not legal advice; no claim of building for the industry
+- /websites-for/locksmiths (guide 1,362, 6 FAQs) B&P 6980.64 license number in ads, BSIS vehicle display, Google Advanced Verification for locksmiths, doorway spam policy; not legal advice; no claim of building for the industry
+- /fix/floot (guide 1,227) Floot: React/TS, Neon Postgres, Free/Pro $25/Power $100, code zip on paid plans, no GitHub sync
+- /fix/vibecode (guide 1,148) Vibecode: native Swift/Kotlin and web via Claude Code sandbox, Plus $20/Pro $50/Max $200, code download and GitHub on Pro
+Substitutions: Mocha (shutting down per its docs, getmocha.com unresponsive) and Orchids (DEPLOYMENT_PAUSED) replaced by Floot and Vibecode.
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 6 comparisons), 2 industry, 2 fix pages.
+
+Refresh: no post older than 30 days yet (oldest 2026-11-16; first eligible 12-16). Accuracy fix instead: /fix/cursor now notes Cursor was renamed Grok Build after the SpaceX acquisition, plus a FAQ (verified via several news reports 12-11).
+Optimization pass (Friday)
+- /blog/pwa-vs-native-app (pos 17.3, 115 imp, 19 AI imp; queries "pwa vs native app" pos 29.6, "do pwas work on ios" 6.3, "will pwa replace native apps" 52.3): retitled "PWA vs native app in 2026: do PWAs work on iPhone, and when to build native", new description, new sections "Is a PWA slower than a native app?" and "Will PWAs replace native apps?", new FAQ. updated 2026-12-11. Body 2,203 words.
+- /blog/quote-request-form-for-service-businesses (82 imp, page pos 25; "quote request form" 14.1, "quote request form questions" 33.5, "quote request form examples" 15.4, "how to test quote form routing" 46.7): retitled "Quote request form: what to ask, examples by trade, file uploads and routing", new section "What questions should a quote request form ask? Examples by trade" (printing from the real Artistic Printing tool, others as illustrations), new section "How do I test a quote form before launch?", new FAQ. updated 2026-12-11. Body 2,629 words.
+AI visibility: Friday; the panel B make-up was not run (browser time spent on Search Console). Panel B runs Wednesday 12-16. Fix queue empty.
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files and both optimized posts; no duplicate slugs; no dashes; all image paths exist.
+Follow-ups noted: Vibecode's llms.txt says "Anything is shutting down" (check /fix/anything next run); older posts naming Cursor (lovable-vs-cursor, cursor-vs-claude-code-vs-windsurf, claude-code-vs-codex) need the Grok Build rename when they become refresh-eligible.
+
+### Topic backlog additions
+Mon 2026-12-14 candidates
+- Websites: webflow-vs-wordpress? (check overlap with framer-vs-webflow and nextjs-vs-webflow), how-to-add-google-maps-to-a-website, website-for-a-new-business-checklist? (overlaps launch checklist; skip), how-to-write-an-about-page
+- Fix: supabase-jwt-expired, nextjs-cache-not-updating (revalidate), firebase-auth-invalid-credential, lovable-vs-v0? (check overlap with lovable-vs-bolt-vs-v0)
+- SaaS: saas-time-zones, react-email-vs-mjml (comparison), workos-vs-clerk? (check overlap with scim-vs-saml and better-auth-vs-clerk), saas-referral-program
+- Industry: chiropractors? exists; try hair-and-barber-shops? (check salons), interpreters-and-translation-services, private-investigators (BSIS PI license in ads); fix pages: verify active builders (e.g. Google Jules, Tempo Labs status)
+
+Expansion progress: 153/300

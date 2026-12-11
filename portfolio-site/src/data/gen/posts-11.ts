@@ -279,9 +279,10 @@ Build a web app first unless the core workflow happens on the phone, often, and 
   },
   {
     slug: 'pwa-vs-native-app',
-    title: 'PWA vs native app in 2026: what a web app can do on iPhone now',
-    description: 'PWA vs native app vs React Native: what progressive web apps can do on iPhone at the time of writing, including web push since iOS 16.4, with costs and trade-offs.',
+    title: 'PWA vs native app in 2026: do PWAs work on iPhone, and when to build native',
+    description: 'PWA vs native app: what web apps can do on iPhone and iOS 26 at the time of writing, push since iOS 16.4, speed, costs, and when React Native or native is worth it.',
     date: d,
+    updated: '2026-12-11',
     keywords: ['PWA vs native app', 'progressive web app vs native app', 'PWA on iPhone', 'iOS web push PWA', 'PWA vs React Native'],
     service: 'saas-mvp-development',
     shortAnswer: 'A PWA is a web app that can be installed, work offline and, on iPhone since iOS 16.4, receive push notifications once the user adds it to the Home Screen. Choose a PWA when reach, speed and one codebase matter most, and choose a native or React Native app when you need app store presence, deep device access or dependable background features.',
@@ -298,6 +299,7 @@ Build a web app first unless the core workflow happens on the phone, often, and 
       { q: 'Can I put a PWA in the App Store?', a: 'Not directly; you would need to wrap it in a native app, and Apple guideline 4.2 says an app should offer more than a repackaged website.' },
       { q: 'Is a PWA cheaper than a native app?', a: 'Generally yes, because a PWA is one web codebase with no store accounts, fees or review cycles, while native apps add per-platform builds and testing.' },
       { q: 'What does it cost to build a PWA-style web app MVP?', a: 'Thomas Osayi builds a launchable SaaS MVP web app with auth, dashboard, database and payments from $1,200 in about 21 days.' },
+      { q: 'Will PWAs replace native apps?', a: 'For booking, ordering, portals and dashboards a PWA now covers most needs, but apps built around the camera, location, background work or App Store discovery still benefit from going native or React Native.' },
     ],
     sources: [
       { title: 'Web Push for Web Apps on iOS and iPadOS', publisher: 'WebKit', url: 'https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/' },
@@ -352,6 +354,18 @@ A PWA falls short when you need store discovery, dependable background work, or 
 - Low-friction push on iPhone. Push works, but only after a manual install. If notifications drive your entire retention and most users are on iPhone, that install step will cost you users.
 - Browser differences. Not every API MDN lists works in every browser, so check support for each one you depend on before you promise a feature.
 - Camera-heavy capture. Web apps can take and upload photos, but a custom camera experience with filters and quick retakes is smoother in a native app.
+## Is a PWA slower than a native app?
+For the kind of screens most small businesses and SaaS products need (lists, forms, dashboards, booking and checkout), a well built PWA feels as fast as a native app, and the slowness people notice usually comes from the code, not the platform.
+A PWA runs inside the browser engine, and on iPhone that is Safari's WebKit for Home Screen web apps. Native code still wins where the work is heavy: 3D graphics, long video processing, complex animations running at the same time as other work, or anything that has to keep running in the background after the user leaves the app. For everything else, the things that decide perceived speed are the same ones I check on any web project:
+- How much JavaScript loads before the first screen appears.
+- Whether data is fetched once and cached, or refetched on every tap.
+- Whether images are sized and compressed for phones.
+- Whether a service worker serves the app shell offline, so a repeat launch does not wait on the network.
+When a founder tells me their web app feels slow on a phone, the fix is almost always one of those four, and "Why is my website slow?" walks through how to find which. Rewriting the product as a native app to fix a heavy bundle trades a one week fix for a multi month rebuild.
+## Will PWAs replace native apps?
+No, not for every product, but they have already replaced the need for a native app in a lot of cases where a business only wanted one for notifications or a Home Screen icon.
+The direction of travel is clear: iOS added web push in 16.4, Declarative Web Push followed, and iOS 26 opens Home Screen sites as web apps by default. Each change removed a reason to go native just to look and behave like an app. What PWAs still do not get is the App Store itself, with its search traffic, ratings and the trust that comes with a store listing, plus deep background and hardware access. Those are real advantages for consumer apps that live on the phone.
+So the realistic picture is two lanes rather than a winner. Products people reach through links, search and email, such as booking, ordering, portals and B2B dashboards, keep moving to the web. Products people open many times a day, built around the camera, location or background activity, keep going native or React Native. If you are unsure which lane you are in, look at how your first customers will actually find and reopen the product.
 ## Can I start with a PWA and go native later?
 Yes, and it is often the smartest order, as long as the backend is designed so a second client can use it.
 The expensive part of any app is the data model, the access rules and the business logic. If those live in a backend such as Firebase or a Postgres database behind an API, a PWA and a later React Native app can share them completely. The mobile app becomes a new set of screens, not a new product. Teams that put business logic inside page components end up copying it, which is where the second build gets expensive.
