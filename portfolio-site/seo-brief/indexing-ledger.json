@@ -1739,10 +1739,15 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-09"
+    },
+    "https://thomasosayi.com/blog/how-to-add-a-blog-to-an-existing-website": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-10"
     }
   },
   "report": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "indexed": 283,
     "not_indexed": 16,
     "reasons": {
