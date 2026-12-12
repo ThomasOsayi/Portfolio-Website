@@ -6,7 +6,7 @@
 //  - intro: lib/patterns/role-rotator, a two-line title cycling what I build, with letter-lift
 //  - collection: lib/patterns/depth-cloud, the work flying past as you keep walking
 //  - the wall: every client site hung with a museum placard, plus one empty frame
-//  - please touch: four tiny working demos (mini-dash-cards, booking-widget) in Demos.tsx
+//  - please touch: working replicas lifted from the real repos, built in by an agent swarm (Exhibits.tsx)
 //  - follow the line: lib/patterns/scroll-snake, a floor line that draws through the four steps
 //  - questions, and the way out; lib/patterns/dot-cursor
 // Copy and project data come from data/projects.ts.
@@ -20,7 +20,7 @@ import { depthCloud } from "@/lib/patterns/depth-cloud";
 import { scrollSnake, snakeStatic } from "@/lib/patterns/scroll-snake";
 import { makeDotCursor } from "@/lib/patterns/dot-cursor";
 import type { Room } from "@/lib/patterns/gallery-room";
-import Demos from "./Demos";
+import Exhibits from "./Exhibits";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -306,15 +306,8 @@ export default function Gallery({ products, clients, email, calendly, children }
           </ul>
         </section>
 
-        {/* ---------- please touch ---------- */}
-        <section id="services" className="wk-touch" aria-label="Services">
-          <div className="wk-wall-head">
-            <p className="wk-label wk-rise">Services</p>
-            <h2 className="wk-h2 wk-rise">Please touch.</h2>
-            <p className="wk-sub wk-rise">Most galleries ask you not to. These four are small working versions of what I build, so try them.</p>
-          </div>
-          <Demos />
-        </section>
+        {/* ---------- please touch: the working collection ---------- */}
+        <Exhibits clients={clients} />
 
         {/* ---------- follow the line ---------- */}
         <section id="process" className="wk-proc" aria-label="Process">
