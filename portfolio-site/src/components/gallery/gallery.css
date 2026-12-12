@@ -151,6 +151,8 @@ html:has(.wk), html:has(.wk) body { background: #f2f2ef; }
 @media (min-width: 1000px) {
   .ex-b { grid-column: 1 / span 5; }
   .ex-c { grid-column: 6 / span 7; }
+}
+@media (min-width: 1240px) {
   .ex-a { grid-template-columns: minmax(0, 0.34fr) minmax(0, 1fr); align-items: start; gap: 40px; }
   .ex-a .ex-head { position: sticky; top: 110px; }
   .ex-d { grid-template-columns: minmax(0, 1fr) minmax(0, 0.34fr); align-items: start; gap: 40px; }
