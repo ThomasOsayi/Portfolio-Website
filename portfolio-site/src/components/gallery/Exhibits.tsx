@@ -174,7 +174,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
   useEffect(() => {
     const R = root.current!, L = layer.current!;
     const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const s = new Swarm(R, L, { label: "AGENT" });
+    const s = new Swarm(R, L, { label: "AGENT", pace: 2.4 });
     const els = Array.from(R.querySelectorAll<HTMLElement>("[data-build]"));
     const blocks = new Map<HTMLElement, Block>();
     els.forEach((el) => blocks.set(el, s.split(el)));
@@ -202,7 +202,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
         const b = blocks.get(e.target as HTMLElement)!;
         s.write(b, Math.random() * 140);
         // failsafe: if the frame loop is throttled (background tab, low power), land the text anyway
-        timers.push(setTimeout(() => { if (!b.done) s.finish(b); }, 2600));
+        timers.push(setTimeout(() => { if (!b.done) s.finish(b); }, 6000));
       }), { rootMargin: "0px 0px -12% 0px" });
       els.forEach((e) => io!.observe(e));
     }

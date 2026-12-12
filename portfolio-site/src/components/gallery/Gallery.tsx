@@ -152,7 +152,7 @@ export default function Gallery({ products, clients, email, calendly, children }
     /* ---------- follow the line: scroll snake ---------- */
     const box = R.querySelector<HTMLElement>(".wk-line")!;
     const svg = box.querySelector("svg")!, path = box.querySelector<SVGPathElement>("path")!;
-    const stops = [...box.querySelectorAll<HTMLElement>(".wk-stop")];
+    const stops = [...box.querySelectorAll<HTMLElement>(".wk-stop, .wk-obj")];
     let snakeKill: (() => void) | null = null;
     const buildLine = () => {
       snakeKill?.();
@@ -170,7 +170,17 @@ export default function Gallery({ products, clients, email, calendly, children }
         path.setAttribute("d", `M ${x1} 0 ${cross(x1, x2, m[0])} ${cross(x2, x1, m[1])} ${cross(x1, x2, m[2])} V ${h}`);
       }
       if (RM) { snakeStatic([path]); stops.forEach((s) => s.classList.add("is-on")); return; }
-      snakeKill = scrollSnake(box, [path], { line: 0.62, min: 0, ease: 0.14 });
+      const L = path.getTotalLength(), you = box.querySelector<HTMLElement>(".wk-you")!;
+      snakeKill = scrollSnake(box, [path], {
+        line: 0.62, min: 0, ease: 0.09,
+        // a "You" cursor rides the head of the line, so the visitor is the one walking the route
+        onUpdate: (d) => {
+          const pt = path.getPointAtLength(Math.max(0.001, d) * L);
+          you.style.transform = `translate3d(${pt.x.toFixed(1)}px, ${pt.y.toFixed(1)}px, 0)`;
+          you.classList.toggle("is-on", d > 0.004 && d < 0.996);
+          you.classList.toggle("is-flip", pt.x < box.clientWidth / 2); // label goes toward the wall, away from the copy
+        },
+      });
     };
     buildLine();
     let lw = box.clientWidth;
@@ -317,6 +327,46 @@ export default function Gallery({ products, clients, email, calendly, children }
           </div>
           <div className="wk-line">
             <svg aria-hidden preserveAspectRatio="none"><path fill="none" /></svg>
+            <span className="wk-you" aria-hidden><svg viewBox="0 0 14 20"><path d="M1 1 L1 16.5 L5 12.8 L8 19 L10.6 17.8 L7.7 11.7 L13 11.7 Z" strokeLinejoin="round" /></svg><b>You</b></span>
+            {/* the object waiting at each stop, on the empty side of the room */}
+            <div className="wk-obj is-right" style={{ top: `${STOPS[0] * 100}%` }}>
+              <div className="ob-cal">
+                <p className="ob-k">Calendar invite</p>
+                <p className="ob-t">Intro call with Thomas</p>
+                <p className="ob-s">Video call · your goals, audience and budget</p>
+                <div className="ob-days" aria-hidden>{["M", "T", "W", "T", "F"].map((d, i) => <span key={i} className={i === 2 ? "is-on" : ""}>{d}</span>)}</div>
+                <a href={calendly} target="_blank" rel="noopener" className="ob-btn" data-cursor-label="Book">Pick a time ↗</a>
+              </div>
+            </div>
+            <div className="wk-obj is-left" style={{ top: `${STOPS[1] * 100}%` }}>
+              <div className="ob-plan">
+                <p className="ob-k">Page plan · before any code</p>
+                <div className="ob-wire" aria-hidden>
+                  <i className="w-nav" /><i className="w-hero"><b>Hero</b></i>
+                  <i className="w-a"><b>Services</b></i><i className="w-b"><b>Work</b></i>
+                  <i className="w-c"><b>Contact</b></i>
+                </div>
+              </div>
+            </div>
+            <div className="wk-obj is-right" style={{ top: `${STOPS[2] * 100}%` }}>
+              <div className="ob-prev">
+                <p className="ob-k">Progress link</p>
+                <div className="ob-url"><span className="ob-dot" />yourbusiness-preview.vercel.app</div>
+                <ul aria-hidden>
+                  <li><i />Homepage</li><li><i />Services pages</li><li><i />Booking form</li><li className="is-wip"><i />Gallery</li>
+                </ul>
+                <p className="ob-s">Example link. You get a real one on day one of the build.</p>
+              </div>
+            </div>
+            <div className="wk-obj is-left" style={{ top: `${STOPS[3] * 100}%` }}>
+              <div className="ob-launch">
+                <p className="ob-k">Opening night checklist</p>
+                <ul>
+                  <li><i />Speed check</li><li><i />SEO check</li><li><i />Domain connected</li><li><i />Live</li>
+                </ul>
+                <p className="ob-live">Doors open</p>
+              </div>
+            </div>
             {STEPS.map((s, i) => (
               <div key={s.t} className={`wk-stop ${i % 2 ? "is-right" : "is-left"}`} style={{ top: `${STOPS[i] * 100}%` }}>
                 <i />

@@ -65,11 +65,14 @@ export class Swarm {
   counter = 1;
   raf = 0;
   last = 0;
+  /** time multiplier: 1 matches the reference, higher is calmer (flights, typing and exits all slow down) */
+  pace = 1;
   reduce: boolean;
 
   label: string;
 
-  constructor(root: HTMLElement, layer: HTMLElement, opts: { label?: string } = {}) {
+  constructor(root: HTMLElement, layer: HTMLElement, opts: { label?: string; pace?: number } = {}) {
+    this.pace = Math.max(0.5, opts.pace ?? 1);
     this.label = opts.label ?? "AGENT";
     this.root = root;
     this.layer = layer;
@@ -210,12 +213,12 @@ export class Swarm {
       // measured on the reference: cursors swoop in from ~300-700px away (often off-screen),
       // decelerate, park while their phrase types, then swoop away
       const ang = rand(0, Math.PI * 2);
-      const dist = rand(420, 900);
+      const dist = rand(420, 900) / Math.sqrt(this.pace);
       a.sx = a.x = target.x + Math.cos(ang) * dist;
       a.sy = a.y = target.y + Math.sin(ang) * dist * 0.75;
       a.tx = target.x;
       a.ty = target.y;
-      a.dur = rand(0.28, 0.42);
+      a.dur = rand(0.28, 0.42) * this.pace;
       a.rate = (to - from + 1) / dur;
       a.state = "in";
       this.agents.push(a);
@@ -270,7 +273,7 @@ export class Swarm {
         a.tx = target.x;
         a.ty = target.y;
         a.block = b;
-        a.rate = b.chars.length / rand(0.3, 0.45);
+        a.rate = b.chars.length / (rand(0.3, 0.45) * this.pace);
         a.state = "in";
         this.agents.push(a);
       }, delay);
@@ -280,8 +283,8 @@ export class Swarm {
     b.left = parts.length;
     parts.forEach(([f, t], k) => {
       // phrases land within ~0.15-0.35s each, staggered slightly, so a block finishes inside ~0.7s
-      const dur = Math.min(0.35, Math.max(0.12, (t - f + 1) / 90)) * rand(0.85, 1.1);
-      this.spawnWriter(b, f, t, dur, delay + k * rand(10, 35) + rand(0, 60));
+      const dur = Math.min(0.35, Math.max(0.12, (t - f + 1) / 90)) * rand(0.85, 1.1) * this.pace;
+      this.spawnWriter(b, f, t, dur, delay + (k * rand(10, 35) + rand(0, 60)) * this.pace);
     });
   }
 
@@ -296,9 +299,9 @@ export class Swarm {
         a.y = area.y + rand(0, area.h);
         a.tx = a.x;
         a.ty = a.y;
-        a.ease = 0.2;
+        a.ease = 0.2 / this.pace;
         a.state = "wander";
-        a.life = rand(0.5, 1.0);
+        a.life = rand(0.5, 1.0) * this.pace;
         this.agents.push(a);
       }, i * rand(40, 140));
     }
@@ -322,7 +325,7 @@ export class Swarm {
     a.sy = a.y;
     a.tx = a.x + Math.cos(ang) * dist;
     a.ty = a.y + Math.sin(ang) * dist * 0.75;
-    a.dur = rand(0.32, 0.45);
+    a.dur = rand(0.32, 0.45) * this.pace;
     a.el.classList.add("gone");
   }
 
@@ -363,7 +366,7 @@ export class Swarm {
           a.tx = c.x;
           a.ty = c.y;
         }
-        if (a.ghost || a.t > 0.2 || Math.hypot(a.tx - a.x, a.ty - a.y) < 14) {
+        if (a.ghost || a.t > 0.2 * this.pace || Math.hypot(a.tx - a.x, a.ty - a.y) < 14) {
           a.state = "write";
           a.t = 0;
           a.ease = 0.1;
