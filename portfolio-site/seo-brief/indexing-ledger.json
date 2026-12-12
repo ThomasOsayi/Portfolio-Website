@@ -1744,10 +1744,92 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-10"
+    },
+    "https://thomasosayi.com/blog/is-squarespace-good-for-seo": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/pagespeed-insights-score-explained": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/live-chat-vs-contact-form": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/lovable-github-sync-not-working": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/vercel-404-not-found-after-deploy": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/remove-env-file-from-git-history": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/vercel-vs-cloudflare-pages": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/saas-in-app-notifications": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/monthly-vs-annual-pricing-saas": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/stripe-idempotency-keys": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/saas-status-page": {
+      "requested": [
+        "2026-12-11"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/sentry-nextjs-setup": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-11"
     }
   },
   "report": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "indexed": 283,
     "not_indexed": 16,
     "reasons": {
