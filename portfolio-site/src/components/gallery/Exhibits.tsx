@@ -202,7 +202,19 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
       }), { rootMargin: "0px 0px -12% 0px" });
       els.forEach((e) => io!.observe(e));
     }
-    return () => { io?.disconnect(); s.destroy(); };
+    // failsafe: a jump (anchor link, fast fling) can carry a block past the viewport without it ever
+    // intersecting. Anything already above the screen is finished instantly so no exhibit stays hidden.
+    let raf = 0;
+    const sweep = () => {
+      raf = 0;
+      blocks.forEach((b, el) => {
+        if (b.done || b.started) return;
+        if (el.getBoundingClientRect().bottom < 0) { io?.unobserve(el); s.finish(b); }
+      });
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(sweep); };
+    if (!RM) { addEventListener("scroll", onScroll, { passive: true }); sweep(); }
+    return () => { io?.disconnect(); removeEventListener("scroll", onScroll); cancelAnimationFrame(raf); s.destroy(); };
   }, []);
 
   return (
