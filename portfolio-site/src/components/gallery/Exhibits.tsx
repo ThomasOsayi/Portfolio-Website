@@ -193,12 +193,16 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
     });
 
     let io: IntersectionObserver | null = null;
+    const timers: ReturnType<typeof setTimeout>[] = [];
     if (RM) { blocks.forEach((b) => s.finish(b)); R.querySelectorAll(".ex").forEach((e) => e.classList.add("is-built")); }
     else {
       io = new IntersectionObserver((es) => es.forEach((e) => {
         if (!e.isIntersecting) return;
         io?.unobserve(e.target);
-        s.write(blocks.get(e.target as HTMLElement)!, Math.random() * 140);
+        const b = blocks.get(e.target as HTMLElement)!;
+        s.write(b, Math.random() * 140);
+        // failsafe: if the frame loop is throttled (background tab, low power), land the text anyway
+        timers.push(setTimeout(() => { if (!b.done) s.finish(b); }, 2600));
       }), { rootMargin: "0px 0px -12% 0px" });
       els.forEach((e) => io!.observe(e));
     }
@@ -208,13 +212,13 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
     const sweep = () => {
       raf = 0;
       blocks.forEach((b, el) => {
-        if (b.done || b.started) return;
+        if (b.done) return;
         if (el.getBoundingClientRect().bottom < 0) { io?.unobserve(el); s.finish(b); }
       });
     };
-    const onScroll = () => { if (!raf) raf = requestAnimationFrame(sweep); };
+    const onScroll = () => { if (!raf) raf = window.setTimeout(sweep, 80); };
     if (!RM) { addEventListener("scroll", onScroll, { passive: true }); sweep(); }
-    return () => { io?.disconnect(); removeEventListener("scroll", onScroll); cancelAnimationFrame(raf); s.destroy(); };
+    return () => { io?.disconnect(); removeEventListener("scroll", onScroll); clearTimeout(raf); timers.forEach(clearTimeout); s.destroy(); };
   }, []);
 
   return (
