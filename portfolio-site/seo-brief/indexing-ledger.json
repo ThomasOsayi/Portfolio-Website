@@ -1826,10 +1826,15 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-11"
+    },
+    "https://thomasosayi.com/blog/how-to-set-up-google-search-console": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-12"
     }
   },
   "report": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "indexed": 283,
     "not_indexed": 16,
     "reasons": {
@@ -1843,6 +1848,7 @@
     "2026-11-25",
     "2026-11-29",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-12"
   ]
 }
