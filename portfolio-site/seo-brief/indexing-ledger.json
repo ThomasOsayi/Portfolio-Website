@@ -1831,16 +1831,98 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-12"
+    },
+    "https://thomasosayi.com/blog/blank-white-screen-after-deploy": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/firestore-query-requires-an-index": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/nextjs-vs-react-router-v7": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/nextjs-window-is-not-defined": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/pgvector-vs-pinecone": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/replit-vs-cursor": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/saas-plan-limits-and-entitlements": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/scim-vs-saml": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/small-business-website-security-checklist": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/trpc-vs-server-actions": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/web-design-contract-what-to-include": {
+      "requested": [
+        "2026-12-13"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/wordpress-vs-wix": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-13"
     }
   },
   "report": {
-    "date": "2026-12-12",
-    "indexed": 283,
-    "not_indexed": 16,
+    "date": "2026-12-13",
+    "indexed": 302,
+    "not_indexed": 26,
     "reasons": {
-      "Crawled - currently not indexed": 15,
-      "Not found (404)": 1,
-      "Discovered - currently not indexed": 0
+      "Crawled - currently not indexed": 17,
+      "Discovered - currently not indexed": 8,
+      "Not found (404)": 1
     }
   },
   "quota_exceeded": [
