@@ -750,3 +750,53 @@ Mon 2026-12-14 candidates
 - Industry: chiropractors? exists; try hair-and-barber-shops? (check salons), interpreters-and-translation-services, private-investigators (BSIS PI license in ads); fix pages: verify active builders (e.g. Google Jules, Tempo Labs status)
 
 Expansion progress: 153/300
+
+## 2026-12-14 (Monday)
+
+Search Console (last 28 days, data through 12-12)
+- Clicks 22 (prev 18 on 12-11), impressions 16.8K (prev 15.7K), CTR 0.1%, avg position 24.1 (prev 23.3). 836 queries (prev 683).
+- Clicks: homepage 5, stripe-usage-based-billing 2 (393 imp), nextjs-image-hostname-not-configured 2, firebase-security-rules-checklist 1 (8,644 imp; "firebase best practices" 7,883 imp), online-booking 1, embed-google-reviews-on-website 1, github-actions-failing-after-ai-changes 1, stripe-checkout-vs-payment-element 1 (new, 142 imp), toast-vs-squarespace 1, /fix/gemini-cli 1, shopify-app-vs-standalone-saas 1 (pos 12.9), nextjs-server-actions-not-working 1, export-bolt-project-to-github 1 (pos 10.1), saas-onboarding-flow 1, google-workspace-vs-microsoft-365 1, /fix/dyad 1.
+- MVP cost cluster still pos 60 to 70 (how-much-does-a-saas-mvp-cost 1,014 imp, pos 64.6). Weak-CTR candidates for Friday: stripe-test-mode-to-live-mode-checklist (374 imp, pos 15.9; "stripe live mode" pos 8.2), firestore-missing-or-insufficient-permissions (132 imp, pos 11.3), "custom booking site" pos 21.7, "toast website builder" pos 21.9.
+- Generative AI report: 395 AI feature impressions (prev 359), 4 clicks (prev 3).
+- Sitemaps: /sitemap.xml Success, last read Dec 13, 340 discovered. No resubmit.
+- Page indexing (report updated 12-10, matches ledger 12-13): 302 indexed (prev 283), 26 not indexed: 17 Crawled - currently not indexed, 8 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" for project portfolio-website; AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed went from 15 to 25 (+10) while 17 pages were published 12-11. Growth below pages published, first rise after a fall; no throttle, full batch. Watch on Wednesday: a second rise faster than publishing would trigger halving.
+
+Published (17 new pages, sources verified 2026-12-14)
+- /blog/webflow-vs-wordpress (2,197 words, websites) comparison incl. custom Next.js; Webflow Starter free / Basic $15 / Premium $25 (yearly), Workspace Freelancer $16 / Core $19, code export limits; WordPress.com $4 to $45
+- /blog/wix-vs-squarespace (1,974, websites) comparison; Wix Light $17 / Core $29 / Business $39 / Elite $159 (yearly); Squarespace Basic $19 to Advanced $99 (annual), store fees and card rates; Astiglow figure
+- /blog/how-to-add-google-maps-to-a-website (2,033, websites) "how to embed Google Maps on a website"; Maps Embed API free with key, Maps JS API Dynamic Maps 10,000 free events, GBP service areas
+- /blog/how-to-write-an-about-page (1,886, websites) "about us page for a small business"; Organization structured data, helpful content guidance; Astiglow and Artistic Printing figures
+- /blog/supabase-jwt-expired (2,185, fix) session docs (1h default, refresh token reuse 10s), @supabase/ssr, getClaims vs getUser, signing keys
+- /blog/nextjs-page-not-updating-after-deploy (1,940, fix) Next.js 16 cacheComponents, revalidateTag(tag, 'max'), updateTag, x-nextjs-cache; removed a decorative TheHoopGang figure in review
+- /blog/firebase-auth-invalid-credential (1,800, fix) email enumeration protection (default since 2023-09-15), authorized domains; NOM poster figure
+- /blog/figma-make-vs-lovable (1,776, fix) comparison; Figma AI credits per seat, Make GitHub push one way, Lovable Pro $25 / Business $50
+- /blog/react-email-vs-mjml (2,183, saas) comparison; React Email 6.11.20 (single package since 6.0), MJML 5.4.1, caniemail dark mode
+- /blog/saas-time-zones (1,951, saas) Temporal in Chrome/Edge 144, Firefox 139, Node 26; Vercel cron UTC and Schedules; FieldOps and Astiglow figures
+- /blog/saas-referral-program (1,772, saas) comparison; Rewardful $49/$99, Tolt $99/$199, FirstPromoter from $49, Stripe promotion codes; not tax advice
+- /blog/stripe-multi-currency-pricing (1,831, saas) Adaptive Pricing (2 to 4% paid by customer), currency_options, US fees +1.5% intl +1% conversion; SQWAD pricing figure
+- /blog/saas-changelog-and-release-notes (1,825, saas) Beamer, Canny, LaunchNotes prices, Next.js MDX
+- /websites-for/private-investigators (guide 1,481, 6 FAQs) B&P 7534 license number in ads, 7539, BSIS FAQ, process server registration and AB 747, FCRA; not legal advice; no claim of building for the industry
+- /websites-for/translation-and-interpreting-services (guide 1,335, 6 FAQs) ATA certified translation, California court interpreter certified vs registered, hreflang; Artistic Printing contact figure as comparable quote intake
+- /fix/bubble (guide 1,197) Bubble AI app generator and Agent, Free/Starter $32/Growth $119/Team $349 (annual), no code export, separate live database
+- /fix/jules (guide 1,161) framed as moving off: Google shuts Jules down 2026-12-31 (read-only since 11-11), export via @google/jules CLI, jules-export folder holds secrets. Retire or re-date after January.
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 5 comparisons), 2 industry, 2 fix pages. Tempo Labs rejected (now a component design tool per YC; site unreachable).
+Review fixes: corrected two source URLs (an encoded /%73earch/ path and an ?authuser= copy), removed one decorative figure.
+
+Refresh / accuracy fix: no post older than 30 days yet (oldest 2026-11-16, first eligible 12-16). Instead a substantive accuracy update to /fix/rocket: Rocket.new announced on 2026-11-28 that it shuts down 2026-12-31 (credit features off after 12-05, hosted sites offline at shutdown; YourStory and NewsBytes). Retitled "Rocket is shutting down: move your Rocket app...", new meta, new first section on the shutdown, replaced the credits-loop section with fixing in code, migration steps before 12-31, new FAQ, removed the GitHub sync FAQ. Guide 1,366 words. (ToolFix has no `updated` field; sitemap lastmod is build time.)
+Optimization pass: Monday, skipped. AI visibility: Monday, skipped (Wednesday 12-16 runs panel B, overdue).
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only). No AI crawler blocked.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files and tools-gen-5.ts; no duplicate slugs; no dashes; all image paths exist.
+Mention action suggested to Thomas: LinkedIn post on the Rocket.new and Google Jules shutdowns (both 2026-12-31) with a short export checklist, linking /fix/rocket and /fix/jules.
+
+### Topic backlog additions
+Wed 2026-12-16 candidates
+- Websites: website-redesign-cost (check overlap with how-much-does-a-small-business-website-cost), how-to-add-a-booking-button-to-google-business-profile, godaddy-vs-squarespace? (check overlap with godaddy-website-builder-vs-custom), website-for-a-new-business-checklist? (skip if overlaps launch checklist)
+- Fix: lovable-edge-function-error (check overlap with supabase-edge-function-errors), nextjs-image-not-loading-on-vercel (check overlap with nextjs-image-hostname-not-configured), supabase-auth-redirect-url-localhost, rocket-new-alternatives? (only if not competing with /fix/rocket; probably fold into it)
+- SaaS: stripe-customer-portal-vs-custom-billing-page (comparison), saas-api-keys-for-customers, webhooks-for-your-saas-customers, workos-vs-auth0? (check overlap)
+- Industry: interior-painters? (check roofers-and-general-contractors), hvac exists; try notaries-and-apostille-services, piano-and-music-teachers? (check music-schools); fix pages: verify active builders (Tempo rejected 12-14)
+- Refresh eligible from 12-16: posts dated 2026-11-16/17; first candidates lovable-vs-cursor, cursor-vs-claude-code-vs-windsurf (Grok Build rename), and anything naming Rocket or Jules.
+
+Expansion progress: 170/300
