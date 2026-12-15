@@ -230,7 +230,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
       <div className="ex-layer" ref={layer} aria-hidden />
       <div className="wk-wall-head">
         <p className="wk-label" data-build>Services · the working collection</p>
-        <h2 className="wk-h2" data-build>Please touch.</h2>
+        <h2 className="wk-h2" data-build>Please<br /><em>touch.</em></h2>
         <p className="wk-sub" data-build>Most galleries ask you not to. Everything in this room is a working piece of something I actually built and shipped, lifted from its code. Go ahead.</p>
       </div>
 

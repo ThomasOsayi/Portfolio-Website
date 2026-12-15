@@ -10,6 +10,10 @@
 //  - follow the line: lib/patterns/scroll-snake, a floor line that draws through the four steps
 //  - the wall is lit: a spotlight pool behind every frame, glass that tilts and glares under the cursor;
 //    own products use lib/patterns/row-preview; the numbers wall uses lib/patterns/count-up
+//  - each frame on the wall plays through the client's real pages while hovered (lib/patterns/hover-story)
+//    and its spotlight pool picks up the colour of the piece, like light bouncing off it
+//  - section titles rise line by line (lib/patterns/line-rise); a room label in the corner says where
+//    you are in the building (lib/patterns/scramble-label)
 //  - questions, then the way out: the same gallery-room run backwards. You pull back out of a screen
 //    showing "No. 10, your business", through the room and into the dark. lib/patterns/dot-cursor
 // Copy and project data come from data/projects.ts.
@@ -24,6 +28,9 @@ import { scrollSnake, snakeStatic } from "@/lib/patterns/scroll-snake";
 import { makeDotCursor } from "@/lib/patterns/dot-cursor";
 import { rowPreview } from "@/lib/patterns/row-preview";
 import { countUp } from "@/lib/patterns/count-up";
+import { attachHoverStory } from "@/lib/patterns/hover-story";
+import { lineRise } from "@/lib/patterns/line-rise";
+import { makeScramble } from "@/lib/patterns/scramble-label";
 import type { Room } from "@/lib/patterns/gallery-room";
 import Exhibits from "./Exhibits";
 
@@ -54,6 +61,23 @@ const NUMS: { n: number; pre?: string; suf?: string; dec?: number; t: string }[]
   { n: 500, pre: "$", suf: "K+", t: "creator-attributed revenue tracked on SQWAD" },
   { n: 50, suf: "+", t: "creators run through the HoopGang portal" },
   { n: 3.7, suf: "x", dec: 1, t: "return on ad spend across 759 creator ads, from SQWAD's published TheHoopGang case study" },
+];
+// more of each client's site (public/shots), played inside its frame while you hover it
+const TOUR: Record<string, string[]> = {
+  vencare: ["home-s1", "home-s2", "home-s3", "home-s5"],
+  phmg: ["home-s1", "home-s2", "home-s4", "home-s5"],
+  scopro: ["home-s1", "home-s2", "home-s4", "apply"],
+  serenity: ["home-s1", "home-s2", "home-s3", "home-s5"],
+  laceup: ["home-s1", "shop", "products-reversible-mesh-jersey", "size-guide"],
+  newyorknook: ["home-s1", "home-s2", "order", "catering"],
+  artistic: ["home-s1", "services", "portfolio", "home-s4"],
+  astiglow: ["home-s1", "services", "packages", "book"],
+};
+const tourOf = (img: string) => { const k = img.replace(/^.*\//, "").replace(/\.\w+$/, ""); return (TOUR[k] ?? []).map((t) => `/shots/${k}-${t}.jpg`); };
+// the rooms, for the label in the corner: [selector, name]
+const ROOMS: [string, string][] = [
+  [".wk-intro", "Lobby"], [".wk-cloud", "The collection"], [".wk-wall", "The wall"], [".wk-nums", "Wall text"],
+  [".wk-touch", "Screening room"], [".wk-proc", "The floor"], [".wk-faq", "Front desk"],
 ];
 const fmtNum = (x: (typeof NUMS)[number]) => `${x.pre ?? ""}${x.n.toLocaleString("en-US", { minimumFractionDigits: x.dec ?? 0 })}${x.suf ?? ""}`;
 
@@ -287,6 +311,58 @@ export default function Gallery({ products, clients, email, calendly, children }
         kills.push(() => { f.removeEventListener("pointermove", mv); f.removeEventListener("pointerleave", out); });
       });
     }
+    /* the wall: each frame plays through the client's site while hovered; the extra pages load on first hover */
+    if (fine) R.querySelectorAll<HTMLElement>(".wk-hs").forEach((hs) => {
+      const fig = hs.closest("figure")!;
+      const load = () => hs.querySelectorAll<HTMLImageElement>("img[data-src]").forEach((im) => { im.src = im.dataset.src!; im.removeAttribute("data-src"); });
+      fig.addEventListener("pointerenter", load, { once: true });
+      const story = attachHoverStory(fig, { trigger: fig, duration: 1900, swap: 800 });
+      hs.classList.add("is-live");
+      kills.push(() => { fig.removeEventListener("pointerenter", load); story.kill(); });
+    });
+    /* bounce light: every spotlight pool takes a little colour from the piece hanging in it */
+    R.querySelectorAll<HTMLElement>(".wk-piece:not(.is-empty)").forEach((piece) => {
+      const im = piece.querySelector<HTMLImageElement>("img")!;
+      const read = () => {
+        try {
+          const c = document.createElement("canvas"); c.width = c.height = 28;
+          const g = c.getContext("2d", { willReadFrequently: true })!; g.drawImage(im, 0, 0, 28, 28);
+          const d = g.getImageData(0, 0, 28, 28).data; let R2 = 0, G2 = 0, B2 = 0, W = 0;
+          for (let i = 0; i < d.length; i += 4) {
+            const mx = Math.max(d[i], d[i + 1], d[i + 2]), mn = Math.min(d[i], d[i + 1], d[i + 2]);
+            const w = Math.pow((mx - mn) / 255, 2) * (0.3 + mx / 255) + 0.004; // bright, saturated pixels speak loudest
+            R2 += d[i] * w; G2 += d[i + 1] * w; B2 += d[i + 2] * w; W += w;
+          }
+          // it is light, not paint: keep the hue, lift it to full brightness, then wash it halfway to white
+          const mx2 = Math.max(R2, G2, B2) || 1;
+          const lift = (v: number) => Math.round(((v / mx2) * 255) * 0.62 + 255 * 0.38);
+          piece.style.setProperty("--bounce", `${lift(R2)}, ${lift(G2)}, ${lift(B2)}`);
+        } catch { /* keep the white pool */ }
+      };
+      if (im.complete && im.naturalWidth) read(); else im.addEventListener("load", read, { once: true });
+    });
+    /* section titles rise line by line */
+    kills.push(lineRise(R, { selector: "[data-rise]", duration: 1.15, amount: 0.16, enter: 0.9 }));
+    /* the room label: where you are in the building */
+    const roomEl = R.querySelector<HTMLElement>(".wk-room b")!, roomWrap = R.querySelector<HTMLElement>(".wk-room")!;
+    const rooms = ROOMS.map(([sel, name]) => ({ el: R.querySelector<HTMLElement>(sel)!, name }));
+    const scr = RM ? null : makeScramble(roomEl, { duration: 0.3, perChar: 0.012 });
+    let roomNow = -1, roomRaf = 0;
+    const probe = () => {
+      roomRaf = 0;
+      const mid = innerHeight * 0.6;
+      const i = rooms.findIndex((rm) => { const b = rm.el.getBoundingClientRect(); return b.top <= mid && b.bottom > mid; });
+      if (i === roomNow) return;
+      roomNow = i;
+      roomWrap.classList.toggle("is-on", i >= 0);
+      if (i < 0) return;
+      const t = `Room ${pad(i + 1)} / ${pad(rooms.length)} · ${rooms[i].name}`;
+      if (scr) scr.setText(t); else roomEl.textContent = t;
+    };
+    const onRoomScroll = () => { if (!roomRaf) roomRaf = requestAnimationFrame(probe); };
+    addEventListener("scroll", onRoomScroll, { passive: true }); probe();
+    kills.push(() => { removeEventListener("scroll", onRoomScroll); cancelAnimationFrame(roomRaf); scr?.kill(); });
+
     /* own products: a screenshot card trails the cursor over each row */
     kills.push(rowPreview(R.querySelector<HTMLElement>(".wk-own")!, { rows: "[data-preview]", size: [380, 238], radius: 2, className: "wk-rowprev" }));
     /* the numbers wall */
@@ -331,6 +407,8 @@ export default function Gallery({ products, clients, email, calendly, children }
         <a href="/start" className="wk-navbtn">Start a project</a>
       </header>
 
+      <p className="wk-room wk-label" aria-hidden><i /><b>Room 01</b></p>
+
       <main>
         {/* ---------- hero ---------- */}
         <section className="wk-hero" aria-label="Showreel">
@@ -352,7 +430,7 @@ export default function Gallery({ products, clients, email, calendly, children }
         <section className="wk-intro" aria-label="Introduction">
           <h1 className="wk-sr">Thomas Osayi, web designer and developer in Los Angeles. Custom websites, online stores, booking systems, client portals and web apps.</h1>
           <p className="wk-label">Thomas Osayi · Web design and development · Los Angeles</p>
-          <p className="wk-lead-in" aria-hidden>I design and build</p>
+          <p className="wk-lead-in" aria-hidden><em>I design and build</em></p>
           <div className="role" aria-hidden />
           <div className="wk-intro-foot">
             <p>For businesses that refuse to look average. One person, from the first call to launch: strategy, design, code and everything after.</p>
@@ -376,7 +454,7 @@ export default function Gallery({ products, clients, email, calendly, children }
             })}
             <div className="wk-cloud-txt">
               <p className="wk-label">The collection</p>
-              <h2>{clients.length} client sites.<br />{products.length} products of my own.</h2>
+              <h2>{clients.length} client sites.<br />{products.length} products <em>of my own.</em></h2>
               <p className="wk-label">Keep walking</p>
             </div>
           </div>
@@ -386,14 +464,21 @@ export default function Gallery({ products, clients, email, calendly, children }
         <section className="wk-wall" aria-label="Client work">
           <div className="wk-wall-head">
             <p className="wk-label wk-rise">On the wall</p>
-            <h2 className="wk-h2 wk-rise">Client work</h2>
+            <h2 className="wk-h2" data-rise>Client<br /><em>work</em></h2>
           </div>
           <div className="wk-hang">
             {clients.map((c, i) => (
               <a key={c.name} href={c.url} target="_blank" rel="noopener" className={`wk-piece ${wallSpan(i)}`} data-cursor-label="Visit">
                 <figure>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={c.image} alt={`${c.name}${c.accent} website`} loading="lazy" />
+                  <div className="wk-hs">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img data-hs-img src={c.image} alt={`${c.name}${c.accent} website`} loading="lazy" />
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    {tourOf(c.image).map((t) => <img key={t} data-hs-img data-src={t} alt="" />)}
+                  </div>
+                  {tourOf(c.image).length > 0 && (
+                    <span className="wk-hs-bars" aria-hidden>{[c.image, ...tourOf(c.image)].map((t) => <i key={t} data-hs-bar />)}</span>
+                  )}
                 </figure>
                 <span className="wk-placard">
                   <span className="wk-label">No. {pad(i + 1)}</span>
@@ -445,7 +530,7 @@ export default function Gallery({ products, clients, email, calendly, children }
         <section id="process" className="wk-proc" aria-label="Process">
           <div className="wk-wall-head">
             <p className="wk-label wk-rise">Process</p>
-            <h2 className="wk-h2 wk-rise">Follow the line.</h2>
+            <h2 className="wk-h2" data-rise>Follow the<br /><em>line.</em></h2>
           </div>
           <div className="wk-line">
             <svg aria-hidden preserveAspectRatio="none"><path fill="none" /></svg>
@@ -502,14 +587,21 @@ export default function Gallery({ products, clients, email, calendly, children }
 
         {/* ---------- questions ---------- */}
         <section className="wk-faq" aria-label="Questions">
-          <div>
+          <div className="wk-faq-head">
             <p className="wk-label wk-rise">Front desk</p>
-            <h2 className="wk-h2 wk-rise">Questions</h2>
+            <h2 className="wk-h2" data-rise>Ask<br /><em>anything.</em></h2>
+            <div className="wk-desk wk-rise">
+              <p>Not on the list? Ask me directly.</p>
+              <div>
+                <a href={`mailto:${email}`} className="wk-mail">{email}</a>
+                <a href={calendly} target="_blank" rel="noopener" className="wk-mail">Book an intro call ↗</a>
+              </div>
+            </div>
           </div>
           <div className="wk-faq-list wk-rise">
             {FAQS.map((f, i) => (
               <div key={f.q} className={`wk-qa${open === i ? " is-open" : ""}`}>
-                <button aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}><span>{f.q}</span><i aria-hidden /></button>
+                <button aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}><em aria-hidden>Q.{pad(i + 1)}</em><span>{f.q}</span><i aria-hidden /></button>
                 <div className="wk-qa-a" style={{ height: open === i ? (hs[i] ?? "auto") : 0 }}>
                   <div ref={(el) => { ans.current[i] = el; }}><p>{f.a}</p></div>
                 </div>
