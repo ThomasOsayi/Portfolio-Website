@@ -12,6 +12,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Client } from "@/data/projects";
 import { Swarm, type Block } from "@/lib/patterns/agent-swarm";
+import { softGlow } from "@/lib/patterns/glow-field";
 import { PortalDemo } from "./exhibits/PortalDemo";
 import "./exhibits/exhibits.css";
 
@@ -179,6 +180,9 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
     const blocks = new Map<HTMLElement, Block>();
     els.forEach((el) => blocks.set(el, s.split(el)));
     R.classList.add("is-armed");
+    // the light each screen throws on the dark wall, in its own colour
+    const LIT = ["#5fb8ff", "#f27a2a", "#dfe6ff", "#5fb8ff"];
+    R.querySelectorAll<HTMLElement>(".ex-glow").forEach((g, i) => g.style.setProperty("--glow", softGlow(LIT[i % LIT.length], 0.3)));
 
     // each exhibit's screen unveils once its title has been written
     R.querySelectorAll<HTMLElement>(".ex").forEach((ex) => {
@@ -237,7 +241,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
             <h3 data-build>A creator program, run from one portal.</h3>
             <p data-build>The brand approves creators, reviews their videos and sees which ads made money. Creators get samples, post, climb a leaderboard and get paid. Switch sides and click around: the Ads page shows TheHoopGang&apos;s real numbers, the rest is sample data.</p>
           </header>
-          <div className="ex-frame ex-screen"><PortalDemo /></div>
+          <div className="ex-frame-wrap"><i className="ex-glow" aria-hidden /><div className="ex-frame ex-screen"><PortalDemo /></div></div>
         </article>
 
         <article className="ex ex-b">
@@ -246,7 +250,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
             <h3 data-build>Gear, requested in two steps.</h3>
             <p data-build>The real request flow from TheHoopGang&apos;s creator portal, same copy and terms. Pick a size, accept the terms, send it.</p>
           </header>
-          <div className="ex-frame"><RequestProduct /></div>
+          <div className="ex-frame-wrap"><i className="ex-glow" aria-hidden /><div className="ex-frame"><RequestProduct /></div></div>
         </article>
 
         <article className="ex ex-c">
@@ -255,7 +259,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
             <h3 data-build>Every client site, in one browser.</h3>
             <p data-build>Each one designed from a blank page around the business. Switch tabs, then flip to Phone to load the live site at phone size.</p>
           </header>
-          <div className="ex-frame"><ClientBrowser clients={clients} /></div>
+          <div className="ex-frame-wrap"><i className="ex-glow" aria-hidden /><div className="ex-frame"><ClientBrowser clients={clients} /></div></div>
         </article>
 
         <article className="ex ex-d">
@@ -264,7 +268,7 @@ export default function Exhibits({ clients }: { clients: Client[] }) {
             <h3 data-build>A business that answers questions.</h3>
             <p data-build>The operating brain I built for TheHoopGang connects its store, ads and email, and answers in plain English. The tool names are the real ones; the figures here are samples.</p>
           </header>
-          <div className="ex-frame ex-screen ex-brain"><Brain /></div>
+          <div className="ex-frame-wrap"><i className="ex-glow" aria-hidden /><div className="ex-frame ex-screen ex-brain"><Brain /></div></div>
         </article>
       </div>
     </section>

@@ -8,7 +8,10 @@
 //  - the wall: every client site hung with a museum placard, plus one empty frame
 //  - please touch: working replicas lifted from the real repos, built in by an agent swarm (Exhibits.tsx)
 //  - follow the line: lib/patterns/scroll-snake, a floor line that draws through the four steps
-//  - questions, and the way out; lib/patterns/dot-cursor
+//  - the wall is lit: a spotlight pool behind every frame, glass that tilts and glares under the cursor;
+//    own products use lib/patterns/row-preview; the numbers wall uses lib/patterns/count-up
+//  - questions, then the way out: the same gallery-room run backwards. You pull back out of a screen
+//    showing "No. 10, your business", through the room and into the dark. lib/patterns/dot-cursor
 // Copy and project data come from data/projects.ts.
 import React, { useEffect, useRef, useState, type ReactNode } from "react";
 import Lenis from "lenis";
@@ -19,6 +22,8 @@ import { roleRotator, letterLift } from "@/lib/patterns/role-rotator";
 import { depthCloud } from "@/lib/patterns/depth-cloud";
 import { scrollSnake, snakeStatic } from "@/lib/patterns/scroll-snake";
 import { makeDotCursor } from "@/lib/patterns/dot-cursor";
+import { rowPreview } from "@/lib/patterns/row-preview";
+import { countUp } from "@/lib/patterns/count-up";
 import type { Room } from "@/lib/patterns/gallery-room";
 import Exhibits from "./Exhibits";
 
@@ -43,6 +48,36 @@ const STEPS = [
   { t: "Opening night", d: "Speed and SEO checks, launch, and support once you are live." },
 ];
 const STOPS = [0.07, 0.34, 0.62, 0.9];
+// Same figures and wording as the live site and SQWAD's published TheHoopGang case study.
+const NUMS: { n: number; pre?: string; suf?: string; dec?: number; t: string }[] = [
+  { n: 20, suf: "+", t: "products and sites shipped" },
+  { n: 500, pre: "$", suf: "K+", t: "creator-attributed revenue tracked on SQWAD" },
+  { n: 50, suf: "+", t: "creators run through the HoopGang portal" },
+  { n: 3.7, suf: "x", dec: 1, t: "return on ad spend across 759 creator ads, from SQWAD's published TheHoopGang case study" },
+];
+const fmtNum = (x: (typeof NUMS)[number]) => `${x.pre ?? ""}${x.n.toLocaleString("en-US", { minimumFractionDigits: x.dec ?? 0 })}${x.suf ?? ""}`;
+
+/** a title card for the exit room's screen, drawn with the page's own type */
+function exitCard(fam: string, bg: string, fg: string, dim: string, label: string, big: string[], sub: string) {
+  const c = document.createElement("canvas"); c.width = 1600; c.height = 900;
+  const g = c.getContext("2d")!;
+  g.fillStyle = bg; g.fillRect(0, 0, 1600, 900);
+  // on a tall phone the screen is cropped to its middle while you are still inside it, so set the type smaller
+  if (innerHeight > innerWidth) { g.translate(800, 450); g.scale(0.5, 0.5); g.translate(-800, -450); }
+  g.strokeStyle = dim; g.lineWidth = 2; g.setLineDash([14, 12]); g.strokeRect(230, 150, 1140, 560); g.setLineDash([]);
+  g.textAlign = "center"; g.textBaseline = "middle";
+  g.fillStyle = dim; g.font = `500 22px ui-monospace, Menlo, monospace`;
+  try { (g as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = "6px"; } catch { /* older browsers */ }
+  g.fillText(label.toUpperCase(), 800, 236);
+  try { (g as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = "-7px"; } catch { /* older browsers */ }
+  g.fillStyle = fg; g.font = `700 ${big.length > 1 ? 150 : 190}px ${fam}`;
+  big.forEach((l, i) => g.fillText(l.toUpperCase(), 800, 430 + (i - (big.length - 1) / 2) * 138));
+  try { (g as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = "0px"; } catch { /* older browsers */ }
+  g.fillStyle = dim; g.font = `500 26px ${fam}`;
+  g.fillText(sub, 800, 630);
+  return c.toDataURL("image/jpeg", 0.92);
+}
+
 const FAQS = [
   { q: "How much does a website cost?", a: "It depends on the scope. Every project gets a clear quote after a short intro call, before any work starts." },
   { q: "How long does it take?", a: "It depends on the size of the project. We agree on a timeline on the intro call, and you get progress links the whole way." },
@@ -53,6 +88,7 @@ const FAQS = [
 export default function Gallery({ products, clients, email, calendly, children }: Props) {
   const root = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
+  const exitCanvas = useRef<HTMLCanvasElement>(null);
   const [showing, setShowing] = useState(0);
   const [mode, setMode] = useState<"init" | "gl" | "still">("init");
   const [open, setOpen] = useState<number | null>(0);
@@ -134,6 +170,48 @@ export default function Gallery({ products, clients, email, calendly, children }
       })();
     }
 
+    /* ---------- the way out: the same room, walked backwards ---------- */
+    if (gl) {
+      R.classList.add("has-xroom");
+      const exit = R.querySelector<HTMLElement>(".wk-exit")!;
+      let xroom: Room | null = null;
+      const xapply = (p: number) => {
+        xroom?.setScroll(1 - clamp((p - 0.05) / 0.73));
+        exit.style.setProperty("--xwhite", (1 - clamp(p / 0.06)).toFixed(3));
+        exit.style.setProperty("--xcopy", clamp((p - 0.7) / 0.22).toFixed(3));
+        exit.classList.toggle("is-out", p > 0.78);
+      };
+      const xst = ScrollTrigger.create({ trigger: exit, start: "top top", end: "bottom bottom", onUpdate: (s2) => xapply(s2.progress), onRefresh: (s2) => xapply(s2.progress) });
+      kills.push(() => xst.kill());
+      // built only when the visitor gets close, so the hero never pays for it
+      const xio = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        xio.disconnect();
+        (async () => {
+          const fam = getComputedStyle(R).getPropertyValue("--f-display").trim() || "sans-serif";
+          try { await document.fonts.load(`700 150px ${fam}`); } catch { /* draw with whatever is loaded */ }
+          const { makeRoom } = await import("@/lib/patterns/gallery-room");
+          if (!alive) return;
+          const cards = [
+            exitCard(fam, "#f6f6f2", "#0a0a0a", "#8a8a84", `No. ${pad(clients.length + 1)} · Reserved`, ["Your", "business"], "This frame is empty on purpose."),
+            exitCard(fam, "#1638ff", "#ffffff", "rgba(255,255,255,.7)", "Next on this wall", ["Opening", "soon"], "Start a project and it is yours."),
+          ];
+          try {
+            xroom = await makeRoom(exitCanvas.current!, { images: cards, grade: null, shot: 4.4, scroll: "dolly", roomAt: 0.66 });
+          } catch { R.classList.remove("has-xroom"); ScrollTrigger.refresh(); return; }
+          if (!alive) { xroom.kill(); return; }
+          xroom.start(false, false);
+          xapply(xst.progress);
+          exit.classList.add("is-ready");
+          const onMove = (e: PointerEvent) => xroom?.pointer((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1);
+          if (fine) addEventListener("pointermove", onMove);
+          kills.push(() => { removeEventListener("pointermove", onMove); xroom?.kill(); });
+        })();
+      }, { rootMargin: "200% 0px" });
+      xio.observe(exit);
+      kills.push(() => xio.disconnect());
+    }
+
     /* ---------- intro: role rotator ---------- */
     const roleEl = R.querySelector<HTMLElement>(".role")!;
     const rot = roleRotator(roleEl, { roles: ROLES, hold: 2600, motion: () => !RM });
@@ -196,9 +274,38 @@ export default function Gallery({ products, clients, email, calendly, children }
       kills.push(() => tw.forEach((t) => { t.scrollTrigger?.kill(); t.kill(); }));
     }
 
+    /* the wall: glass. Frames lean toward the cursor and a glare follows it */
+    if (fine && !RM) {
+      R.querySelectorAll<HTMLElement>(".wk-piece:not(.is-empty) figure").forEach((f) => {
+        const mv = (e: PointerEvent) => {
+          const b = f.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+          f.style.setProperty("--ry", `${((x - 0.5) * 5).toFixed(2)}deg`); f.style.setProperty("--rx", `${((0.5 - y) * 4).toFixed(2)}deg`);
+          f.style.setProperty("--gx", `${(x * 100).toFixed(1)}%`); f.style.setProperty("--gy", `${(y * 100).toFixed(1)}%`);
+        };
+        const out = () => { f.style.setProperty("--ry", "0deg"); f.style.setProperty("--rx", "0deg"); };
+        f.addEventListener("pointermove", mv); f.addEventListener("pointerleave", out);
+        kills.push(() => { f.removeEventListener("pointermove", mv); f.removeEventListener("pointerleave", out); });
+      });
+    }
+    /* own products: a screenshot card trails the cursor over each row */
+    kills.push(rowPreview(R.querySelector<HTMLElement>(".wk-own")!, { rows: "[data-preview]", size: [380, 238], radius: 2, className: "wk-rowprev" }));
+    /* the numbers wall */
+    if (!RM) kills.push(countUp(R.querySelector<HTMLElement>(".wk-nums")!, { duration: 1.8, threshold: 0.5 }));
+
+    /* nav steps aside while you walk forward and comes back the moment you turn around */
+    let lastY = scrollY, acc = 0;
+    const onNavScroll = () => {
+      const y = scrollY, d = y - lastY; lastY = y;
+      acc = d > 0 === acc > 0 ? acc + d : d;
+      if (y < innerHeight * 0.5 || acc < -24) R.classList.remove("nav-away");
+      else if (acc > 90) R.classList.add("nav-away");
+    };
+    addEventListener("scroll", onNavScroll, { passive: true });
+    kills.push(() => removeEventListener("scroll", onNavScroll));
+
     /* reveals */
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -10% 0px" });
-    R.querySelectorAll(".wk-rise").forEach((el) => io.observe(el));
+    R.querySelectorAll(".wk-rise, .wk-piece").forEach((el) => io.observe(el));
     kills.push(() => io.disconnect());
 
     /* cursor (blends, so it reads on the dark hero and the white walls) */
@@ -310,10 +417,25 @@ export default function Gallery({ products, clients, email, calendly, children }
             <li className="wk-label">Also in the collection, my own products</li>
             {products.map((p) => (
               <li key={p.title}>
-                {p.url ? <a href={p.url} target="_blank" rel="noopener" data-cursor-label="Visit"><b>{p.title}</b><span>{p.tag}</span><em>↗</em></a> : <div><b>{p.title}</b><span>{p.tag}</span><em /></div>}
+                {p.url
+                  ? <a href={p.url} target="_blank" rel="noopener" data-cursor-label="Visit" data-preview={p.kind === "nom" ? "/work/nom-frame.jpg" : p.image}><b>{p.title}</b><span>{p.tag}</span><em>↗</em></a>
+                  : <div data-preview={p.kind === "nom" ? "/work/nom-frame.jpg" : p.image}><b>{p.title}</b><span>{p.tag}</span><em /></div>}
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* ---------- wall text: the numbers ---------- */}
+        <section className="wk-nums" aria-label="By the numbers">
+          <p className="wk-label wk-rise">Wall text · by the numbers</p>
+          <div className="wk-nums-grid">
+            {NUMS.map((x) => (
+              <div key={x.t} className="wk-rise">
+                <b data-count={x.n} data-pre={x.pre} data-suf={x.suf} data-dec={x.dec}>{fmtNum(x)}</b>
+                <span>{x.t}</span>
+              </div>
+            ))}
+          </div>
         </section>
 
         {/* ---------- please touch: the working collection ---------- */}
@@ -397,16 +519,32 @@ export default function Gallery({ products, clients, email, calendly, children }
         </section>
 
         {/* ---------- the way out ---------- */}
-        <section id="contact" className="wk-exit" aria-label="Contact">
-          <p className="wk-label wk-rise"><i /> Taking new projects</p>
-          <a href="/start" className="wk-exit-big" aria-label="Start a project" data-cursor-label="Start">
-            {["Start a", "project"].map((line) => (
-              <span className="wk-exit-line" key={line} aria-hidden>{Array.from(line).map((ch, k) => <span key={k}>{ch === " " ? " " : ch}</span>)}</span>
-            ))}
-          </a>
-          <div className="wk-exit-row wk-rise">
-            <a href={calendly} target="_blank" rel="noopener" className="wk-btn wk-btn-line"><i />Book an intro call<i /></a>
-            <a href={`mailto:${email}`} className="wk-mail">{email}</a>
+        <section className="wk-exit" aria-label="Contact">
+          {/* the Contact link lands where the walk out has finished, not on its first frame */}
+          <span id="contact" className="wk-exit-anchor" aria-hidden />
+          <div className="wk-exit-stage">
+            <canvas ref={exitCanvas} className="wk-exit-canvas" aria-hidden />
+            <div className="wk-exit-white" aria-hidden />
+            <div className="wk-exit-copy">
+              <div className="wk-exit-top">
+                <p className="wk-label wk-rise"><i /> Taking new projects</p>
+                <a href="/start" className="wk-exit-big" aria-label="Start a project" data-cursor-label="Start">
+                  {["Start a", "project"].map((line) => (
+                    <span className="wk-exit-line" key={line} aria-hidden>{Array.from(line).map((ch, k) => <span key={k}>{ch === " " ? "\u00A0" : ch}</span>)}</span>
+                  ))}
+                </a>
+              </div>
+              <div className="wk-exit-row wk-rise">
+                <a href="/start" className="wk-btn wk-exit-go"><i />Start a project<i /></a>
+                <a href={calendly} target="_blank" rel="noopener" className="wk-btn wk-btn-line"><i />Book an intro call<i /></a>
+                <a href={`mailto:${email}`} className="wk-mail">{email}</a>
+                <a href="/start" className="wk-exit-now" data-cursor-label="Start">
+                  <span className="wk-label"><i /> Now showing</span>
+                  <b>Your business</b>
+                  <span className="wk-now-host">No. {pad(clients.length + 1)} · Reserved</span>
+                </a>
+              </div>
+            </div>
           </div>
         </section>
       </main>
