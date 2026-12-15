@@ -1913,10 +1913,92 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-13"
+    },
+    "https://thomasosayi.com/blog/figma-make-vs-lovable": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/firebase-auth-invalid-credential": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/how-to-add-google-maps-to-a-website": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/how-to-write-an-about-page": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/nextjs-page-not-updating-after-deploy": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/react-email-vs-mjml": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/saas-changelog-and-release-notes": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/saas-referral-program": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/saas-time-zones": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/stripe-multi-currency-pricing": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/supabase-jwt-expired": {
+      "requested": [
+        "2026-12-14"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/webflow-vs-wordpress": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-14"
     }
   },
   "report": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "indexed": 302,
     "not_indexed": 26,
     "reasons": {
