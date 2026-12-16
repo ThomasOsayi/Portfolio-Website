@@ -713,7 +713,7 @@ const basePosts: Post[] = [
     title: 'Your Lovable or Bolt app works locally. Here is what breaks at launch.',
     description: 'The five problems I see most often when founders bring me an AI-built app that is almost ready, and how to fix each one before real users arrive.',
     date: '2026-11-16',
-    updated: '2026-11-17',
+    updated: '2026-12-16',
     keywords: ['fix Lovable app', 'Bolt app not working', 'vibe coded app production', 'AI generated app bugs'],
     service: 'fix-ai-built-app',
     shortAnswer: 'Most Lovable and Bolt apps break at launch for five reasons: open database rules, payment webhooks that were never deployed, secrets that only exist locally, duplicated AI-generated code, and missing error handling. Each one is fixable in a few hours by someone who reads the code directly instead of prompting again.',
@@ -737,9 +737,10 @@ const basePosts: Post[] = [
       { title: 'Row Level Security', publisher: 'Supabase Docs', url: 'https://supabase.com/docs/guides/database/postgres/row-level-security' },
       { title: 'Receive Stripe events in your webhook endpoint', publisher: 'Stripe Docs', url: 'https://docs.stripe.com/webhooks' },
       { title: 'Environment variables', publisher: 'Vercel Docs', url: 'https://vercel.com/docs/environment-variables' },
+      { title: 'Breaking change: tables not exposed to Data and GraphQL API automatically', publisher: 'Supabase Changelog', url: 'https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically' },
     ],
     body: `AI app builders are great at the first 80 percent. Most of the apps people send me look finished: the screens are there, the sign-up form works, the demo goes well. They fall over on the details that only matter once real users and real money show up.
-The same five problems come up again and again: a database anyone can read, payments that never confirm, secrets that only exist on one laptop, duplicated code, and no error handling. None of them show in a preview window. Here is how each one happens, how to check your own app for it, and how to fix it.
+The same five problems come up again and again: a database anyone can read, payments that never confirm, secrets that only exist on one laptop, duplicated code, and no error handling. Since late 2026 there is a sixth for Supabase apps: new tables that the API refuses to read. None of them show in a preview window. Here is how each one happens, how to check your own app for it, and how to fix it.
 ## Why does an AI-built app work in preview and break in production?
 Because the preview only tests the happy path with one user, and production adds strangers, real payments and a different environment. A builder like Lovable or Bolt is judged on whether the screen you asked for appears. It is not judged on what happens when a second user signs up, when a card is declined, or when the app runs on a server that has never seen your laptop.
 Three things change at launch:
@@ -757,6 +758,13 @@ Open the Table Editor and look for tables marked with row level security disable
 Create two accounts. Sign in as the second and try to load a record that belongs to the first by changing an ID in the URL or the request. If it loads, the rules are open.
 Apps with more than one kind of user need rules that understand roles as well as ownership. Guardian MindCare, a therapy practice platform I built, has five user roles, and each one sees only what it should. That kind of separation has to live in the rules, because hiding a button in the interface protects nothing.
 ![Guardian MindCare: a therapy practice platform I built with five user roles, where each role sees only what it should.](/work/fiverr/guardian.jpg)
+## Why do new Supabase tables suddenly fail with "permission denied for table"?
+Because Supabase stopped exposing new tables to its Data API automatically, and the AI tool did not add the grants. This is a newer launch problem I have added to my checklist. According to Supabase's changelog, tables created in the public schema no longer get default select, insert, update and delete privileges for the anon, authenticated and service_role roles. That became the default for new projects on May 30, 2026 and was applied to all existing projects on October 30, 2026. Tables that already existed kept their grants, so an app can work perfectly until the first new table appears.
+It hits AI-built apps in a specific way. You ask Lovable or Bolt for a new feature, it writes a migration that creates a table, and the screen that reads it returns nothing. In the browser console the request fails with code 42501 and the message "permission denied for table" plus a hint showing the GRANT it needs.
+The fix is two steps, in this order:
+- Grant only what each role needs on the new table, for example select for anon if the data is public, and select, insert, update and delete for authenticated.
+- Turn on row level security for that table and write policies that tie rows to their owner, exactly as in the section above.
+Granting access without RLS reopens the hole this change was meant to close. I cover the error in more depth in "Supabase permission denied for table: the 42501 error, missing grants and how to fix it".
 ## Why does Stripe charge the card but nothing changes in the app?
 Because the webhook was never set up, or it points at localhost. Stripe Checkout runs on Stripe's servers. After the payment, Stripe tells your app about it by sending an event to a URL you registered. If there is no URL, or the URL is a preview address, the card is charged and your database never hears about it.
 ### What a working setup looks like

@@ -800,3 +800,66 @@ Wed 2026-12-16 candidates
 - Refresh eligible from 12-16: posts dated 2026-11-16/17; first candidates lovable-vs-cursor, cursor-vs-claude-code-vs-windsurf (Grok Build rename), and anything naming Rocket or Jules.
 
 Expansion progress: 170/300
+
+## 2026-12-16 (Wednesday)
+
+Search Console (last 28 days, data through 12-14)
+- Clicks 23 (prev 22 on 12-14), impressions 17.6K (prev 16.8K), CTR 0.1%, avg position 24.6 (prev 24.1). 936 queries (prev 836).
+- Top queries: "firebase best practices" 7,895 imp pos 8.6 (firebase-security-rules-checklist, unchanged); MVP cost cluster pos 38 to 78 ("how much does an mvp cost" 166 imp pos 68.3); "stripe live mode" pos 8.2; "custom booking site" pos 21.7; "custom booking website" pos 22.4; "toast website builder" pos 21.9; "lovable credits running out" pos 21.2; "stripe webhook retry" pos 17.2; "how do stripe checkout sessions and the payment intents api compare for embedded checkout?" pos 4.1 (17 imp); "how do enterprise saas vendors structure per-user seat licensing versus usage-based tier pricing?" pos 5.9 (25 imp).
+- Generative AI report: 424 AI feature impressions (prev 395), 4 clicks (prev 4).
+- Sitemaps: /sitemap.xml Success, last read Dec 16, 357 discovered. No resubmit.
+- Page indexing: 302 indexed, 26 not indexed: 17 Crawled - currently not indexed, 8 Discovered - currently not indexed, 1 Not found (404). Same as 12-14. Manual actions: none. Security issues: none.
+- Vercel Web Analytics: not checked this run (still "Web Analytics not found" on 12-14); AI referral visits cannot be measured.
+
+Throttle decision: crawled/discovered not indexed flat at 25 while 17 pages were published 12-14. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-16)
+- /blog/godaddy-vs-squarespace (1,955 words, websites) comparison incl. custom; GoDaddy Airo Starter $9.99 / Professional $24.99 / Ultimate $99.99 (annual); Squarespace Basic $19 / Core $29 (3% commerce fee) / Plus $49 / Advanced $99 (annual)
+- /blog/google-business-profile-booking-button (1,809, websites) "add a booking button to Google Business Profile"; GBP links (10 per category, Business preferred), Reserve with Google providers, Bookings metric, UTM; Astiglow booking figure
+- /blog/301-redirects-after-website-redesign (1,947, websites) Google redirects + site move docs, Next.js redirects (308), vercel.json 2,048 limit, Squarespace URL mappings, Wix Redirect Manager
+- /blog/what-is-a-good-website-conversion-rate (1,885, websites) Ruler Analytics 2027 benchmarks (5.13% avg), Unbounce 6.6% median, GA4 key events; Artistic Printing figure
+- /blog/usesearchparams-should-be-wrapped-in-a-suspense-boundary (2,161, fix) missing-suspense-with-csr-bailout, connection(), Cache Components blocking-prerender message
+- /blog/supabase-permission-denied-for-table (1,839, fix) Supabase changelog 45329: new public tables not granted to anon/authenticated/service_role (new projects 2026-05-30, all projects 2026-10-30), 42501
+- /blog/prisma-client-error-on-vercel (1,829, fix) Vercel caching error, prisma generate, Prisma 7 prisma-client generator and driver adapters, Prisma 8 RC (pin ^7)
+- /blog/gemini-cli-vs-claude-code (1,841, fix) comparison incl. Codex CLI; Gemini CLI moved to Antigravity CLI (free and AI Pro/Ultra cut off 2026-06-18), Code Assist quotas; Claude Pro $20 / Max $100; Codex from Plus $20
+- /blog/stripe-billing-vs-chargebee (1,961, saas) comparison incl. Recurly, Paddle; Stripe Billing 0.7%, Chargebee $0 + 0.80% or $99 + 0.65%, Recurly Starter $249 + 0.9%; SQWAD pricing figure
+- /blog/planetscale-vs-neon (1,806, saas) comparison; PlanetScale Postgres from $5 / HA $15 / Vitess $39, no free plan; Neon free 100 CU-hours, Launch $0.106/CU-hour
+- /blog/add-two-factor-authentication-to-saas (1,911, saas) NIST SP 800-63B-4, Clerk/Supabase/Firebase/Better Auth MFA options (Supabase phone MFA $75)
+- /blog/saas-user-impersonation (1,782, saas) Clerk actor tokens (5 free/mo, $100 add-on), Better Auth admin impersonation, audit logging; Guardian MindCare help figure
+- /blog/saas-waitlist-page (1,834, saas) FTC CAN-SPAM, Kit free to 10,000, Loops free 1,000 contacts; Serenity Institute waitlist figure
+- /websites-for/notaries-and-apostille-services (guide 1,481, 6 FAQs) Gov Code 8219.5 notario rules, 8211 fee caps ($15), SOS apostille $20, RON by 2030; not legal advice; no claim of building for the industry
+- /websites-for/painting-contractors (guide 1,257, 6 FAQs) CSLB C-33, AB 2622 $1,000 minor work, B&P 7030.5 license number in ads, EPA RRP; not legal advice; Artistic Printing quote figure as comparable
+- /fix/trae (guide 1,182) TRAE (ByteDance per press) plans Free/Lite $8/Pro $20/Pro+ $60/Ultra $200, Vercel and Supabase integrations, GitHub connector
+- /fix/cline (guide 1,147) Cline extension free + inference, ClinePass $9.99, checkpoints shadow git, Plan/Act, auto-approve
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 4 comparisons), 2 industry, 2 fix pages.
+Review fixes: softened an unverified Vitess foreign key line (planetscale-vs-neon); removed an unopened GitHub discussion source (supabase-permission-denied-for-table).
+
+Refresh: /blog/fix-lovable-bolt-app-before-launch (published 2026-11-16, primary "fix Lovable app") got a new section "Why do new Supabase tables suddenly fail with permission denied for table?" on Supabase's default-grants change (applied to all projects 2026-10-30, verified on the changelog), an intro line, and the changelog in sources. updated 2026-12-16.
+Optimization pass: Wednesday, skipped.
+
+AI visibility (panel B; Google profile signed in as Thomas so answers may be personalized; Perplexity sign-in wall and signed-in ChatGPT/Claude skipped per rules). 10 dashboard rows written.
+- Google AI Overview shown on 5/5; Thomas named 0/5, linked 0/5.
+  - Q6 therapy website: Tom the Designer, DeveloperLook, Design for Therapists, Private Practice Elevation, Strong Roots; r/therapists thread and Upwork.
+  - Q7 Lovable domain: docs.lovable.dev, reddit, profitstudio.app.
+  - Q8 Firebase vs Supabase: zapier.com, dev.to, apptech.com.pk, minidev.pro.
+  - Q9 fix Bolt app: Fiverr gigs, an Upwork service listing ($60/$150/$300 tiers, seller not identified), Afterbuild Labs, Webnux, Systenics, humansfix.ai.
+  - Q10 Wix vs custom restaurant: wix.com, appnet.com, rankloft.com, bleyl.dev, honestwebdesigns.com.
+- Bing Copilot: generative answer on 1/5 (Q7: docs.lovable.dev, vibecodingwithfred.com, officeoutlaw.com); Q8 and Q10 showed featured snippets (coderacle.com, pilk.ai); Q6 and Q9 no AI answer. Named 0/5.
+- 28-day dashboard: 27 rows, named 0; 14-day rate 0% (0/21). Most cited where not named: reddit.com 8, youtube.com 7, upwork.com 5, fiverr.com 4, linkedin.com 4. Named most instead: Upwork 5, Fiverr 4.
+- Mention action: an Upwork Project Catalog listing for the AI-app fix packages (Google's Bolt answer quotes Upwork and Fiverr fix listings with tiered prices).
+
+### AI visibility fix queue
+- /fix/bolt (and /fix/lovable): AI answers for "hire someone to fix my Bolt.new app" quote rescue pages that state fixed tiers and turnaround in the first lines (afterbuildlabs.com bolt-developer page: audit, single-bug triage, integration fix, production pass). Our /fix/bolt should open with a short "what it costs and how long" block naming Quick Fix $60 / 2 days, Fix Plus Features $200 / 5 days, Finish and Launch $600 / 10 days, plus a FAQ "How much does it cost to hire someone to fix a Bolt app?". Do on Friday 12-18.
+- /websites-for/therapy-practices: Google's therapy answer lists named designers with starting prices and timelines and an "ownership and lock-in" and HIPAA intake checklist; our page should state the Business Site from $450 / 14 days and Full Custom from $1,200 in the opening section and add a hiring-checklist section (own your domain and code, HIPAA-eligible intake). Queue for Friday 12-18 or next refresh.
+
+Technical checks: /llms.txt and /robots.txt checked after deploy (below).
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files and the refreshed post; no duplicate slugs; no dashes; all new image paths exist.
+
+### Topic backlog additions
+Fri 2026-12-18 candidates
+- Websites: website-hosting-renewal-price-increase? (verify demand), how-to-add-a-google-review-link-qr-code? (check overlap with how-to-get-more-google-reviews), squarespace-to-wordpress? (check overlaps), small-business-website-checklist-2027? (skip if overlaps launch checklist)
+- Fix: nextjs-dynamic-server-usage-error, supabase-rate-limit-exceeded-auth-emails? (check supabase-confirmation-email-not-sending), vercel-deployment-protection-401, lovable-preview-not-loading
+- SaaS: saas-session-management (check magic-link post), stripe-trials-without-credit-card (check free-trial-vs-freemium), workos-vs-auth0? (check scim-vs-saml), saas-cancellation-flow (check dunning), upstash-vs-redis-cloud (comparison)
+- Industry: interior-designers exists; try handyman-services, appliance-repair; fix pages: verify active builders (e.g. Warp, Amp, OpenCode)
+
+Expansion progress: 187/300
