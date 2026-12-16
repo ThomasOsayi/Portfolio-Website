@@ -852,7 +852,7 @@ AI visibility (panel B; Google profile signed in as Thomas so answers may be per
 - /fix/bolt (and /fix/lovable): AI answers for "hire someone to fix my Bolt.new app" quote rescue pages that state fixed tiers and turnaround in the first lines (afterbuildlabs.com bolt-developer page: audit, single-bug triage, integration fix, production pass). Our /fix/bolt should open with a short "what it costs and how long" block naming Quick Fix $60 / 2 days, Fix Plus Features $200 / 5 days, Finish and Launch $600 / 10 days, plus a FAQ "How much does it cost to hire someone to fix a Bolt app?". Do on Friday 12-18.
 - /websites-for/therapy-practices: Google's therapy answer lists named designers with starting prices and timelines and an "ownership and lock-in" and HIPAA intake checklist; our page should state the Business Site from $450 / 14 days and Full Custom from $1,200 in the opening section and add a hiring-checklist section (own your domain and code, HIPAA-eligible intake). Queue for Friday 12-18 or next refresh.
 
-Technical checks: /llms.txt and /robots.txt checked after deploy (below).
+Technical checks (after deploy): /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only); no AI crawler blocked. All 17 new URLs return 200 and are in /sitemap.xml and /llms.txt; refreshed post lastmod 2026-12-16.
 Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files and the refreshed post; no duplicate slugs; no dashes; all new image paths exist.
 
 ### Topic backlog additions
