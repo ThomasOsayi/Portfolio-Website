@@ -1995,10 +1995,15 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-14"
+    },
+    "https://thomasosayi.com/blog/wix-vs-squarespace": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-15"
     }
   },
   "report": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "indexed": 302,
     "not_indexed": 26,
     "reasons": {
