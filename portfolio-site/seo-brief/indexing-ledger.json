@@ -2000,15 +2000,97 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-15"
+    },
+    "https://thomasosayi.com/blog/godaddy-vs-squarespace": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/google-business-profile-booking-button": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/301-redirects-after-website-redesign": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/what-is-a-good-website-conversion-rate": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/usesearchparams-should-be-wrapped-in-a-suspense-boundary": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/supabase-permission-denied-for-table": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/prisma-client-error-on-vercel": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/gemini-cli-vs-claude-code": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/stripe-billing-vs-chargebee": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/planetscale-vs-neon": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/add-two-factor-authentication-to-saas": {
+      "requested": [
+        "2026-12-16"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/saas-user-impersonation": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-16"
     }
   },
   "report": {
-    "date": "2026-12-15",
-    "indexed": 302,
-    "not_indexed": 26,
+    "date": "2026-12-16",
+    "indexed": 324,
+    "not_indexed": 39,
     "reasons": {
-      "Crawled - currently not indexed": 17,
-      "Discovered - currently not indexed": 8,
+      "Discovered - currently not indexed": 20,
+      "Crawled - currently not indexed": 18,
       "Not found (404)": 1
     }
   },
