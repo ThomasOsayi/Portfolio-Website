@@ -906,3 +906,16 @@ Optimization pass (Friday)
 - /fix/bolt (AI visibility fix queue): description now opens with the three fixed prices and turnarounds, new meta title "Hire a Bolt.new Developer: Fix Your Bolt App from $60 in 2 Days", new 898-word guide (cost and timeline first, what a fix involves, preview vs deploy, launch safety, when to stop prompting, fix or rebuild), 3 new FAQs incl. "How much does it cost to hire someone to fix a Bolt app?".
 - Still queued: /websites-for/therapy-practices (prices in the opening section plus a hiring checklist section), do Monday 12-21.
 AI visibility: Friday, not run (Wednesday task).
+Technical checks (after deploy): /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only); no AI crawler blocked. All 16 new URLs return 200 and are in /sitemap.xml and /llms.txt; refreshed and optimized posts have lastmod 2026-12-18.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error (unchanged); check.mjs ok on all 5 new files and every edited file; no duplicate slugs; no dashes; all new image paths exist.
+Mention action suggested to Thomas: LinkedIn post on Cline joining Replit (credits and ClinePass end 2027-01-15) with a 4-step "move to your own API key and commit everything" checklist, linking /fix/cline and /blog/cline-vs-claude-code.
+Follow-ups: /fix/anything (Vibecode's llms.txt said "Anything is shutting down", still unchecked); Grok Build rename in lovable-vs-cursor and cursor-vs-claude-code-vs-windsurf (now refresh-eligible).
+
+### Topic backlog additions
+Mon 2026-12-21 candidates
+- Websites: website-for-a-food-truck? (check restaurants and food-trucks industry slugs), how-to-add-a-blog-to-a-business-website, website-chat-widget-vs-contact-form (check ai-chatbot post), domain-name-for-small-business (check domain-vs-hosting)
+- Fix: supabase-rate-limit-exceeded-auth-emails (check supabase-confirmation-email-not-sending), nextjs-route-handler-405-method-not-allowed, firebase-hosting-404-on-refresh (SPA rewrites), replit-agent-checkpoint-rollback? (check undo post)
+- SaaS: saas-account-deletion-gdpr (check data export post), stripe-seat-based-billing (check pricing models post), clerk-vs-auth0? (check workos-vs-auth0, better-auth-vs-clerk), inngest-vs-trigger-dev (comparison, check cron post)
+- Industry: try pool-service-companies, moving-companies (check existing); fix pages: warp (verified active candidate 12-18), check Anything shutdown
+
+Expansion progress: 203/300
