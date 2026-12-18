@@ -2082,10 +2082,102 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-16"
+    },
+    "https://thomasosayi.com/blog/saas-waitlist-page": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/solar-installers": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/pest-control-companies": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/pool-service-companies": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/dog-trainers": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/mortgage-brokers": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/locksmiths": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/private-investigators": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/translation-and-interpreting-services": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/notaries-and-apostille-services": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/websites-for/painting-contractors": {
+      "requested": [
+        "2026-12-17"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/fix/macaly": {
+      "requested": [],
+      "status": "indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/fix/leap": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/fix/a0-dev": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-17"
     }
   },
   "report": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "indexed": 324,
     "not_indexed": 39,
     "reasons": {
