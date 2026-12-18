@@ -368,18 +368,18 @@ A key in your frontend is fine if it is a public key backed by real rules: Fireb
   },
   {
     slug: 'stripe-test-mode-to-live-mode-checklist',
-    title: 'Stripe test mode to live mode (and sandboxes): the go-live checklist',
-    description: 'How to switch Stripe between test mode, sandboxes and live mode, then go live safely: new keys, a live webhook secret, products copied over, tax and the customer portal.',
+    title: 'Stripe test mode vs live mode: test cards, sandboxes and the go-live checklist',
+    description: 'How Stripe test mode and sandboxes work, which test cards to use, and how to switch to live mode safely: new keys, a live webhook secret, live price IDs, tax and the portal.',
     date: d,
-    updated: '2026-11-27',
-    keywords: ['Stripe test mode to live mode', 'Stripe switch to test mode', 'Stripe sandbox vs test mode', 'Stripe go live checklist', 'Stripe live webhook signing secret', 'Stripe copy to live mode', 'Stripe live mode keys'],
+    updated: '2026-12-18',
+    keywords: ['Stripe test mode to live mode', 'Stripe test mode', 'Stripe live mode', 'Stripe switch to test mode', 'Stripe sandbox vs test mode', 'Stripe go live checklist', 'Stripe live webhook signing secret', 'Stripe copy to live mode', 'Stripe live mode keys'],
     service: 'fix-ai-built-app',
-    shortAnswer: 'Going live in Stripe means more than swapping pk_test_ for pk_live_: test and live mode have separate keys, separate webhook endpoints with separate signing secrets, and separate products and prices. Replace every key, register a live webhook endpoint and copy its signing secret, recreate or copy products so the live price IDs are in your config, configure tax and the customer portal in live mode, then make one real purchase and refund it.',
+    shortAnswer: 'Going live in Stripe means more than swapping pk_test_ for pk_live_: test and live mode have separate keys, separate webhook endpoints with separate signing secrets, and separate products and prices. Replace every key, register a live webhook endpoint and copy its signing secret, recreate or copy products so the live price IDs are in your config, configure tax and the customer portal in live mode, test every flow with Stripe\'s test cards in a sandbox, and watch the first real payments in the live event log.',
     takeaways: [
       'Objects created in test mode or a sandbox, such as products, prices and coupons, do not exist in live mode, so every price ID in your code must be replaced.',
       'Each webhook endpoint has its own signing secret, and the live endpoint secret is different from the test one and from the Stripe CLI secret.',
       'Stripe recommends rotating keys before going live in case test keys were saved somewhere outside your codebase.',
-      'One real purchase on your own card, followed by a refund, is the only test that proves the live setup works end to end.',
+      'Stripe\'s testing docs say its Services Agreement prohibits testing in live mode with real card details, so test every flow with test cards in a sandbox and then watch the first real customer payments closely.',
     ],
     faqs: [
       { q: 'How do I switch Stripe to test mode?', a: 'Open the account picker in the Stripe Dashboard and choose a sandbox, or the legacy test mode sandbox, and use its test API keys; to go back, exit the sandbox with the same account picker and use your live keys.' },
@@ -387,6 +387,8 @@ A key in your frontend is fine if it is a public key backed by real rules: Fireb
       { q: 'Do I need a new webhook signing secret for live mode?', a: 'Yes, each webhook endpoint has its own signing secret, so you must register a live endpoint and put its whsec_ secret in your production environment variables.' },
       { q: 'Can I copy Stripe products from test mode to live mode?', a: 'Yes, Stripe has a Copy to live mode button on a product page that copies the product and its prices, but the copies get new IDs your code must use.' },
       { q: 'Why does my Stripe customer portal fail in live mode?', a: 'The portal settings must also be saved while viewing live mode, so a portal that worked in test mode can fail live until you configure and save it there.' },
+      { q: 'What card number do I use in Stripe test mode?', a: 'Stripe\'s testing docs list 4242 4242 4242 4242 for a successful Visa payment with any future expiry date and any three-digit CVC, plus separate test numbers for declines, insufficient funds and 3D Secure.' },
+      { q: 'Can I test Stripe live mode with my own real card?', a: 'Stripe\'s testing docs say the Stripe Services Agreement prohibits testing in live mode with real payment method details, so run your tests with test cards in a sandbox and monitor the first real payments instead.' },
       { q: 'Can someone take my Stripe integration live for me?', a: 'Thomas Osayi fixes a single Stripe issue from $60 and takes apps whose core already works to launch, including payments, from $600.' },
     ],
     sources: [
@@ -394,6 +396,7 @@ A key in your frontend is fine if it is a public key backed by real rules: Fireb
       { title: 'Testing use cases', publisher: 'Stripe', url: 'https://docs.stripe.com/test-mode' },
       { title: 'Go-live checklist', publisher: 'Stripe Documentation', url: 'https://docs.stripe.com/get-started/checklist/go-live?locale=en-GB' },
       { title: 'API keys', publisher: 'Stripe Documentation', url: 'https://docs.stripe.com/keys' },
+      { title: 'Test card numbers', publisher: 'Stripe Documentation', url: 'https://docs.stripe.com/testing' },
       { title: 'Manage prices', publisher: 'Stripe Documentation', url: 'https://edge-docs.stripe.com/products-prices/manage-prices' },
       { title: 'Configure the customer portal', publisher: 'Stripe Documentation', url: 'https://docs.stripe.com/customer-management/configure-portal' },
       { title: 'Set up Stripe Tax', publisher: 'Stripe Documentation', url: 'https://docs.stripe.com/tax/set-up' },
@@ -412,6 +415,16 @@ That difference matters when you go live:
 - If you built in a general sandbox, assume nothing carries over, and recreate every setting in live mode on purpose.
 - Either way, each environment has its own API keys, so the keys in your production environment variables must come from live mode, not from the sandbox you tested in.
 Switching back to test later is the same move in reverse: pick the sandbox in the account picker and use that sandbox's test keys in your local or preview environment only.
+## What is Stripe test mode, and which test cards should I use?
+Test mode, now offered through sandboxes, is a copy of your Stripe account where payments use fake card numbers and no money moves, so you can run every checkout path before customers do.
+Stripe's testing docs publish the cards to use. At the time of writing:
+- 4242 4242 4242 4242: a successful Visa payment. Use any future expiry date, such as 12/34, and any three-digit CVC.
+- 4000 0000 0000 0002: a generic decline (card_declined with decline code generic_decline).
+- 4000 0000 0000 9995: declined for insufficient funds.
+- 4000 0000 0000 3220: requires 3D Secure authentication before the payment succeeds; 4000 0084 0000 0027 is a US-issued alternative.
+In server code you can use the matching payment method IDs instead, such as pm_card_visa.
+The point is to test the unhappy paths, not just 4242. Run a decline and confirm your pricing page shows a clear message instead of a spinner. Run the 3D Secure card and confirm the user lands back on your success URL after the authentication step. Run an insufficient funds card on a subscription and confirm your app does not grant access. Each of these should produce the right webhook events in the sandbox's event log, and your database should end up in the right state.
+> Stripe's docs are explicit that real card details do not belong in testing: the Stripe Services Agreement prohibits testing in live mode with real payment methods. Do all your testing with these cards in a sandbox.
 ## Which API keys do I need to change?
 Replace the publishable key in the frontend with pk_live_ and the server key with a live restricted or secret key (rk_live_ or sk_live_), stored only in your host's environment variables.
 On the API keys page in the Dashboard, toggle from sandbox to live mode to see your live keys. A few things to know from Stripe's docs at the time of writing:
@@ -447,20 +460,20 @@ While you are there, check the settings that affect money:
 - Set the headline, terms of service link and default redirect link back to your app.
 - Branding (logo, colors) lives under branding settings and applies to Checkout and emails too.
 ## What else should I check before taking real payments?
-Check the API version, error handling, emails and redirect URLs, then make one real purchase with your own card and refund it.
+Check the API version, error handling, emails and redirect URLs, rehearse the whole flow in a sandbox, then watch the first real payments as they arrive.
 Stripe's checklist covers the developer side: set or pin the API version so webhook payloads match what your code expects, test incomplete, invalid and duplicate data, and handle every error type, showing users a clear message for a declined card (card_error) without exposing backend errors. Also check:
 - Success and cancel URLs for Checkout point at the production domain.
 - Customer emails for receipts and failed payments are switched on in live mode, with your business name and support email in public business details.
 - Your database distinguishes test and live customers. Test customer IDs stored in your users table will fail against live keys.
-Then do the real test. Buy your cheapest plan on the live site with your own card. Confirm the webhook arrives with a 200 response in the live endpoint's event log, the user's plan updates in your database, the receipt email arrives and the portal opens. Then refund the payment from the Dashboard.
-Here is an illustration with a made-up product: a $19 a month study planner built in Lovable. The founder swaps keys and launches. Checkout works, but subscriptions never activate. The cause: the live webhook endpoint exists, but STRIPE_WEBHOOK_SECRET in production still holds the CLI secret. One environment variable fixes it, but only a real purchase would have caught it before customers did.
-For pricing pages with several tiers, check each tier separately. The pricing section on my own SaaS, SQWAD, below, shows three plans; on any page like this, every tier's button has to point at a live price, and testing only the cheapest one proves nothing about the others.
+Then rehearse launch day in a sandbox that mirrors live: the same products and prices, a webhook endpoint pointing at a deployed URL rather than the CLI, and the portal configured. Run each tier with the test cards above and confirm the webhook arrives with a 200 response, the user's plan updates in your database, the receipt email arrives and the portal opens. Stripe's testing docs say real cards should not be used to test in live mode, so the live check is observation: when the first real customers pay, watch the live endpoint's event log and your database for each of them, and have a way to grant access by hand if something is off.
+Here is an illustration with a made-up product: a $19 a month study planner built in Lovable. The founder swaps keys and launches. Checkout works, but subscriptions never activate. The cause: the live webhook endpoint exists, but STRIPE_WEBHOOK_SECRET in production still holds the CLI secret. One environment variable fixes it, and watching the live endpoint's event log during the first real payment shows the failed signature check within minutes instead of days.
+For pricing pages with several tiers, check each tier separately. The pricing section on my own SaaS, SQWAD, below, shows three plans; on any page like this, every tier's button has to point at a live price ID, so check each one against the live Dashboard rather than assuming they were all copied.
 ![SQWAD pricing tiers: Starter $99/month, Pro $399/month, Scale $999/month plus 1%, first month free](/shots/sqwad-home-s4.jpg)
 ## When should I get help with the switch?
 Get help if live payments succeed but your app does not react, if you are not sure which secret is wrong, or if subscriptions and the portal need to work on day one.
 Going live is mostly careful configuration, and many founders can do it with this list. Where it goes wrong, it tends to go wrong with real customers' money, which is a bad time to learn. I cover the subscription side in more depth in "Setting up Stripe subscriptions for a SaaS MVP: what you actually need".
 My Quick Fix starts at $60 for one specific problem, such as a live webhook that is failing, in about two days. Fix Plus Features starts at $200 for up to three fixes plus one small feature. Finish and Launch starts at $600 for apps whose core already works, and taking payments live is one of the things it covers.
 ## The bottom line
-Moving from Stripe test mode to live mode means replacing every key, registering a live webhook endpoint with its own signing secret, copying or recreating products so your code uses live price IDs, and configuring tax and the customer portal in live mode. Keep test keys in preview environments and live keys in production only. Then make one real purchase, watch the webhook land and the plan activate, and refund it before you tell anyone the app is open.`,
+Moving from Stripe test mode to live mode means replacing every key, registering a live webhook endpoint with its own signing secret, copying or recreating products so your code uses live price IDs, and configuring tax and the customer portal in live mode. Keep test keys in preview environments and live keys in production only. Test every path with Stripe's test cards in a sandbox first, then watch the first real payments land in the live event log and confirm each plan activates.`,
   },
 ];

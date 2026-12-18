@@ -25,6 +25,8 @@ import { industriesGenM } from './gen/industries-m';
 import { toolFixesGen11 } from './gen/tools-gen-11';
 import { industriesGenN } from './gen/industries-n';
 import { toolFixesGen12 } from './gen/tools-gen-12';
+import { industriesGenO } from './gen/industries-o';
+import { toolFixesGen13 } from './gen/tools-gen-13';
 import { moreIndustries } from './industries-more';
 import { industriesBatch2 } from './industries-batch2';
 import { moreToolFixes } from './tools-more';
@@ -228,7 +230,7 @@ const baseIndustries: Industry[] = [
   },
 ];
 
-export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK, ...industriesGenL, ...industriesGenM, ...industriesGenN];
+export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK, ...industriesGenL, ...industriesGenM, ...industriesGenN, ...industriesGenO];
 
 export interface ToolFix {
   slug: string;
@@ -329,8 +331,8 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
     slug: 'bolt',
     tool: 'Bolt',
     h1: 'Fix and deploy your Bolt.new app',
-    metaTitle: 'Bolt.new Developer: Fix & Deploy Your Bolt App | Thomas Osayi',
-    description: 'Your Bolt.new app runs in the browser preview but breaks on deploy? I fix build errors, environment variables, Supabase and Stripe, then ship it to production.',
+    metaTitle: 'Hire a Bolt.new Developer: Fix Your Bolt App from $60 in 2 Days | Thomas Osayi',
+    description: 'I fix Bolt.new apps: one bug from $60 in 2 days, up to three fixes plus a feature from $200 in 5 days, or launch-ready from $600 in 10 days. Builds, Supabase, Stripe and deploys.',
     whatItBuilds: 'Bolt.new from StackBlitz builds and runs full-stack JavaScript apps inside the browser, commonly React with Vite or Next.js, often with Supabase, and deploys through providers like Netlify.',
     problems: [
       { title: 'Works in the preview, fails on deploy', text: 'The in-browser environment is forgiving. Production builds catch type errors, missing dependencies and server code that never ran outside the preview.' },
@@ -344,7 +346,36 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
       { q: 'Can you work from a Bolt project link?', a: 'The easiest path is exporting to GitHub or downloading the code. I can walk you through it.' },
       { q: 'Where will it be hosted?', a: 'Usually Vercel or Netlify, on your account, so you own everything.' },
       { q: 'Will you rewrite it?', a: 'No. I keep what works and fix what does not.' },
+      { q: 'How much does it cost to hire someone to fix a Bolt app?', a: 'Thomas Osayi fixes one Bolt bug from $60 in about 2 days, up to three fixes plus one small feature from $200 in about 5 days, and takes a Bolt app whose core features already work to launch from $600 in about 10 days.' },
+      { q: 'Can I keep building in Bolt after a developer fixes it?', a: 'Yes. When the project is connected to GitHub, fixes land as commits in the same repository, so Bolt and your developer work from one codebase.' },
+      { q: 'Do I have to share my Bolt login?', a: 'No. Access to the GitHub repository, plus the Supabase project and hosting account if they are involved, is enough to fix and deploy the app.' },
     ],
+    guide: `## How much does it cost to fix a Bolt app, and how long does it take?
+For a single broken feature, expect $60 and about 2 days; for a Bolt app that mostly works but is not ready for real users, expect $600 and about 10 days.
+I price Bolt work in three fixed packages so you know the number before anything starts:
+- Quick Fix, from $60, about 2 days: one bug, such as a build error on deploy, a form that does not save, or a login that fails on your domain.
+- Fix Plus Features, from $200, about 5 days: up to three fixes plus one small feature, for example fixing auth, a broken upload and a Stripe webhook, then adding an email notification.
+- Finish and Launch, from $600, about 10 days: for apps whose core features already work. I fix what blocks launch, lock down the database, connect payments, deploy to your domain and hand over notes.
+If the app needs new core features rather than fixes, that is closer to an MVP build, and my SaaS MVP packages are the better fit.
+## What does a Bolt fix actually involve?
+It starts with getting the code out of the browser and into a real build, because that is where most Bolt problems show up.
+My first step is the GitHub connection, or a downloaded copy of the project. Then I run a production build on a clean machine. The in-browser environment Bolt uses is forgiving: it can hide type errors, missing dependencies and server code that never ran outside the preview. A real build lists every problem at once, so I can fix them in order instead of one prompt at a time.
+After the build passes, I check the backend wiring: Supabase tables, row level security policies, storage buckets, auth redirect URLs and any edge functions. Then payments, if the app takes money, and finally the deploy to your hosting and domain.
+## Why does my Bolt app work in the preview but fail when I deploy it?
+Because the preview and your host are different environments, and the differences only surface at build time or with real traffic.
+The usual causes I find are environment variables that exist in Bolt but were never added to Netlify or Vercel, Supabase keys pointing at a different project than you think, imports with the wrong file name casing that work in one environment and not another, and auth redirect URLs that still point at the preview address. My post on fixing a Bolt Supabase connection walks through the database side of this in detail, and the guide to exporting a Bolt project to GitHub covers moving the code out cleanly.
+> Before paying anyone, connect the project to GitHub. It costs nothing, gives you a full history to roll back to, and lets a developer start the same day.
+## Is my Bolt app safe to launch?
+Not until someone has checked who can read and write each table, because AI-generated backends often leave data open while the app looks finished.
+The two things I check first are row level security on every Supabase table and any secret keys that ended up in front-end code. A Supabase anon key in the browser is normal; a service role key, a Stripe secret key or an email API key in the browser is not. I also test the app as a second user to confirm one account cannot see another account's records. My post on whether your Lovable or Bolt app is leaking data covers what to look for if you want to check yourself first.
+## When should I stop prompting Bolt and hire a developer?
+When each fix breaks something else, or you have spent more on credits chasing one bug than the bug is worth.
+That loop usually means the project has grown past the point where the AI can see all the related files at once, or the real cause is outside the code, in a database policy, a missing environment variable or a webhook that never reaches the app. A developer reading the code and logs directly finds those faster. Keep prompting while progress is steady; switch when the same error keeps coming back.
+## Should I fix my Bolt app or rebuild it?
+Fix it in almost every case where the core features work, because most Bolt problems are configuration and wiring, not the structure of the app.
+A rebuild makes sense when the data model is wrong for what the business needs, when there is no usable backend at all, or when the app has to become a different product. I tell you which one I think it is after reading the code, before you pay for anything larger than a Quick Fix. My post on whether to fix or rebuild a vibe-coded app lays out the signs on both sides.
+## The bottom line
+Hiring someone to fix a Bolt app should come with a clear price and a clear timeline: one bug from $60 in about 2 days, up to three fixes plus a small feature from $200 in about 5 days, or a working app made launch-ready from $600 in about 10 days. Connect the project to GitHub, list what is broken, and you can keep building in Bolt afterwards from the same repository.`,
   },
   {
     slug: 'v0',
@@ -413,6 +444,6 @@ Lovable gets you a working app quickly. The last stretch, access rules, payments
 ];
 
 export const industryBySlug = (s: string) => industries.find((x) => x.slug === s);
-export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9, ...toolFixesGen10, ...toolFixesGen11, ...toolFixesGen12];
+export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9, ...toolFixesGen10, ...toolFixesGen11, ...toolFixesGen12, ...toolFixesGen13];
 
 export const toolBySlug = (s: string) => toolFixes.find((x) => x.slug === s);

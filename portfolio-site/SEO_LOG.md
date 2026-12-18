@@ -863,3 +863,46 @@ Fri 2026-12-18 candidates
 - Industry: interior-designers exists; try handyman-services, appliance-repair; fix pages: verify active builders (e.g. Warp, Amp, OpenCode)
 
 Expansion progress: 187/300
+
+## 2026-12-18 (Friday)
+
+Search Console (last 28 days, data through 12-16)
+- Clicks 23 (prev 23 on 12-16), impressions 18.1K (prev 17.6K), CTR 0.1%, avg position 24.5 (prev 24.6). 987 queries (prev 936).
+- Top queries: "firebase best practices" 8,028 imp pos 8.7 (firebase-security-rules-checklist 8,834 imp, untouched); MVP cost cluster pos 38 to 78; "stripe test mode" 65 imp pos 39.5; "stripe live mode" 29 imp pos 8.2; "custom booking site" 39 imp pos 21.7; "custom booking website" pos 22.4; "toast website builder" pos 21.9; "lovable credits running out" pos 21.2.
+- Pages with clicks: homepage 5, stripe-usage-based-billing 2 (409 imp), nextjs-image-hostname-not-configured 2, firebase-security-rules-checklist 1, online-booking 1 (248 imp, pos 21.1), embed-google-reviews 1, stripe-checkout-vs-payment-element 1, github-actions-failing 1, toast-vs-squarespace 1, shopify-app-vs-standalone-saas 1, /fix/gemini-cli 1, nextjs-server-actions 1, export-bolt-project-to-github 1, replit-database 1, saas-onboarding-flow 1, google-workspace-vs-m365 1, /fix/dyad 1.
+- Generative AI report: 457 AI feature impressions (prev 424), 4 clicks (prev 4). Top AI pages: stripe-test-mode-to-live-mode-checklist 41, firebase-security-rules-checklist 35, shopify-app-vs-standalone-saas 23.
+- Sitemaps: /sitemap.xml Success, last read Dec 18, 374 discovered. No resubmit.
+- Page indexing: 324 indexed (prev 302), 39 not indexed: 18 Crawled - currently not indexed, 20 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: not checked this run (was "Web Analytics not found" on 12-14); AI referral visits cannot be measured until Web Analytics is enabled on the project.
+
+Throttle decision: crawled/discovered not indexed went from 25 to 38 (+13) while 17 pages were published 12-16; growth below pages published (previous run flat). No throttle. Indexed grew +22.
+
+Published (16 new pages, sources verified 2026-12-18)
+- /blog/wix-vs-shopify (2,012 words, websites) comparison incl. custom Next.js; Wix Light $17 / Core $29 / Business $39 / Elite $159 (yearly), Wix Payments 2.9% + 30c; Shopify Basic $29 / Grow $79 / Advanced $299 (yearly), third-party gateway fees 2% to 0.2%; LACEUP figure
+- /blog/google-review-qr-code (1,862, websites) "how to make a Google review QR code"; GBP Get more reviews link and QR (desktop only), no incentives or review gating per Maps policy, 2 cm minimum print size
+- /blog/add-online-store-to-existing-website (2,012, websites) Shopify Buy Button, Square Online Free 3.3% / Plus $49 / Premium $149, Stripe Payment Links 2.9% + 30c, Ecwid limits; New York Nook and LACEUP figures
+- /blog/nextjs-dynamic-server-usage-error (2,133, fix) DynamicServerError, unstable_rethrow, force-static, Cache Components route segment config errors, --debug-prerender
+- /blog/vercel-deployment-protection-401 (1,742, fix) Standard Protection default, Protection Bypass for Automation header and env var, Password Protection $20/mo on Pro
+- /blog/lovable-preview-not-loading (1,813, fix) Lovable preview error messages, Try to fix (10 free), shared preview links expire after 7 days
+- /blog/cline-vs-claude-code (1,810, fix) comparison incl. Codex CLI; Cline joining Replit (credits and ClinePass end 2027-01-15); Claude Pro $20 / Max $100 / Ultra $200; Codex from Plus $20
+- /blog/workos-vs-auth0 (1,860, saas) comparison incl. Clerk; WorkOS SSO $125/connection (1 to 15), Auth0 B2B Essentials $150 / Professional $800, Clerk Pro $25 ($20 annual) with 1 SSO connection
+- /blog/upstash-vs-redis-cloud (1,859, saas) comparison incl. Valkey; Upstash free 500K commands, $0.20 per 100K; Redis Cloud free 30 MB, Essentials from $5
+- /blog/saas-cancellation-flow (1,850, saas) Stripe portal cancellation reasons and retention offers, FTC click-to-cancel vacated 2025-07-08 plus March 2026 ANPRM, California ARL amendments 2025-07-01; not legal advice; SQWAD pricing figure
+- /blog/stripe-free-trial-without-credit-card (1,749, saas) payment_method_collection if_required, missing_payment_method cancel/pause/create_invoice, trial_will_end 3 days before; SQWAD pricing figure
+- /blog/saas-session-management (1,793, saas) NIST SP 800-63B-4 timeouts by AAL, OWASP session cheat sheet, Supabase/Clerk/Better Auth session features; Guardian MindCare and TheHoopGang login figures
+- /websites-for/handyman-services (guide 1,420, 6 FAQs) CSLB minor work exemption $1,000 (AB 2622), B&P 7027.2 "not licensed" ad statement, LSA Handyman category; not legal advice; no claim of building for the trade
+- /websites-for/appliance-repair (guide 1,378, 6 FAQs) BHGS service dealer registration (B&P 9801, 9830, 9840), Reg 2751/2752 ad and service-call fee rules, LSA appliance repair; not legal advice; no claim of building for the trade
+- /fix/opencode (guide 1,292) OpenCode by Anomaly, MIT, Go $10 / Go Plus $40, /share public links, permissions
+- /fix/amp (guide 1,197) Amp Frontier Corporation (spun out of Sourcegraph 2025-12-02), Individual $20, orbs, GitHub App
+Mix: 12 posts (3 websites, 4 fix, 5 SaaS; 4 comparisons), 2 industry, 2 fix pages.
+Review fix: dropped a drafted post "do-i-need-a-website-if-i-have-a-google-business-profile" because the existing /blog/google-business-profile-vs-website already targets that query (keyword cannibalization), so 16 pages instead of 17.
+
+Accuracy update: /fix/cline: Cline announced on 2026-12-16 it is joining Replit (sign-ups and purchases closed 12-16, credits and ClinePass end 2027-01-15, account data deleted 2027-02-12, code stays Apache 2.0; verified on docs.cline.bot/joining-replit). New meta title and description, new first section, pricing section and FAQs updated, new FAQ "Is Cline shutting down after joining Replit?".
+
+Refresh: /blog/online-booking-for-small-business-websites (published 2026-11-16; 248 imp, pos 21.1; "custom booking site" pos 21.7): retitled "...embed a tool or build a custom booking site?", new description, new sub-section with current Square Appointments (Free 3.3% + 30c online, Plus $49, Premium $149 per location) and Calendly (Free, Standard from $10, Teams from $16 per seat) prices and a fee break-even illustration ($12,250 a month online volume for Square Plus), two sources added. updated 2026-12-18. Body 2,321 words.
+
+Optimization pass (Friday)
+- /blog/stripe-test-mode-to-live-mode-checklist (374 imp, pos 15.9, 41 AI imp; "stripe test mode" pos 39.5, "stripe live mode" pos 8.2): retitled "Stripe test mode vs live mode: test cards, sandboxes and the go-live checklist", new description, new section "What is Stripe test mode, and which test cards should I use?" (4242, decline, insufficient funds, 3D Secure numbers), two new FAQs. Accuracy fix: the post advised a real purchase on your own card in live mode; Stripe's testing docs say the Services Agreement prohibits testing in live mode with real payment details, so the takeaway, short answer, checklist section and bottom line now say to rehearse in a sandbox and watch the first real payments. updated 2026-12-18. Body 2,423 words.
+- /fix/bolt (AI visibility fix queue): description now opens with the three fixed prices and turnarounds, new meta title "Hire a Bolt.new Developer: Fix Your Bolt App from $60 in 2 Days", new 898-word guide (cost and timeline first, what a fix involves, preview vs deploy, launch safety, when to stop prompting, fix or rebuild), 3 new FAQs incl. "How much does it cost to hire someone to fix a Bolt app?".
+- Still queued: /websites-for/therapy-practices (prices in the opening section plus a hiring checklist section), do Monday 12-21.
+AI visibility: Friday, not run (Wednesday task).

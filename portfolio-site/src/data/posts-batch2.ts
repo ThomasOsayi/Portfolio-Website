@@ -1076,10 +1076,10 @@ An accessible website is one every customer can read, navigate and book through.
   },
   {
     slug: 'online-booking-for-small-business-websites',
-    title: 'Online booking for your website: embed a tool or build it custom?',
-    description: 'The options for adding online booking to a small business website, from scheduling links to custom booking systems, with costs and trade-offs.',
+    title: 'Online booking for your website: embed a tool or build a custom booking site?',
+    description: 'How to add online booking to a small business website: scheduling links, embedded tools like Square Appointments or Calendly, or a custom booking site, with current costs.',
     date: d,
-    updated: '2026-11-17',
+    updated: '2026-12-18',
     keywords: ['online booking website', 'add booking to website', 'appointment booking small business', 'custom booking system'],
     service: 'nextjs-website-development',
     shortAnswer: 'Most small businesses should embed the booking tool they already use, because it handles calendars, reminders and payments. Build custom booking only when your rules are unusual, such as multi-resource scheduling, complex pricing or a booking flow that is part of your product.',
@@ -1102,6 +1102,8 @@ An accessible website is one every customer can read, navigate and book through.
       { title: 'Script Component', publisher: 'Next.js', url: 'https://nextjs.org/docs/app/api-reference/components/script' },
       { title: "Save a customer's payment method without making a payment", publisher: 'Stripe', url: 'https://docs.stripe.com/payments/save-and-reuse' },
       { title: 'Web Vitals', publisher: 'web.dev', url: 'https://web.dev/articles/vitals' },
+      { title: 'Square Appointments pricing', publisher: 'Square', url: 'https://squareup.com/us/en/appointments/pricing' },
+      { title: 'Calendly pricing', publisher: 'Calendly', url: 'https://calendly.com/pricing/plans' },
     ],
     body: `Online booking is one of the most useful things a service business can add to its website. A client who can pick a time at 11pm, without waiting for you to answer the phone, is a client who books with you and not with the next search result.
 
@@ -1178,7 +1180,11 @@ Every one of those comes included in an off-the-shelf tool. That is the real cos
 ## How much does each option cost?
 A request form is the cheapest to build and free to run, an embedded tool has a low build cost and a monthly fee, and custom booking costs the most up front with no per-booking fees.
 - Request form: part of a normal site build. My Starter Site, from $150 and about 7 days, includes a contact form, and the Business Site, from $450 and about 14 days, includes a booking or quote form with email notifications.
-- Embedded tool: the embed is a small part of a site build. The tool's subscription is separate and paid to the vendor. Plans run from free tiers for one person to monthly fees that grow with staff count, so check the current pricing page for your team size.
+- Embedded tool: the embed is a small part of a site build. The tool's subscription is separate and paid to the vendor, and the card fees come on top.
+### What the popular booking tools cost at the time of writing
+- Square Appointments (US): Free at $0 per location for solo professionals, with online card payments at 3.3% plus 30 cents; Plus at $49 a month per location and Premium at $149 a month per location, both with online payments at 2.9% plus 30 cents. Square says businesses processing over $250,000 a year can ask about custom rates.
+- Calendly: a Free plan with one event type and one calendar connection per person, then Standard from $10 and Teams from $16 per seat per month on its pricing page, with a discount for annual billing.
+Run the numbers on fees, not just the subscription. As an illustration, a made-up studio taking $8,000 a month in online deposits through Square's free plan pays about 3.3% of that, roughly $264 plus 30 cents a booking, in card fees; at that volume the $49 Plus plan's lower online rate of 2.9% saves about $32 a month, which does not cover the subscription on its own. On fees alone the upgrade breaks even at about $12,250 a month in online payments, so below that, choose Plus for its features rather than its rates.
 - Custom booking: this falls under my Full Custom Build, from $1,200 and about 21 days, and the price rises with the number of rules, calendars and payment steps involved.
 Count the running costs too. Text reminders are billed per message by providers such as Twilio. Card payments carry processing fees whichever route you take. A custom system needs occasional maintenance when a calendar API or payment library changes.
 
