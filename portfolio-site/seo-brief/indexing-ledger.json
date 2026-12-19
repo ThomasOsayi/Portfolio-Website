@@ -2174,10 +2174,92 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-17"
+    },
+    "https://thomasosayi.com/blog/wix-vs-shopify": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/google-review-qr-code": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/add-online-store-to-existing-website": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/nextjs-dynamic-server-usage-error": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/vercel-deployment-protection-401": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/lovable-preview-not-loading": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/cline-vs-claude-code": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/workos-vs-auth0": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/upstash-vs-redis-cloud": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/saas-cancellation-flow": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/stripe-free-trial-without-credit-card": {
+      "requested": [
+        "2026-12-18"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/blog/saas-session-management": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-18"
     }
   },
   "report": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "indexed": 324,
     "not_indexed": 39,
     "reasons": {
