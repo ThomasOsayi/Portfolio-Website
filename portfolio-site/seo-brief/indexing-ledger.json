@@ -1656,7 +1656,7 @@
     "https://thomasosayi.com/blog/is-wix-good-for-seo": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-09"
+      "checked": "2026-12-19"
     },
     "https://thomasosayi.com/blog/accessibility-overlays-vs-real-fixes": {
       "requested": [
@@ -2256,10 +2256,87 @@
       "requested": [],
       "status": "not_indexed",
       "checked": "2026-12-18"
+    },
+    "https://thomasosayi.com/websites-for/handyman-services": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/websites-for/appliance-repair": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/readdy": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/floot": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/vibecode": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/bubble": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/jules": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/trae": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/cline": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/opencode": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
+    },
+    "https://thomasosayi.com/fix/amp": {
+      "requested": [
+        "2026-12-19"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-19"
     }
   },
   "report": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "indexed": 324,
     "not_indexed": 39,
     "reasons": {
@@ -2274,6 +2351,7 @@
     "2026-11-29",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-19"
   ]
 }
