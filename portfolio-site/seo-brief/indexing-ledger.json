@@ -1654,9 +1654,11 @@
       "checked": "2026-12-05"
     },
     "https://thomasosayi.com/blog/is-wix-good-for-seo": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/accessibility-overlays-vs-real-fixes": {
       "requested": [
@@ -1736,14 +1738,18 @@
       "checked": "2026-12-08"
     },
     "https://thomasosayi.com/blog/supabase-publishable-key-migration": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-09"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/how-to-add-a-blog-to-an-existing-website": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-10"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/is-squarespace-good-for-seo": {
       "requested": [
@@ -1823,14 +1829,18 @@
       "checked": "2026-12-11"
     },
     "https://thomasosayi.com/blog/sentry-nextjs-setup": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-11"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/how-to-set-up-google-search-console": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-12"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/blank-white-screen-after-deploy": {
       "requested": [
@@ -1910,9 +1920,11 @@
       "checked": "2026-12-13"
     },
     "https://thomasosayi.com/blog/wordpress-vs-wix": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-13"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/figma-make-vs-lovable": {
       "requested": [
@@ -1992,14 +2004,18 @@
       "checked": "2026-12-14"
     },
     "https://thomasosayi.com/blog/webflow-vs-wordpress": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-14"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/wix-vs-squarespace": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-15"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/godaddy-vs-squarespace": {
       "requested": [
@@ -2079,9 +2095,11 @@
       "checked": "2026-12-16"
     },
     "https://thomasosayi.com/blog/saas-user-impersonation": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-16"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/saas-waitlist-page": {
       "requested": [
@@ -2168,12 +2186,14 @@
     "https://thomasosayi.com/fix/leap": {
       "requested": [],
       "status": "not_indexed",
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/fix/a0-dev": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-17"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/blog/wix-vs-shopify": {
       "requested": [
@@ -2253,9 +2273,11 @@
       "checked": "2026-12-18"
     },
     "https://thomasosayi.com/blog/saas-session-management": {
-      "requested": [],
+      "requested": [
+        "2026-12-20"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-18"
+      "checked": "2026-12-20"
     },
     "https://thomasosayi.com/websites-for/handyman-services": {
       "requested": [
@@ -2336,12 +2358,12 @@
     }
   },
   "report": {
-    "date": "2026-12-19",
-    "indexed": 324,
-    "not_indexed": 39,
+    "date": "2026-12-20",
+    "indexed": 351,
+    "not_indexed": 40,
     "reasons": {
       "Discovered - currently not indexed": 20,
-      "Crawled - currently not indexed": 18,
+      "Crawled - currently not indexed": 19,
       "Not found (404)": 1
     }
   },
@@ -2352,6 +2374,7 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-12",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ]
 }
