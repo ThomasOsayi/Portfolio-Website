@@ -221,8 +221,8 @@
       "requested": [
         "2026-11-26"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/websites-for/property-management-companies": {
       "requested": [],
@@ -586,10 +586,11 @@
     },
     "https://thomasosayi.com/blog/fix-404-on-refresh-react-vite-app": {
       "requested": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-11-26"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/resend-vs-sendgrid-vs-postmark": {
       "requested": [],
@@ -749,8 +750,8 @@
       "requested": [
         "2026-11-26"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/outlook-calendar-integration-in-a-web-app": {
       "requested": [],
@@ -843,10 +844,11 @@
     },
     "https://thomasosayi.com/blog/too-many-database-connections-serverless": {
       "requested": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-09"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/clerk-vs-supabase-auth-vs-firebase-auth": {
       "requested": [],
@@ -1076,8 +1078,8 @@
       "requested": [
         "2026-11-26"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/websites-for/daycare-and-childcare-centers": {
       "requested": [],
@@ -1088,15 +1090,15 @@
       "requested": [
         "2026-11-26"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/fix/gemini-cli": {
       "requested": [
         "2026-11-26"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-26"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/wordpress-vs-squarespace-for-small-business": {
       "requested": [
@@ -1194,10 +1196,11 @@
     },
     "https://thomasosayi.com/blog/restaurant-menu-on-website-without-pdf": {
       "requested": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-11-29"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/website-for-a-side-business": {
       "requested": [
@@ -1217,8 +1220,8 @@
       "requested": [
         "2026-11-29"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-29"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/nextjs-server-actions-not-working": {
       "requested": [
@@ -1231,22 +1234,22 @@
       "requested": [
         "2026-11-29"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-29"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/netlify-vs-vercel": {
       "requested": [
         "2026-11-29"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-29"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/feature-flags-for-saas-mvp": {
       "requested": [
         "2026-11-29"
       ],
-      "status": "not_indexed",
-      "checked": "2026-11-29"
+      "status": "indexed",
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/sso-saml-for-b2b-saas": {
       "requested": [
@@ -1482,10 +1485,11 @@
     },
     "https://thomasosayi.com/blog/cloudflare-r2-vs-s3-vs-uploadthing": {
       "requested": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-03"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/rate-limiting-nextjs-api": {
       "requested": [
@@ -1503,10 +1507,11 @@
     },
     "https://thomasosayi.com/blog/postgres-full-text-search-vs-algolia-vs-typesense": {
       "requested": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-06"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/websites-for/senior-living-communities": {
       "requested": [
@@ -1613,10 +1618,11 @@
     },
     "https://thomasosayi.com/blog/api-keys-for-saas-customers": {
       "requested": [
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-05"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/blog/posthog-vs-mixpanel": {
       "requested": [
@@ -2184,9 +2190,11 @@
       "checked": "2026-12-17"
     },
     "https://thomasosayi.com/fix/leap": {
-      "requested": [],
+      "requested": [
+        "2026-12-21"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-20"
+      "checked": "2026-12-21"
     },
     "https://thomasosayi.com/fix/a0-dev": {
       "requested": [
@@ -2358,7 +2366,7 @@
     }
   },
   "report": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "indexed": 351,
     "not_indexed": 40,
     "reasons": {
