@@ -51,5 +51,8 @@ import { postsGen48 } from './posts-48';
 import { postsGen49 } from './posts-49';
 import { postsGen50 } from './posts-50';
 import { postsGen51 } from './posts-51';
+import { postsGen52 } from './posts-52';
+import { postsGen53 } from './posts-53';
+import { postsGen54 } from './posts-54';
 
-export const genPosts: Post[] = [...postsGen01, ...postsGen02, ...postsGen03, ...postsGen04, ...postsGen05, ...postsGen06, ...postsGen07, ...postsGen08, ...postsGen09, ...postsGen10, ...postsGen11, ...postsGen12, ...postsGen13, ...postsGen14, ...postsGen15, ...postsGen16, ...postsGen17, ...postsGen18, ...postsGen19, ...postsGen20, ...postsGen21, ...postsGen22, ...postsGen23, ...postsGen24, ...postsGen25, ...postsGen26, ...postsGen27, ...postsGen28, ...postsGen29, ...postsGen30, ...postsGen31, ...postsGen32, ...postsGen33, ...postsGen34, ...postsGen35, ...postsGen36, ...postsGen37, ...postsGen38, ...postsGen39, ...postsGen40, ...postsGen41, ...postsGen42, ...postsGen43, ...postsGen44, ...postsGen45, ...postsGen46, ...postsGen47, ...postsGen48, ...postsGen49, ...postsGen50, ...postsGen51];
+export const genPosts: Post[] = [...postsGen01, ...postsGen02, ...postsGen03, ...postsGen04, ...postsGen05, ...postsGen06, ...postsGen07, ...postsGen08, ...postsGen09, ...postsGen10, ...postsGen11, ...postsGen12, ...postsGen13, ...postsGen14, ...postsGen15, ...postsGen16, ...postsGen17, ...postsGen18, ...postsGen19, ...postsGen20, ...postsGen21, ...postsGen22, ...postsGen23, ...postsGen24, ...postsGen25, ...postsGen26, ...postsGen27, ...postsGen28, ...postsGen29, ...postsGen30, ...postsGen31, ...postsGen32, ...postsGen33, ...postsGen34, ...postsGen35, ...postsGen36, ...postsGen37, ...postsGen38, ...postsGen39, ...postsGen40, ...postsGen41, ...postsGen42, ...postsGen43, ...postsGen44, ...postsGen45, ...postsGen46, ...postsGen47, ...postsGen48, ...postsGen49, ...postsGen50, ...postsGen51, ...postsGen52, ...postsGen53, ...postsGen54];

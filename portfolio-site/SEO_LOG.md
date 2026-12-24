@@ -919,3 +919,68 @@ Mon 2026-12-21 candidates
 - Industry: try pool-service-companies, moving-companies (check existing); fix pages: warp (verified active candidate 12-18), check Anything shutdown
 
 Expansion progress: 203/300
+
+## 2026-12-24 (Thursday; Wednesday 12-23 scheduled run, fired late; no Monday 12-21 run in this log)
+
+Search Console (data through 12-22)
+- Default "3 months" view (the view earlier entries called "last 28 days"; data starts 11/16): clicks 25 (prev 23 on 12-18), impressions 19.4K (prev 18.1K), CTR 0.1%, avg position 24.1 (prev 24.5), 1,000+ queries (prev 987).
+- True last 28 days (11/25 to 12/22): clicks 24, impressions 13.8K, CTR 0.2%, avg position 28.8. Use this view from now on alongside the 3-month one.
+- Top queries (3 months): "firebase best practices" 8,590 imp pos 8.8 (firebase-security-rules-checklist untouched); MVP cost cluster pos 38 to 78; "stripe test mode" 65 imp pos 39.5; "toast website builder" pos 21.1; "custom booking site" pos 22.1; "stripe live mode" pos 8.2; "lovable credits running out" pos 21.2.
+- Pages with clicks (28 days): homepage 5, stripe-usage-based-billing 2 (410 imp), nextjs-image-hostname-not-configured 2, firebase-security-rules-checklist 1 (4,767 imp), embed-google-reviews 1 (248), stripe-checkout-vs-payment-element 1 (228), online-booking 1 (206), toast-vs-squarespace 1 (187), github-actions-failing 1 (161), /fix/gemini-cli 1.
+- Generative AI report (3 months): 522 AI feature impressions (prev 457), 5 clicks (prev 4).
+- Sitemaps: /sitemap.xml Success, last read Dec 23, 390 discovered. No resubmit.
+- Page indexing: 374 indexed (prev 324 on 12-18, 351 in ledger 12-21), 25 not indexed: 18 Crawled - currently not indexed, 6 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: not checked (Web Analytics was not enabled on the project as of 12-14); AI referral visits still cannot be measured.
+
+Throttle decision: crawled/discovered not indexed fell from 38 to 24 while 16 pages were published 12-18; indexed +50. No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-23/24)
+- /blog/squarespace-vs-webflow (1,908 words, websites) comparison incl. custom; Webflow Basic $15 / Premium $25 (May 2026 plan merge), Squarespace Basic $19 / Core $29 / Plus $49 / Advanced $99 yearly (Squarespace pricing page), Basic 2% commerce fee per help center updated 2026-12-08
+- /blog/hostinger-vs-wix (1,772, websites) comparison; Hostinger builder Premium $2.99 / Unlimited $3.99 / Pro $7.99 intro (48 months) renewing $10.99 / $16.99 / $25.99; Wix Light $17 / Core $29 / Business $39 / Elite $159 yearly
+- /blog/add-newsletter-signup-to-website (1,867, websites) "add newsletter signup to website"; Kit, Mailchimp, Brevo free plans from vendor help pages, FTC CAN-SPAM, double opt-in; not legal advice
+- /blog/google-business-profile-suspended (1,775, websites) Google appeals process, guideline causes, website-profile consistency
+- /blog/make-website-mobile-friendly (1,789, websites) "how to make a website mobile friendly"; Mobile-Friendly Test retired Dec 2023
+- /blog/cursor-vs-github-copilot (2,188, fix) comparison incl. Claude Code; Cursor renamed Grok Build 2026-11-30 after SpaceX deal (Tech Startups, The New Stack; cursor.com/pricing redirects to grok.com), Plus $8 / Premium $30 / Super $100 / Ultra $200; Copilot Free / Pro $10 / Pro+ $39 / Max $100, Business $19, Enterprise $39 (GitHub docs); Claude Pro $20 / Max $100 / Ultra $200
+- /blog/nextjs-params-should-be-awaited (1,713, fix) next-async-request-api codemod, Next 16 removes sync access
+- /blog/supabase-auth-session-missing (1,757, fix) "AuthSessionMissingError Supabase"; @supabase/ssr getAll/setAll, proxy refresh, getClaims
+- /blog/nextjs-route-handler-405-method-not-allowed (1,806, fix) route.ts method exports, 307/308 vs 301/302, static export GET only, trailingSlash
+- /blog/appwrite-vs-supabase (1,905, saas) comparison incl. Firebase; Appwrite Pro $25, Supabase Pro $25 / Team $599, free-plan pausing, Firebase Spark quotas
+- /blog/vercel-ai-sdk-vs-langchain (1,836, saas) comparison incl. direct provider SDKs; AI SDK 7 (Apache-2.0), LangChain.js 1.6 / LangGraph.js 1.8 (MIT)
+- /blog/stripe-proration (1,752, saas) proration_behavior values, preview invoice with proration_date, billing_cycle_anchor object form in 2026-09-30 API; SQWAD pricing figure
+- /blog/saas-account-deletion (1,897, saas) Apple 5.1.1(v), CPPA CCPA timings, ICO erasure and backups "beyond use"; not legal advice
+- /websites-for/garage-door-companies (guide 1,376, 6 FAQs) CSLB D-28 under C-61, B&P 7030.5 and rule 861, minor work $1,000 (AB 2622); Artistic Printing and FieldOps as comparables; not legal advice; no claim of building for the trade
+- /websites-for/driving-schools (guide 1,286, 6 FAQs) DMV school and instructor licensing, 13 CCR 340.40 advertising rules, teen permit requirements; Astiglow packages as comparable; not legal advice
+- /fix/warp (guide 1,264) Warp plans Free / Build $20 / Max $200 / Business $50 per user, agent permission profiles, AGENTS.md / WARP.md
+- /fix/devin (guide 1,149) Devin Free / Pro $20 / Max $200 / Teams (docs.devin.ai billing), PR delivery via GitHub App
+Mix: 13 posts (5 websites, 4 fix, 4 SaaS; 5 comparisons), 2 industry, 2 fix pages.
+Review fixes: Squarespace source switched from a third-party page to squarespace.com/pricing (prices confirmed there); a frequency claim ("I often") reworded. Note: squarespace.com/assets/pricing.txt still says Core has a 3% fee while the help center (updated 12-08) says Basic 2% and Core none; post follows the help center.
+
+Refresh: /blog/cursor-vs-claude-code-vs-windsurf (published 2026-11-22): new section "Is Cursor now called Grok Build, and does that change anything?" (SpaceX deal closed mid-August per The New Stack, rename end of November, cursor.com redirects to grok.com, Plus limited to Grok models, Claude/GPT on Premium $30 at API rates, legacy plans kept for now, @Cursor to @Build), new description, sources swapped (cursor.com/pricing out, The New Stack and Tech Startups in). updated 2026-12-24. Body 2,168 words.
+Optimization pass: Wednesday run, skipped. Still queued: /websites-for/therapy-practices (prices in opening section plus hiring checklist).
+
+AI visibility (panel A; Google signed in as Thomas so answers may be personalized; Perplexity and signed-in ChatGPT/Claude skipped per rules). 10 dashboard rows written.
+- Google AI Overview on 4/5 (Q2 "Next.js developer in Los Angeles" showed jobs, no AI Overview). Named 0/4, linked 0.
+  - Q1 fix Lovable: SnapDev, AppStuck, ScopeNine, Aibrify, StacksMesh, Cosmos Studio, Upwork; lovable.dev, youtube.
+  - Q3 LA website cost: $3,500 to $8,000 headline; brainboxagency (Instagram), losangelesseoinc.com, marketingbymagnet.com, reddit.
+  - Q4 Next.js + Firebase MVP: Toptal, Lemon.io, Upwork, Contra, Fiverr (answer oddly localized to Addis Ababa).
+  - Q5 finish vibe coded app: checklist answer; youtube, circlemount.com, reddit, facebook.
+- Bing Copilot: generative answer on 3/5 (Q1: Lovable Experts and Partners directory, Badii Boutar, Fix My Lovable App, Fiverr, Upwork, Relux; Q2: Pagepro, Sibers, Idea Maker, TouchZen Media, AppMakers USA via clutch.co, techbehemoths.com, 50pros.com; Q4: Upwork and Fiverr package listings plus Firebase codelab). Q3 and Q5 featured snippets only (sitesmithla.com, codegeeks.solutions). Named 0/5.
+- 28-day dashboard: 37 rows, named 0; 14-day rate 0% (0/20). Most cited where not named: reddit.com 10, youtube.com 10, upwork.com 8, fiverr.com 6, linkedin.com 5, scopenine.com 4. Named most instead: Upwork 9, Fiverr 7, Toptal 4, AppStuck 4.
+- Mention action: apply to the Lovable Experts directory (lovable.dev/experts/apply), which Copilot's Lovable answer cites as the first place to find help.
+
+### AI visibility fix queue
+- /fix/lovable: Google's Lovable answer lists rescue services by fixed starting price and turnaround (ScopeNine free findings in 48 hours then sprints, Aibrify $100 diagnosis in 24 hours, AppStuck hourly with 48-hour plan). Open /fix/lovable with a short cost and turnaround block (Quick Fix $60 / 2 days, Fix Plus Features $200 / 5 days, Finish and Launch $600 / 10 days) and a FAQ "How much does it cost to have someone fix my Lovable app?", as done for /fix/bolt. Do Friday 12-25/26.
+- /blog/how-much-does-a-small-business-website-cost: Google's LA answer gives a by-provider breakdown (DIY, freelancer, LA agency, ecommerce) with monthly maintenance ranges; check our post has an "In Los Angeles" sub-section with that breakdown next to the package prices. Queue for next refresh.
+- Still queued: /websites-for/therapy-practices.
+
+Technical checks: /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only); no AI crawler blocked.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error; check.mjs ok on all 5 new files and the refreshed file; no duplicate slugs (280 posts, 61 industries, 41 fix pages); no dashes; all image paths exist.
+
+### Topic backlog additions
+Fri 2026-12-25/26 candidates
+- Websites: website-for-a-new-llc? (check side-business and launch checklist), squarespace-domain-to-vercel? (check connect-godaddy-domain-to-vercel; skip if near-duplicate), website-image-optimization (check why-is-my-website-slow), google-business-profile-verification (check suspended post)
+- Fix: supabase-email-rate-limit-exceeded (check confirmation email post), nextjs-cache-components-migration, lovable-security-scan-warnings, firebase-hosting-vs-vercel? (check firebase-app-hosting-vs-vercel)
+- SaaS: stripe-seat-based-billing? (team-accounts has "per-seat billing" as secondary; skip unless clearly distinct), saas-multi-region-data-residency, clerk-organizations-vs-custom-teams? (check), polar-vs-lemon-squeezy? (check stripe-vs-paddle-vs-lemon-squeezy)
+- Industry: try storage-facilities, dance-studios (check music-schools, martial-arts-schools); fix pages: kilo-code, google-stitch (verify)
+
+Expansion progress: 220/300

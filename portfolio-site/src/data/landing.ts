@@ -27,6 +27,8 @@ import { industriesGenN } from './gen/industries-n';
 import { toolFixesGen12 } from './gen/tools-gen-12';
 import { industriesGenO } from './gen/industries-o';
 import { toolFixesGen13 } from './gen/tools-gen-13';
+import { industriesGenP } from './gen/industries-p';
+import { toolFixesGen14 } from './gen/tools-gen-14';
 import { moreIndustries } from './industries-more';
 import { industriesBatch2 } from './industries-batch2';
 import { moreToolFixes } from './tools-more';
@@ -230,7 +232,7 @@ const baseIndustries: Industry[] = [
   },
 ];
 
-export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK, ...industriesGenL, ...industriesGenM, ...industriesGenN, ...industriesGenO];
+export const industries: Industry[] = [...baseIndustries, ...moreIndustries, ...industriesBatch2, ...industriesGenA, ...industriesGenB, ...industriesGenC, ...industriesGenD, ...industriesGenE, ...industriesGenF, ...industriesGenG, ...industriesGenH, ...industriesGenI, ...industriesGenJ, ...industriesGenK, ...industriesGenL, ...industriesGenM, ...industriesGenN, ...industriesGenO, ...industriesGenP];
 
 export interface ToolFix {
   slug: string;
@@ -444,6 +446,6 @@ Hiring someone to fix a Bolt app should come with a clear price and a clear time
 ];
 
 export const industryBySlug = (s: string) => industries.find((x) => x.slug === s);
-export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9, ...toolFixesGen10, ...toolFixesGen11, ...toolFixesGen12, ...toolFixesGen13];
+export const toolFixes: ToolFix[] = [...baseToolFixes, ...moreToolFixes, ...toolFixesGen, ...toolFixesGen2, ...toolFixesGen3, ...toolFixesGen4, ...toolFixesGen5, ...toolFixesGen6, ...toolFixesGen7, ...toolFixesGen8, ...toolFixesGen9, ...toolFixesGen10, ...toolFixesGen11, ...toolFixesGen12, ...toolFixesGen13, ...toolFixesGen14];
 
 export const toolBySlug = (s: string) => toolFixes.find((x) => x.slug === s);

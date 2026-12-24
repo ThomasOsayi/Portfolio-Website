@@ -201,8 +201,9 @@ Connect your Bolt project to GitHub from the GitHub icon, keep a zip as a backup
   {
     slug: 'cursor-vs-claude-code-vs-windsurf',
     title: 'Cursor vs Claude Code vs Windsurf for finishing an AI-built app',
-    description: 'Cursor, Claude Code and Windsurf compared for taking a Lovable or Bolt app to launch: current prices, how each works, strengths, limits and who should pick which.',
+    description: 'Cursor (now Grok Build), Claude Code and Windsurf compared for taking a Lovable or Bolt app to launch: current prices, how each works, limits and who should pick which.',
     date: d,
+    updated: '2026-12-24',
     keywords: ['Cursor vs Claude Code vs Windsurf', 'Cursor vs Claude Code', 'Windsurf vs Cursor', 'best AI coding tool to finish app', 'AI coding agent comparison'],
     service: 'fix-ai-built-app',
     shortAnswer: 'For finishing an AI-built app, Claude Code suits people comfortable in a terminal who want an agent to work across the whole repo, Cursor suits people who want an editor with agent help and inline review, and Windsurf suits people who want a similar editor experience at a predictable price. At the time of writing, each has a paid entry plan around $20 to $30 a month, and none of them replaces knowing what to check before launch.',
@@ -220,7 +221,8 @@ Connect your Bolt project to GitHub from the GitHub icon, keep a zip as a backup
       { q: 'Should I use an AI coding tool or hire a developer to finish my app?', a: 'Use the tool for steady feature work you can verify yourself, and hire help for launch blockers; Thomas Osayi finishes and launches apps whose core already works from $600.' },
     ],
     sources: [
-      { title: 'Pricing', publisher: 'Cursor', url: 'https://www.cursor.com/pricing' },
+      { title: 'The X Subscription bundles Cursor with Grok and X Premium. But Claude now costs extra.', publisher: 'The New Stack', url: 'https://thenewstack.io/x-subscription-cursor-pricing/' },
+      { title: 'Cursor rebrands as Grok Build following SpaceX acquisition', publisher: 'Tech Startups', url: 'https://techstartups.com/2026/11/30/cursor-rebrands-as-grok-build-following-spacex-acquisition-unveils-3-10x-faster-ai-coding-platform-to-challenge-claude-code-and-codex/' },
       { title: 'Introducing our new Windsurf pricing plans', publisher: 'Cognition (Devin)', url: 'https://devin.ai/blog/windsurf-pricing-plans' },
       { title: 'What is the Pro plan?', publisher: 'Claude Help Center', url: 'https://support.claude.com/en/articles/8325606-what-is-the-pro-plan' },
       { title: 'About the Max plan', publisher: 'Claude Help Center', url: 'https://support.claude.com/en/articles/11049741' },
@@ -248,6 +250,15 @@ Best for: people who want an agent-first editor similar to Cursor with simpler p
 Cost range: at the time of writing, Windsurf's plans, now published by Cognition, the company behind Devin, are Free, Pro at $20 a month, Teams at $40 per seat and Max at $200 a month, with daily and weekly usage quotas and extra usage at API pricing.
 Pros: the Cascade agent tracks what you are doing in the editor, the free plan includes unlimited tab completions, and the paid tiers include full model availability.
 Cons: the product has changed ownership and pricing models in the last two years, so expect more change.
+## Is Cursor now called Grok Build, and does that change anything?
+Yes, Cursor now runs under the Grok Build name, but for finishing an app the editor works the way it did and the real change is how you pay for Claude and GPT models.
+SpaceX bought Cursor in a deal that closed in mid-August 2026, according to The New Stack, and in October the plans moved into a bundle that also covers Grok and X Premium. At the end of November the desktop app was renamed Grok Build. The cursor.com pricing and docs pages now redirect to grok.com, so older guides and bookmarks land somewhere that looks unfamiliar, even though the IDE, your agent sessions and your project rules carry over.
+Three things matter for someone fixing an AI-built app:
+- The $8 Plus tier is limited to the first-party Grok models. If you want Claude or GPT inside the editor, the tier to look at is Premium at $30 a month, and those requests are billed at API rates from prepaid credit at the time of writing.
+- Existing Pro, Pro+ and Ultra subscribers could keep their legacy plans at the time of writing, with a move to the new plans promised with advance notice.
+- Team workflows that mention the bot in Slack, GitHub, Linear or Jira switched from @Cursor to @Build in December, so update any saved instructions or templates.
+> If cost predictability matters more than the editor, compare a month of Premium plus credits against Claude Pro at $20, which includes Claude Code with fixed usage windows. I cover the same choice from the GitHub side in Cursor vs GitHub Copilot.
+
 ## Which tool is best for fixing bugs in a Lovable or Bolt app?
 For bugs that span several files, like auth or payments, I reach for an agent that reads the whole repo first; for small visual bugs, any of the three is fine.
 AI-built apps tend to have the same weak spots. The Supabase client is created in three places. Permission checks happen in the component instead of the database. A webhook handler trusts the request body without checking the signature. Fixing those means reading a lot of code before writing any.
