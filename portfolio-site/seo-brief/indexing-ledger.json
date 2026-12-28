@@ -590,7 +590,7 @@
         "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     "https://thomasosayi.com/blog/resend-vs-sendgrid-vs-postmark": {
       "requested": [],
@@ -848,7 +848,7 @@
         "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     "https://thomasosayi.com/blog/clerk-vs-supabase-auth-vs-firebase-auth": {
       "requested": [],
@@ -1200,7 +1200,7 @@
         "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     "https://thomasosayi.com/blog/website-for-a-side-business": {
       "requested": [
@@ -1489,7 +1489,7 @@
         "2026-12-21"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     "https://thomasosayi.com/blog/rate-limiting-nextjs-api": {
       "requested": [
@@ -2363,15 +2363,99 @@
       ],
       "status": "indexed",
       "checked": "2026-12-24"
+    },
+    "https://thomasosayi.com/blog/squarespace-vs-webflow": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/hostinger-vs-wix": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/add-newsletter-signup-to-website": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/google-business-profile-suspended": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/make-website-mobile-friendly": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/cursor-vs-github-copilot": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/nextjs-params-should-be-awaited": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/supabase-auth-session-missing": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/nextjs-route-handler-405-method-not-allowed": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/appwrite-vs-supabase": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/vercel-ai-sdk-vs-langchain": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/stripe-proration": {
+      "requested": [
+        "2026-12-27"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-27"
     }
   },
   "report": {
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "indexed": 374,
-    "not_indexed": 25,
+    "not_indexed": 28,
     "reasons": {
       "Crawled - currently not indexed": 18,
-      "Discovered - currently not indexed": 6,
+      "Discovered - currently not indexed": 9,
       "Not found (404)": 1
     }
   },
