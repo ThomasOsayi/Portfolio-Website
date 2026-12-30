@@ -1773,10 +1773,11 @@
     },
     "https://thomasosayi.com/blog/live-chat-vs-contact-form": {
       "requested": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-29"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-29"
     },
     "https://thomasosayi.com/blog/lovable-github-sync-not-working": {
       "requested": [
@@ -1787,10 +1788,11 @@
     },
     "https://thomasosayi.com/blog/vercel-404-not-found-after-deploy": {
       "requested": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-29"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-29"
     },
     "https://thomasosayi.com/blog/remove-env-file-from-git-history": {
       "requested": [
@@ -1801,10 +1803,11 @@
     },
     "https://thomasosayi.com/blog/vercel-vs-cloudflare-pages": {
       "requested": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-29"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-29"
     },
     "https://thomasosayi.com/blog/saas-in-app-notifications": {
       "requested": [
@@ -2447,10 +2450,39 @@
       ],
       "status": "not_indexed",
       "checked": "2026-12-27"
+    },
+    "https://thomasosayi.com/blog/saas-account-deletion": {
+      "requested": [
+        "2026-12-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-29"
+    },
+    "https://thomasosayi.com/fix/devin": {
+      "requested": [
+        "2026-12-29"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-29"
+    },
+    "https://thomasosayi.com/websites-for/garage-door-companies": {
+      "requested": [],
+      "status": "indexed",
+      "checked": "2026-12-29"
+    },
+    "https://thomasosayi.com/websites-for/driving-schools": {
+      "requested": [],
+      "status": "indexed",
+      "checked": "2026-12-29"
+    },
+    "https://thomasosayi.com/fix/warp": {
+      "requested": [],
+      "status": "indexed",
+      "checked": "2026-12-29"
     }
   },
   "report": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "indexed": 374,
     "not_indexed": 28,
     "reasons": {
