@@ -212,34 +212,36 @@ You can take restaurant orders online without third-party commission by putting 
   {
     slug: 'toast-vs-squarespace-vs-custom-restaurant-website',
     title: 'Toast vs Squarespace vs a custom website for restaurants',
-    description: 'Comparing Toast Websites, Squarespace, Owner.com and a custom Next.js site for restaurants: costs at the time of writing, ordering fees, pros, cons and who each suits.',
+    description: 'Is the Toast website builder good enough? Toast Websites vs Squarespace, Owner.com and a custom restaurant site: current prices, ordering fees, limits and who each suits.',
     date: d,
-    keywords: ['best website builder for restaurants', 'Toast website vs Squarespace', 'restaurant website builder comparison', 'Owner.com vs custom website', 'custom restaurant website'],
+    updated: '2026-12-30',
+    keywords: ['best website builder for restaurants', 'toast website builder', 'Toast website vs Squarespace', 'restaurant website builder comparison', 'Owner.com vs custom website', 'custom restaurant website'],
     service: 'nextjs-website-development',
     shortAnswer: 'Toast Websites is best if you already run Toast POS and want the site synced to it, Squarespace is best for a good-looking menu and info site on a small monthly budget, Owner.com suits owners who want ordering and marketing in one subscription, and a custom Next.js site is best when you want speed, a brand-matched ordering flow and no ongoing platform fee.',
     takeaways: [
       'There is no single best website builder for restaurants: the right one depends on your POS, your ordering volume and how much you want to manage.',
       'Squarespace lists plans from $19 to $99 a month billed annually at the time of writing, which makes it the cheapest polished option for a menu and info site.',
-      'Toast does not publish a public price for Toast Websites; it is sold as an add-on to a Toast contract.',
+      'Toast does not publish a price for Toast Websites; at the time of writing it requires the Digital Storefront Pro suite on a Toast account.',
       'Owner.com charges $249 to $499 a month at the time of writing, and guests pay a 5 percent order support fee on top.',
       'A custom site costs more upfront and less over time, and it is the only option where you own the code.',
     ],
     faqs: [
       { q: 'What is the best website builder for restaurants?', a: 'It depends on your setup: Toast Websites for Toast POS users, Squarespace for a low-cost menu and info site, an all-in-one platform for owners who want built-in marketing, and a custom build for full control.' },
-      { q: 'Is Toast Websites free?', a: 'Toast does not list a public price for Toast Websites at the time of writing; its pricing pages describe websites and online ordering as add-ons priced by quote.' },
+      { q: 'Is Toast Websites free?', a: 'No. At the time of writing Toast lists no price for Toast Websites, and its support docs say the Digital Storefront Pro suite must be added to your location before you can buy it, after a 7 day preview.' },
+      { q: 'Is the Toast website builder good enough for a restaurant?', a: 'For a restaurant already on Toast POS that mainly needs a menu, hours and online ordering synced to the register, yes; for a distinctive brand, custom pages or freedom to change POS later, it is limiting.' },
       { q: 'Can Squarespace handle restaurant online ordering?', a: 'Squarespace works well for menus and information, but restaurants usually connect a separate ordering tool or POS ordering page rather than running a kitchen workflow on Squarespace itself.' },
       { q: 'Is a custom restaurant website worth it?', a: 'A custom site is worth it when you want pickup ordering without a per-order platform fee, a fast site that matches your brand, and ownership of the code and data.' },
       { q: 'How much does a custom restaurant website from Thomas Osayi cost?', a: 'Thomas Osayi builds multi-page restaurant sites with a reservation form and local SEO from $450, and custom builds with features like pickup ordering from $1,200.' },
     ],
     sources: [
-      { title: 'Squarespace pricing', publisher: 'Squarespace', url: 'https://squarespace.com/assets/pricing.txt' },
-      { title: 'Toast Websites', publisher: 'Toast', url: 'https://pos.toasttab.com/products/websites/' },
-      { title: 'Toast pricing: how much does Toast cost?', publisher: 'Toast', url: 'https://pos.toasttab.com/blog/on-the-line/toast-pricing' },
+      { title: 'Squarespace pricing', publisher: 'Squarespace', url: 'https://www.squarespace.com/pricing' },
+      { title: 'Get Started With Toast Websites', publisher: 'Toast', url: 'https://support.toasttab.com/en/article/Get-Started-Toast-Websites' },
+      { title: 'Toast pricing', publisher: 'Toast', url: 'https://pos.toasttab.com/pricing' },
       { title: 'Owner pricing', publisher: 'Owner.com', url: 'https://owner.com/pricing' },
       { title: 'Stripe pricing', publisher: 'Stripe', url: 'https://stripe.com/pricing' },
     ],
     body: `When a restaurant owner asks me which website builder to use, I ask two questions back. What POS do you run? And how many orders do you take online in a month? Those two answers decide most of this comparison before design even comes up.
-Below I compare four real options: Toast Websites, Squarespace, Owner.com as an example of an all-in-one restaurant platform, and a custom Next.js site, which is what I build. I checked every third-party price on the vendor's own page, and I note "at the time of writing" because these change. I build custom sites, so read my bias into the last option, but I will tell you plainly when a platform is the better choice.
+Below I compare four real options: Toast Websites, Squarespace, Owner.com as an example of an all-in-one restaurant platform, and a custom Next.js site, which is what I build. I checked every third-party price on the vendor's own page, most recently in December 2026, and I note "at the time of writing" because these change. I build custom sites, so read my bias into the last option, but I will tell you plainly when a platform is the better choice.
 ## What should a restaurant website actually do?
 A restaurant website has three jobs: show the menu, show when and where you are open, and let a guest book or order within a tap or two.
 Everything in this comparison should be judged against those jobs. Guests arrive on a phone, often from Google Maps, and they want the menu first. So the questions that matter are:
@@ -251,7 +253,7 @@ Everything in this comparison should be judged against those jobs. Guests arrive
 A beautiful template that buries the menu, or an ordering flow that charges a fee on every order forever, fails these jobs even if it looks great.
 ### The four options at a glance
 At the time of writing, here is how the costs and fit compare.
-- Toast Websites: no public price; sold as an add-on to a Toast POS contract. Best when you already run Toast.
+- Toast Websites: no public price; requires the Digital Storefront Pro suite on a Toast POS account. Best when you already run Toast.
 - Squarespace: $19 to $99 a month billed annually, or $25 to $139 billed monthly. Best for a polished menu and info site on a budget.
 - Owner.com: $249 a month plus a 5 percent restaurant fee per order, or $499 a month flat, with guests paying a 5 percent order support fee. Best for owners who want ordering and marketing in one subscription.
 - Custom Next.js site: one-time build, from $450 for a multi-page site or from $1,200 with pickup ordering on my packages, plus low hosting costs. Best for control and long-term cost.
@@ -261,11 +263,11 @@ Toast Websites makes sense when your restaurant already runs on Toast POS and yo
 ### Best for
 Restaurants on Toast, especially those already using Toast Online Ordering, Toast Tables or Toast Catering.
 ### Cost range
-Toast's websites product page links to pricing but does not list a price, and Toast's own pricing guide says websites and online ordering are add-ons billed separately with pricing that varies by business, at the time of writing. Expect a quote from sales.
+At the time of writing, Toast's pricing page lists restaurant POS plans from a $0 a month Starter Kit on pay as you go processing and a Point of Sale plan from $69 a month, with processing rates quoted per business. Websites are not in the base POS plan: they sit in the Digital Storefront Pro suite, with no price listed, and Toast's support docs say that suite must be on your location before you can buy Toast Websites. Toast markets its online ordering as commission free, but its pricing page notes that fees may apply, and a Toast FAQ describes a $0.99 per order guest fee for a limited group of invited merchants. Expect a quote from sales and ask for every per order fee in writing.
 ### Pros
 - Menu and ordering sync with the POS in real time, so an 86'd item disappears online too.
 - Pre-built pages for menus, online ordering, loyalty sign-up and gift cards.
-- No-code editing for staff.
+- No-code editing for staff, plus an AI Express Setup that drafts a site for you in the US.
 ### Cons
 - Tied to Toast. If you switch POS, the site goes with it.
 - Templates limit how distinctive the site can look.
@@ -275,7 +277,7 @@ Squarespace makes sense for a restaurant that mainly needs a beautiful, easy-to-
 ### Best for
 Cafes, bars and sit-down restaurants where reservations go through a booking platform and online ordering is light or handled by a POS or delivery app.
 ### Cost range
-At the time of writing, Squarespace lists Basic at $19 a month, Core at $29, Plus at $49 and Advanced at $99 when billed annually, or $25, $39, $65 and $139 billed monthly. Core charges a 3 percent transaction fee on commerce sales, while Plus and above list zero Squarespace transaction fees.
+At the time of writing, Squarespace lists Basic at $19 a month, Core at $29, Plus at $49 and Advanced at $99 when billed annually, or $25, $39, $65 and $139 billed monthly. Basic now charges a 2 percent online store transaction fee, while Core, Plus and Advanced list no fees on online store transactions. Card processing through Squarespace Payments is listed at 2.9 percent plus 30 cents on Basic and Core, 2.7 percent plus 30 cents on Plus and 2.5 percent plus 30 cents on Advanced.
 ### Pros
 - Strong templates and photography-friendly layouts.
 - Easy for an owner or manager to edit hours, menu and photos.
@@ -315,6 +317,17 @@ On my packages, from $450 for a multi-page site with a reservation request or ca
 - POS integration is possible but adds work and cost.
 New York Nook, a Russian restaurant in Hollywood, is a custom site I built with the menu, reservation requests and pickup ordering on the restaurant's own domain, designed phone first so the three main actions sit in the first screen.
 ![The New York Nook site on mobile, with reservation, takeout and menu buttons in the first screen.](/shots/newyorknook-home-mobile.jpg)
+## Is Toast's website builder good enough for a restaurant?
+For a restaurant already running Toast POS that mainly needs a clean menu, hours and online ordering synced to the register, yes, Toast's website builder is good enough; it gets limiting when you want a distinctive brand, custom pages or freedom to leave Toast.
+### What it includes
+According to Toast's product and support pages at the time of writing, Toast Websites is a no code builder with drag and drop editing, brand colors, uploaded fonts and logo, three online ordering layouts, and pre-built pages for ordering, loyalty, gift cards, Toast Tables reservations and catering, each shown only if you subscribe to that product. Menus, prices and hours sync from the POS, multi-location groups get a page per location, you connect your own domain, and there is a built-in cookie banner that holds GA4, Tag Manager and Meta Pixel until a guest consents. You can preview a site for 7 days before buying.
+### Where it falls short
+- It only works with Toast. The site needs the Digital Storefront Pro suite, so switching POS means rebuilding.
+- Design is template based: you choose layouts and style them, but you cannot build a page structure Toast does not offer.
+- Toast's support docs leave accessibility to you, and they do not list detailed SEO settings beyond calling the sites SEO optimized.
+- The price is a quote, which makes a three year comparison harder.
+### Who it fits
+A busy Toast restaurant where staff time matters more than a unique look will be well served. A chef driven room with a strong identity, a catering or events business that needs custom pages, or an owner who might change POS, will outgrow it.
 ## What does each option cost over three years?
 Over three years, subscriptions add up faster than most owners expect.
 These are illustrations using the listed prices at the time of writing, without card processing, domain or photography:
@@ -322,7 +335,7 @@ These are illustrations using the listed prices at the time of writing, without 
 - Owner.com Flex: $8,964 over three years, plus 5 percent of every order.
 - Owner.com Flat: $17,964 over three years.
 - Custom build with pickup ordering: from $1,200 once, plus hosting and occasional paid updates.
-- Toast Websites: depends on your quote, bundled into your Toast contract.
+- Toast Websites: depends on your Digital Storefront Pro quote, bundled into your Toast contract, plus any per order fees you agree to.
 > Put every option on the same three-year sheet, including per-order fees at your real monthly online sales. The cheapest month one is rarely the cheapest year three.
 ## How do menus, reservations and SEO differ between them?
 The four options handle the everyday jobs differently, and the differences show up in how much staff time the site takes.
@@ -332,7 +345,6 @@ Toast pulls the menu from the POS, which is the biggest advantage of staying in 
 Every option can link out to OpenTable, Resy or Tock. Toast has its own Toast Tables product that integrates with Toast Websites. A custom site can add a simple reservation request form that notifies the restaurant and confirms to the guest, which suits smaller rooms that confirm each booking by hand.
 ### SEO and speed
 All four can rank. What matters is real text menus, accurate hours that match your Google Business Profile, a page per important offering such as catering or private events, and a fast mobile load. Platforms give you good defaults with less control. A custom build gives you full control over page titles, structured data and speed, but someone has to set it up properly.
-## Which should I choose for my restaurant?
 ## Which should I choose for my restaurant?
 Choose based on your POS, your order volume and how hands-on you want to be.
 - You run Toast and take a lot of online orders: start with Toast Websites and Toast Online Ordering, since the sync is worth a lot in a busy kitchen.

@@ -984,3 +984,55 @@ Fri 2026-12-25/26 candidates
 - Industry: try storage-facilities, dance-studios (check music-schools, martial-arts-schools); fix pages: kilo-code, google-stitch (verify)
 
 Expansion progress: 220/300
+
+## 2026-12-30 (Wednesday; no Friday 12-25/26 or Monday 12-28 run in this log)
+
+Search Console (data through 12-29)
+- 3 months: clicks 25 (prev 25 on 12-24), impressions 19.5K (prev 19.4K), CTR 0.1%, avg position 24.1 (prev 24.1). Only about 100 new impressions in a week.
+- True last 28 days: clicks 17 (prev 24), impressions 8.15K (prev 13.8K), CTR 0.2%, avg position 31.9 (prev 28.8), 776 queries.
+- Cause: /blog/firebase-security-rules-checklist ("firebase best practices", 3-month pos 8.8) is on/off in Google: high late Nov, a spike 12/5 to 12/8, a small one around 12/17, and near zero impressions since about 12/19 (28-day "firebase best practices" 1,534 imp vs 8,590 over 3 months). The page has not been edited since before 11-28, so this is Google's side (holiday period, ranking test), not a site change. Page left untouched per rules. Other queries stable; top 28-day non-Firebase queries: "ai chatbot for small business" 79, "how much does an mvp cost" 52, "fix ai built app" 37, "stripe adaptive pricing" 33.
+- Pages with clicks (3 months): homepage 6, stripe-usage-based-billing 2, nextjs-image-hostname-not-configured 2, firebase-security-rules-checklist 1 (9,408 imp), online-booking 1, embed-google-reviews 1, stripe-checkout-vs-payment-element 1, toast-vs-squarespace 1 (206 imp, pos 10.2), github-actions-failing 1 (pos 12.4), /fix/gemini-cli 1.
+- Generative AI report (3 months): 534 AI feature impressions (prev 522), 5 clicks (prev 5). Top: toast-vs-squarespace 45, stripe-test-mode 41, firebase-security-rules-checklist 37, stripe-tax-for-saas 31.
+- Sitemaps: /sitemap.xml Success, last read Dec 30, 407 discovered. No resubmit.
+- Page indexing: 384 indexed (prev 374), 35 not indexed: 19 Crawled - currently not indexed, 15 Discovered - currently not indexed, 1 Not found (404). Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" on portfolio-website; AI referral visits cannot be measured until Thomas enables Web Analytics on the project.
+
+Throttle decision: crawled/discovered not indexed went from 24 to 34 (+10) while 17 pages were published 12-24; growth below pages published (previous run it fell). No throttle, full batch.
+
+Published (17 new pages, sources verified 2026-12-30)
+- /blog/google-business-profile-verification (2,196 words, websites) video verification rules, 5-business-day review, postcard timing, service areas
+- /blog/optimize-images-for-website (2,157, websites) WebP/AVIF, srcset, lazy loading, next/image defaults in Next 16 (qualities required, priority deprecated); LACEUP figure
+- /blog/shopify-vs-woocommerce (1,984, websites) comparison incl. custom Next.js; Shopify $39/$105/$399 monthly ($29/$79/$299 yearly), third-party fee 2%/1%/0.6%; WooPayments 2.9% + 30c; LACEUP figure
+- /blog/google-analytics-not-showing-data (2,008, websites) GA4 processing delay, Realtime, consent mode, data filters, @next/third-parties
+- /blog/supabase-email-rate-limit-exceeded (2,191, fix) built-in SMTP 2 per hour, 30 per hour after custom SMTP, Management API trap, over_email_send_rate_limit 429, Resend SMTP
+- /blog/upgrade-to-nextjs-16 (2,198, fix) Node 20.9 minimum, codemod, async request APIs, middleware to proxy, Turbopack default, next/image changes
+- /blog/lovable-security-scan (2,068, fix) Quick and Deep scan, severities, Try to fix, Block publishing, limits; Guardian MindCare roles figure
+- /blog/opencode-vs-claude-code (2,082, fix) comparison incl. Codex CLI; OpenCode Go $10 / Go Plus $40; Claude Pro $20 / Max $100 / Ultra $200; ChatGPT Plus $20 / Pro $100 and $200
+- /blog/polar-vs-lemon-squeezy (2,141, saas) comparison incl. Stripe Billing/Managed Payments; Lemon Squeezy closed sign-ups, shuts down 2027-03-31 (pricing page banner, rechecked by me); SQWAD pricing figure
+- /blog/mux-vs-cloudflare-stream (1,828, saas) comparison incl. Bunny Stream; per-minute storage and delivery prices from vendor pricing docs
+- /blog/saas-data-residency (1,736, saas) Supabase/Vercel/Firestore regions, SCCs and EU-US DPF; not legal advice
+- /blog/saas-csv-import (1,815, saas) mapping, validation, background jobs, CSV injection (OWASP), Flatfile/OneSchema
+- /blog/saas-landing-page (1,748, saas) sections, pricing, real proof only (FTC fake reviews rule), Core Web Vitals; 3 SQWAD figures
+- /websites-for/self-storage-facilities (guide 1,298, 6 FAQs) online rentals and move-ins (SiteLink, storEDGE), B&P 21700s lien basics; not legal advice; no claim of building for the trade
+- /websites-for/dance-studios (guide 1,139, 6 FAQs) schedules, registration and tuition (Jackrabbit, Studio Pro), photos of minors and consent, COPPA; Astiglow booking figure as comparable
+- /fix/kilo-code (guide 1,235) Kilo pricing and agent behavior from kilo.ai
+- /fix/google-stitch (guide 1,161) Google Labs Stitch (May 2025 launch, March 2026 redesign), exports; no official price or quota found, kept general
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 4 comparisons), 2 industry, 2 fix pages.
+
+Refresh: /blog/toast-vs-squarespace-vs-custom-restaurant-website (published 2026-11-22; 206 imp, pos 10.2; 45 AI imp; "toast website builder" pos 18.6): new section "Is Toast's website builder good enough for a restaurant?" (includes, limits, who it fits), description retargeted to "toast website builder", Toast figures updated (Websites unpriced and requires Digital Storefront Pro; POS Starter Kit $0, Point of Sale from $69; ordering "fees may apply"), Squarespace fees corrected (Basic 2% online store fee, Core and up 0%; card rates 2.9%/2.7%/2.5%), duplicate H2 removed, new FAQ, sources updated. updated 2026-12-30. Body 2,314 words. Owner.com US prices not rechecked (fetch not approved).
+Optimization pass: Wednesday, skipped. Fix queue still open: /fix/lovable cost block, therapy-practices pricing and checklist, LA section in small-business website cost post.
+
+AI visibility (panel B due): NOT run. The built-in browser went offline (desktop app not connected) after the Search Console check; retried once. No dashboard rows written. Run panel B Friday 1-1 or next Wednesday.
+- 28-day dashboard (existing rows): 31 rows since 12-02, named 0; 14-day rate 0% (0/20). Most cited where not named: reddit.com 9, youtube.com 8, upwork.com 5, fiverr.com 4, scopenine.com 3. Named most instead: Upwork 7, Fiverr 5, AppStuck 3.
+- Mention action: answer the Supabase GitHub discussion "Email rate limit exceeded? #15880" (github.com/orgs/supabase/discussions/15880), which ranks first for the error, with the custom SMTP fix and the 2-per-hour Management API trap, linking the new post.
+
+Technical checks: see verify line.
+
+### Topic backlog additions
+Fri 2027-01-01 / Mon 01-04 candidates (final 63 pages)
+- Websites: website-for-a-new-llc?, google-maps-pin-wrong-location (check gbp posts), website-hosting-renewal-price-increase (verify demand), squarespace-domain-to-vercel? (check godaddy post)
+- Fix: nextjs-cache-components-migration (check upgrade-to-nextjs-16 overlap first), lovable-supabase-migration-failed?, bolt-token-limit-reached?, replit-agent-stuck?
+- SaaS: clerk-organizations-vs-custom-teams? (check team-accounts), saas-audit-trail exists; saas-search-filters, saas-usage-dashboard-for-customers, paddle-vs-stripe-managed-payments (comparison; check polar post)
+- Industry: try tile-and-flooring-contractors, music-schools exists; fix pages: verify more active builders (e.g. Firebase Studio exists; check Lovable competitors launched in Dec)
+
+Expansion progress: 237/300
