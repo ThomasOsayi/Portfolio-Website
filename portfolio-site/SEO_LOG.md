@@ -1026,7 +1026,8 @@ AI visibility (panel B due): NOT run. The built-in browser went offline (desktop
 - 28-day dashboard (existing rows): 31 rows since 12-02, named 0; 14-day rate 0% (0/20). Most cited where not named: reddit.com 9, youtube.com 8, upwork.com 5, fiverr.com 4, scopenine.com 3. Named most instead: Upwork 7, Fiverr 5, AppStuck 3.
 - Mention action: answer the Supabase GitHub discussion "Email rate limit exceeded? #15880" (github.com/orgs/supabase/discussions/15880), which ranks first for the error, with the custom SMTP fix and the 2-per-hour Management API trap, linking the new post.
 
-Technical checks: see verify line.
+Technical checks (after deploy): /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only); no AI crawler blocked. All 17 new URLs return 200 and are in /sitemap.xml and /llms.txt; refreshed Toast post lastmod 2026-12-30.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error; check.mjs ok on all 5 new files and posts-01.ts; no duplicate slugs; no dashes; all image paths exist.
 
 ### Topic backlog additions
 Fri 2027-01-01 / Mon 01-04 candidates (final 63 pages)
