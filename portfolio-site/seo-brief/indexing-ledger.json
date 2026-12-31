@@ -2479,15 +2479,102 @@
       "requested": [],
       "status": "indexed",
       "checked": "2026-12-29"
+    },
+    "https://thomasosayi.com/blog/google-business-profile-verification": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/optimize-images-for-website": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/google-analytics-not-showing-data": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/supabase-email-rate-limit-exceeded": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/upgrade-to-nextjs-16": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/lovable-security-scan": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/opencode-vs-claude-code": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/polar-vs-lemon-squeezy": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/mux-vs-cloudflare-stream": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/saas-data-residency": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/saas-csv-import": {
+      "requested": [
+        "2026-12-30"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/shopify-vs-woocommerce": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
+    },
+    "https://thomasosayi.com/blog/saas-landing-page": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2026-12-30"
     }
   },
   "report": {
-    "date": "2026-12-29",
-    "indexed": 374,
-    "not_indexed": 28,
+    "date": "2026-12-30",
+    "indexed": 384,
+    "not_indexed": 35,
     "reasons": {
-      "Crawled - currently not indexed": 18,
-      "Discovered - currently not indexed": 9,
+      "Crawled - currently not indexed": 19,
+      "Discovered - currently not indexed": 15,
       "Not found (404)": 1
     }
   },
