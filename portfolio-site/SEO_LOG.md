@@ -1037,3 +1037,55 @@ Fri 2027-01-01 / Mon 01-04 candidates (final 63 pages)
 - Industry: try tile-and-flooring-contractors, music-schools exists; fix pages: verify more active builders (e.g. Firebase Studio exists; check Lovable competitors launched in Dec)
 
 Expansion progress: 237/300
+
+## 2027-01-01 (Friday)
+
+Search Console (data through 12-30)
+- True last 28 days: clicks 16 (prev 17), impressions 6.87K (prev 8.15K), CTR 0.2%, avg position 34.6 (prev 31.9), 759 queries. "firebase best practices" 709 imp in 28 days (page pos 20.5 over 28 days, 1,013 imp); still Google-side volatility around the holidays, page untouched.
+- Top non-Firebase queries: "ai chatbot for small business" 79, "ai chatbot for business website" 53, "fix ai built app" 36, "how much does an mvp cost" 36, "stripe adaptive pricing" 33, "stripe payment element" 32.
+- Pages with clicks (28 days): homepage 5 (pos 4.0), nextjs-image-hostname-not-configured 2, stripe-usage-based-billing 1, stripe-checkout-vs-payment-element 1, embed-google-reviews 1, github-actions-failing 1 (pos 13.2), /fix/gemini-cli 1, shopify-app-vs-standalone-saas 1, stripe-idempotency-keys 1, replit-database 1.
+- Generative AI report (3 months): 534 impressions, 5 clicks (unchanged; data still through 12-30).
+- Sitemaps: /sitemap.xml Success, last read Dec 31, 424 discovered. No resubmit.
+- Page indexing: 384 indexed, 35 not indexed (19 crawled, 15 discovered, 1 404), unchanged since 12-30. Manual actions: none. Security issues: none.
+- Vercel Web Analytics: still "Web Analytics not found" on portfolio-website; AI referral traffic cannot be measured.
+
+Throttle decision: not-indexed count flat (34 crawled/discovered) vs 17 pages published 12-30. No throttle, full batch.
+
+Published (17 new pages, third-party facts verified 2027-01-01 by writers against sources listed in each page)
+- /blog/google-maps-wrong-business-location (2,187, websites) GBP pin adjust path, suggested edits (4-day owner window), LocalBusiness schema geo; Artistic Printing figure
+- /blog/wix-vs-godaddy (2,039, websites) comparison incl. custom site; Wix Light/Core/Business/Business Elite from Wix's plans explainer (updated 12-16); GoDaddy from its own builder pages; Astiglow figure
+- /blog/web-hosting-renewal-price-increase (1,998, websites) Hostinger and Bluehost intro vs renewal prices from their pricing pages; Bluehost add-on renewals
+- /blog/switch-web-hosts-without-downtime (1,913, websites) TTL lowering (Cloudflare docs), email MX cutover
+- /blog/bolt-tokens-running-out (1,888, fix) Bolt free 300K/day 1M/month, Pro $25 10M, rollover rules from support.bolt.new
+- /blog/ai-coding-agent-stuck-in-a-loop (1,793, fix) Claude Code checkpoints, Replit rollbacks, Lovable history
+- /blog/lovable-vs-bubble (1,841, fix) comparison incl. custom code; Bubble plans and workload units from Bubble manual; Lovable plans from docs
+- /blog/agents-md-vs-claude-md-vs-cursor-rules (1,839, fix) comparison; agents.md, Claude Code memory docs, Cursor (Grok Build) rules docs
+- /blog/saas-usage-dashboard (2,160, saas) Stripe meter event summaries, 35-day backdating; SQWAD pricing figure
+- /blog/soc-2-for-startups (1,723, saas) AICPA TSC, Type I vs II; not legal or audit advice
+- /blog/custom-domains-for-saas-customers (1,759, saas) Vercel multi-tenant domains limits and API rate limits
+- /blog/clerk-vs-workos (1,756, saas) comparison incl. Better Auth; Clerk pricing explainer (12-15), WorkOS AuthKit and per-connection pricing
+- /blog/react-native-vs-flutter (1,776, saas) comparison incl. PWA; Expo SDK 58 / 59 beta, Flutter 3.50; NOM figure
+- /websites-for/tile-and-flooring-contractors (guide 1,211, 6 FAQs) CSLB C-54 and C-15, B&P 7030.5, minor work $1,000 (AB 2622); Artistic Printing figures as comparable; not legal advice
+- /websites-for/tree-service-companies (guide 1,161, 6 FAQs) CSLB C-49 Tree and Palm (replaced D-49, 2024), ISA certification, City of LA protected trees; not legal advice
+- /fix/flutterflow (guide 1,115) FlutterFlow plans and code export tiers from flutterflow.io/pricing
+- /fix/adalo (guide 1,152) Adalo plans, custom action limits, no documented full code export
+Mix: 13 posts (4 websites, 4 fix, 5 SaaS; 5 comparisons), 2 industry, 2 fix pages.
+Writer notes: some vendor pricing pages (bolt.new/pricing, lovable.dev/pricing, bubble.io/pricing, clerk.com/pricing, workos.com/pricing, wix.com/plans) could not be fetched; writers used the vendors' own docs/explainer pages instead and said so where relevant.
+
+Refresh: /blog/stripe-tax-for-saas (published 11-27ish; 158 imp, pos 9.8, 31 AI imp; query "can stripe tax register my company ... how long does the registration take?"): new section "Can Stripe register my company in the states where I crossed nexus, and how long does it take?" (Register for me needs Tax Complete, remote sellers only, 30 days or less, 60 in Dec to Feb, state fees, filing separate, late registration paths), pricing rechecked on stripe.com/tax/pricing (unchanged), new source, FAQ and takeaway updated, description retargeted, trimmed to 2,199 words. updated 2027-01-01.
+Optimization pass (Friday): /blog/online-booking-for-small-business-websites (254 imp 3 months, pos 21; top queries "custom booking site" 40, "custom booking website" 35): title and description retargeted to "custom booking website", keyword added, intro and H2 "When is a custom booking website worth building?" with direct answer. updated left at 12-18 (small change).
+Fix queue: /fix/lovable cost block already present in the guide (three packages with days in the opening section); removed from queue. Still queued: therapy-practices pricing and checklist; LA section in small-business website cost post.
+
+AI visibility: Friday, not run (panel B was missed 12-30). Run panel B Wednesday 01-06.
+
+Technical checks: see verify line.
+Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error; check.mjs ok on all 5 new files and the 2 changed files (firebase-security-rules-checklist pre-existing bold flag untouched); no duplicate slugs; no dashes; all image paths exist.
+
+### Topic backlog additions
+Mon 2027-01-04 candidates (final 46 pages; at 17 per run this takes Monday, Wednesday and a short Friday)
+- Websites: website-for-a-new-llc? (check new-business-website-launch-checklist), squarespace-vs-hostinger?, google-business-profile-photos?, local-service-ads-vs-google-ads (verify demand)
+- Fix: lovable-supabase-migration-failed?, replit-agent-checkpoints?, cursor-to-grok-build-migration? (check the Cursor comparison refresh), ai-app-api-costs-too-high?
+- SaaS: paddle-vs-stripe-managed-payments skipped (Polar post covers Managed Payments as a secondary keyword); saas-search-filters? (check postgres full text search post), saas-trial-length?, saas-invoicing-and-receipts?
+- Industry: try window-and-door-installers, septic-services; fix pages: softr, glide (verify current plans)
+
+Expansion progress: 254/300

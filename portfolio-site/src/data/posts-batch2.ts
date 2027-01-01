@@ -1076,11 +1076,11 @@ An accessible website is one every customer can read, navigate and book through.
   },
   {
     slug: 'online-booking-for-small-business-websites',
-    title: 'Online booking for your website: embed a tool or build a custom booking site?',
-    description: 'How to add online booking to a small business website: scheduling links, embedded tools like Square Appointments or Calendly, or a custom booking site, with current costs.',
+    title: 'Custom booking website or embedded booking tool? How to add online booking to a small business site',
+    description: 'Custom booking website vs an embedded tool like Square Appointments or Calendly: when each fits a small business, what a custom build must handle, and what each costs.',
     date: d,
     updated: '2026-12-18',
-    keywords: ['online booking website', 'add booking to website', 'appointment booking small business', 'custom booking system'],
+    keywords: ['online booking website', 'custom booking website', 'add booking to website', 'appointment booking small business', 'custom booking system'],
     service: 'nextjs-website-development',
     shortAnswer: 'Most small businesses should embed the booking tool they already use, because it handles calendars, reminders and payments. Build custom booking only when your rules are unusual, such as multi-resource scheduling, complex pricing or a booking flow that is part of your product.',
     faqs: [
@@ -1107,7 +1107,7 @@ An accessible website is one every customer can read, navigate and book through.
     ],
     body: `Online booking is one of the most useful things a service business can add to its website. A client who can pick a time at 11pm, without waiting for you to answer the phone, is a client who books with you and not with the next search result.
 
-There are three ways to do it: a request form, an embedded booking tool, or a booking system built into the site. I have built all three for clients, and the right one depends less on budget than on how complicated your scheduling rules are.
+There are three ways to do it: a request form, an embedded booking tool, or a custom booking website where the scheduling is built into the site itself. I have built all three for clients, and the right one depends less on budget than on how complicated your scheduling rules are.
 
 ## What are the options for adding online booking to a website?
 There are three levels, and each one trades cost against how much work it takes off your hands.
@@ -1158,8 +1158,8 @@ What I do on a Next.js site:
 - Show a plain "Book by phone" link next to it, in case the script is blocked or fails
 > Open your booking page on a phone using mobile data, not office wifi. If the calendar takes more than a few seconds to appear, many first-time visitors will never see it.
 
-## When does a custom booking system make sense?
-Build custom when a booking depends on rules that standard tools cannot hold, or when booking is the product you sell.
+## When is a custom booking website worth building?
+A custom booking website is worth it when a booking depends on rules that standard tools cannot hold, or when booking is the product you sell; for everything else, an embedded tool is cheaper and already solved.
 Signs you are there:
 - One booking needs several things free at once, such as a room, a staff member and a piece of equipment
 - Price depends on many options: size, add-ons, travel distance, time of week

@@ -102,20 +102,21 @@ Sending webhooks is easy to start and easy to get wrong. Treat events as a publi
   {
     slug: 'stripe-tax-for-saas',
     title: 'Stripe Tax for SaaS: when you must collect sales tax, what it costs, and what it will not do',
-    description: 'Stripe Tax for SaaS explained: when a US SaaS must collect sales tax, economic nexus basics, state taxability, current Stripe Tax pricing, and what is still on you.',
+    description: 'Stripe Tax for SaaS: when a US SaaS must collect sales tax, whether Stripe can register you in nexus states and how long it takes, current pricing, and what is on you.',
     date: d,
-    keywords: ['Stripe Tax for SaaS', 'Stripe Tax pricing', 'SaaS sales tax economic nexus', 'is SaaS taxable by state', 'merchant of record vs Stripe Tax'],
+    updated: '2027-01-01',
+    keywords: ['Stripe Tax for SaaS', 'Stripe Tax pricing', 'SaaS sales tax economic nexus', 'is SaaS taxable by state', 'merchant of record vs Stripe Tax', 'Stripe Tax register for me'],
     service: 'saas-mvp-development',
     shortAnswer: 'A US SaaS has to collect sales tax in a state only when it has nexus there (physical presence or crossing that state\'s economic nexus threshold) and the state taxes SaaS. Stripe Tax calculates and collects the right tax on Stripe invoices and checkouts once you add a registration, but registering with each state, and filing unless you pay for a filing plan, stays your job.',
     takeaways: [
       'Sales tax for SaaS depends on two separate questions: do you have nexus in the state, and does that state tax SaaS at all.',
       'Since the 2018 Supreme Court decision in South Dakota v. Wayfair, states can require out-of-state sellers to collect tax once they cross an economic threshold, even with no physical presence.',
       'At the time of writing, Stripe Tax Basic costs 0.5% per transaction on no-code integrations and 50 cents per transaction through the API, charged only where you are registered.',
-      'Stripe Tax only collects tax in places where you have added a registration, and its threshold alerts do not register you.',
+      'Stripe Tax only collects tax in places where you have added a registration, and its threshold alerts do not register you; the Register for me service that files registrations for you comes only with Tax Complete.',
       'A Merchant of Record such as Paddle becomes the legal seller and handles tax for you, at a higher fee of 5% plus 50 cents per transaction at the time of writing.',
     ],
     faqs: [
-      { q: 'Does Stripe Tax register my business with states?', a: 'Stripe Tax Basic does not; it calculates and collects once you add a registration you already hold, while the Tax Complete plans include a set number of registrations and filings per year.' },
+      { q: 'Does Stripe Tax register my business with states?', a: 'Stripe Tax Basic does not; with a Tax Complete plan, Stripe\'s Register for me service can prepare and submit US registrations for eligible remote sellers, which Stripe says typically takes 30 days or less, or up to 60 days in December through February.' },
       { q: 'Is SaaS taxable in every US state?', a: 'No, SaaS taxability varies by state, and according to Stripe\'s guide about 25 states tax SaaS, with several more taxing it when the software is downloaded.' },
       { q: 'How much does Stripe Tax cost?', a: 'At the time of writing, pay-as-you-go Stripe Tax Basic is 0.5% per transaction for Billing, Checkout, Invoicing and Payment Links, or 50 cents per API transaction, and Tax Complete subscriptions start at $90 a month on a one-year contract.' },
       { q: 'When do I need to start collecting sales tax as a new SaaS?', a: 'Usually in your home state if it taxes SaaS, and in other states once your sales there cross their economic nexus threshold, so check with a tax professional before you launch paid plans.' },
@@ -124,31 +125,29 @@ Sending webhooks is easy to start and easy to get wrong. Treat events as a publi
     sources: [
       { title: 'Stripe Tax pricing', publisher: 'Stripe', url: 'https://stripe.com/tax/pricing' },
       { title: 'Monitor your obligations', publisher: 'Stripe Docs', url: 'https://docs.stripe.com/tax/monitoring' },
+      { title: 'Use Stripe to register for sales tax (United States)', publisher: 'Stripe Docs', url: 'https://docs.stripe.com/tax/use-stripe-to-register/united-states' },
       { title: 'Introduction to SaaS taxability in the US', publisher: 'Stripe', url: 'https://stripe.com/guides/introduction-to-saas-taxability-in-the-us' },
       { title: 'South Dakota v. Wayfair, Inc., 585 U.S. (2018)', publisher: 'Justia', url: 'https://law.justia.com/cases/federal/us/585/17-494' },
       { title: 'Paddle pricing', publisher: 'Paddle', url: 'https://paddle.com/pricing' },
     ],
     body: `Most founders I build SaaS products for set up Stripe, launch a $29 or $49 plan, and only think about sales tax when a customer in another state asks why their invoice has no tax line, or when Stripe sends an email about a threshold. By then you may have months of sales to untangle. Sales tax for software is not hard to understand, but it is spread across 50 different sets of rules, and the tools only solve part of it.
-This is general information from a developer who wires up Stripe Billing, not tax or legal advice. Rules change and depend on your facts, so confirm your situation with a CPA or sales tax specialist. What I can do is explain how the pieces fit, what Stripe Tax actually does and costs at the time of writing (checked December 4, 2026), and where the work that software cannot do still lands on you.
+This is general information from a developer who wires up Stripe Billing, not tax or legal advice. Rules change and depend on your facts, so confirm your situation with a CPA or sales tax specialist. What I can do is explain how the pieces fit, what Stripe Tax actually does and costs at the time of writing (first checked December 4, 2026 and rechecked January 1, 2027), and where the work that software cannot do still lands on you.
 ## Does a US SaaS have to collect sales tax at all?
 Only in states where you have nexus and where SaaS is taxable; if either is missing, you generally do not collect tax there.
-Nexus is the connection to a state that lets it require you to collect its tax. There are two main kinds. Physical presence nexus comes from having an office, employees or property in a state, so your home state is usually the first place you need to look. Economic nexus comes from sales volume alone.
-Taxability is the second question. Even with nexus, you only collect if that state taxes the thing you sell. States treat SaaS very differently: some tax it as a digital product or software, some as a service, and some not at all. A few tax it at different rates for business and personal use.
+Nexus is the connection to a state that lets it require you to collect its tax. Physical presence nexus comes from having an office, employees or property in a state, so your home state is usually the first place you need to look. Economic nexus comes from sales volume alone.
+Taxability is the second question. Even with nexus, you only collect if that state taxes the thing you sell. States treat SaaS very differently: some tax it as a digital product or software, some as a service, and some not at all.
 So for each state the question is a small grid:
 - Nexus and taxable: register, collect and file.
 - Nexus but not taxable: usually nothing to collect, though some states still want a registration or returns.
 - Taxable but no nexus: nothing to collect yet, but watch your sales there.
 - Neither: ignore for now.
-Most early SaaS products end up in the first box for their home state, if it taxes SaaS, and in the third box for most others until they grow.
 ## What is economic nexus, in plain terms?
 Economic nexus means a state can require you to collect its sales tax once your sales into that state cross a threshold it sets, even if you have never set foot there.
 This comes from South Dakota v. Wayfair, the 2018 Supreme Court case that ended the old rule requiring physical presence. Since then, states with a sales tax have adopted their own thresholds. They are usually a dollar amount of sales into the state over a period, sometimes combined with or replaced by a number of transactions, and each state picks its own measurement window.
-Stripe's documentation on threshold monitoring lists the windows it supports: previous or current calendar year, previous calendar year, rolling four quarters, and rolling 12 months. It also points out that some states, including Arizona, Indiana and North Carolina, count nontaxable sales toward the threshold, which can mean filing zero returns even when no tax is due.
 The practical takeaway is that you should track sales by customer state from your first paid invoice. That requires collecting at least a country and state or a US postal code. Stripe's own docs say that a country alone is not enough to attribute a US sale to a state, so those sales land in an unattributed bucket that tells you nothing.
 ## Is SaaS taxable in every state?
 No, and this is where SaaS differs from selling physical products, because whether software as a service is taxable at all varies from state to state.
 Stripe's guide to SaaS taxability says 25 states tax SaaS, and seven more tax it if customers have to download the software. It gives two useful examples of why the answers differ: Hawaii taxes SaaS because it taxes services broadly, and Washington taxes it because it treats it like tangible software. States that do not tax services in general are less likely to tax SaaS.
-On top of state rules, some cities and counties have their own rates and rules, and the line between a taxable digital product and a nontaxable service can depend on what your product actually does. A pure software subscription, a subscription bundled with human support, and a data or information service can be taxed differently in the same state.
 That is why Stripe Tax asks you to choose a product tax code for each product. The code tells it what you sell, and it applies each jurisdiction's rules to that code. Pick the code that genuinely describes your product, and if you sell a bundle, ask a professional how to classify it.
 > Do not guess a tax code just to make a tax line go away. A wrong code is worse than none, because it creates a record that you knowingly classified the product.
 ## How does Stripe Tax actually work?
@@ -158,9 +157,8 @@ The setup, in the order I do it on a Stripe Billing integration:
 - Set each price as tax exclusive (tax added on top) or tax inclusive (tax included in the price). Most US SaaS uses exclusive.
 - Add each registration you hold under Tax, Locations. Without a registration, Stripe calculates zero for that state.
 - Turn on automatic tax for Checkout Sessions and for subscriptions, and collect a billing address (at least postal code for US customers).
-- Let customers update their address in the customer portal, since a wrong address means wrong tax.
 - Test in a sandbox with addresses in a few states, then check the tax lines on the resulting invoices.
-Stripe Tax also runs threshold monitoring in the background. It tracks your Stripe-processed sales by customer location, compares them to each state threshold, and can email you when you reach about 90% of a monetary threshold and when you exceed one. The docs are clear that these alerts only indicate potential obligations and that confirming registration requirements is up to you.
+Stripe Tax also emails threshold alerts as your sales in a state approach and cross its threshold, but the docs are clear that these alerts only indicate potential obligations.
 ## What does Stripe Tax cost at the time of writing?
 At the time of writing, pay-as-you-go Stripe Tax Basic costs 0.5% per transaction for no-code integrations, or 50 cents per transaction through the API, charged only on transactions where you are registered to collect.
 There are two families of pricing on Stripe's Tax pricing page.
@@ -186,14 +184,28 @@ The list I give founders:
 - Download Stripe Tax reports each period and reconcile them with your filings.
 - Look back at past sales when you first cross a threshold, since some states want tax from the date you crossed.
 You can file yourself, hire a firm, use Stripe Tax Complete or a partner filing service, but someone has to own it.
+## Can Stripe register my company in the states where I crossed nexus, and how long does it take?
+Yes, if you are on a Tax Complete plan and count as an eligible remote seller: Stripe's Register for me service prepares and submits the US state registration for you, and Stripe says it typically takes 30 days or less, or 60 days or less in the busy months of December through February.
+### Who can use it
+- You need a Tax Complete subscription. Registrations are not part of pay-as-you-go Tax Basic.
+- You must be a remote, out-of-state seller with no physical presence in that state. An office, employees, contractors, inventory or even trade show attendance can count as presence, so your home state usually has to be registered another way.
+- You need a US bank account in states that charge a fee or ask for banking details.
+### What the process looks like
+- In the Dashboard, open Tax, then the Needs attention tab or Locations, choose Add registration for the state and select Register for me.
+- Have your EIN, business address, owner and representative details, and state extras such as prior year sales and the effective date you want.
+- Pay any state fee; Stripe lists a handful of states that charge one, such as Connecticut at 100 dollars.
+- When the registration is done, Stripe adds it to your Dashboard with the right effective date, and collection starts on that date, or immediately if the date is already in the past.
+### What it does not do
+Register for me ends once you are registered. It does not prepare or file returns or send tax to the state, so you still choose automated filing with Stripe, a filing partner or filing yourself. If you are already late, Stripe's docs describe two paths: register now with a past effective date and catch up on returns, or work with a tax advisor on a voluntary disclosure agreement. That choice is one for your accountant, not your developer.
+> Many states expect you to register from the date you crossed the threshold, and Stripe's docs list each state's grace period. Start the registration the week the alert arrives, not at the end of the quarter.
 ## Should I use a Merchant of Record instead?
 A Merchant of Record makes sense if you want to avoid registering anywhere, because the MoR is legally the seller and handles sales tax, VAT and filings, in exchange for a higher fee and less billing control.
 With Paddle, for example, the pricing page lists 5% plus 50 cents per checkout transaction at the time of writing, and says Paddle collects the correct tax, tracks filing deadlines and files returns. Compare that with Stripe's standard processing fee plus 0.5% for Stripe Tax Basic and whatever you pay for filing help. On a $49 plan, the MoR costs a few dollars more per sale, but you never register in a state or a foreign country.
-The trade-offs are real. Your customer sees the MoR on their card statement and receipt. You work within their checkout, subscription and refund rules. Moving off an MoR later means moving subscriptions and payment details, which takes planning. I compared the options in more depth in "Stripe vs Paddle vs Lemon Squeezy for SaaS billing: fees, tax and who should use what".
+I compared the options in more depth in "Stripe vs Paddle vs Lemon Squeezy for SaaS billing: fees, tax and who should use what".
 My rule of thumb: if most customers are US businesses and you are comfortable registering where you have nexus, Stripe with Stripe Tax is cheaper and more flexible. If you sell to consumers in many countries from day one, an MoR saves a lot of paperwork.
 ## When should I set this up, and what does it cost to build?
 Set up Stripe Tax when you launch paid plans, even if you are registered only in your home state, because collecting addresses and tax codes from day one makes every later decision easier.
-The engineering part is small. On a Stripe Billing build it is mostly configuration plus a few code changes: collect a billing address at checkout, enable automatic tax on Checkout Sessions and subscriptions, show tax lines in your own invoice emails or receipts, and let customers fix their address in the portal. If your app shows prices, decide whether you display them before tax or with an estimate. For an app already on Stripe, this is usually under a day of work, plus testing.
+The engineering part is small. On a Stripe Billing build it is mostly configuration plus a few code changes: collect a billing address at checkout, enable automatic tax on Checkout Sessions and subscriptions, show tax lines in your own invoice emails or receipts, and let customers fix their address in the portal. For an app already on Stripe, this is usually under a day of work, plus testing.
 I include Stripe Billing in the SaaS MVP package from $1,200 over about 21 days, and turning on Stripe Tax properly is part of setting up payments. The tax decisions themselves (which states, which code, when to register) belong with your accountant. I build what they decide. If you want a broader look at billing setup first, "Setting up Stripe subscriptions for a SaaS MVP: what you actually need" covers the rest of the flow.
 ## The bottom line
 Stripe Tax for SaaS is a good calculation and collection engine at a fair price, 0.5% per transaction on no-code integrations at the time of writing, but it is not a tax department. It only collects where you have told it you are registered, and registering, filing and paying are still yours unless you buy a plan or service that covers them. Work out where you have nexus, check whether those states tax SaaS, collect addresses from your first invoice, and get a professional to confirm your plan. If you would rather never register anywhere, pay the higher fee for a Merchant of Record instead.`,
