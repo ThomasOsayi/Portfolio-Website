@@ -2133,10 +2133,11 @@
     },
     "https://thomasosayi.com/websites-for/pool-service-companies": {
       "requested": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-31"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     "https://thomasosayi.com/websites-for/dog-trainers": {
       "requested": [
@@ -2168,17 +2169,19 @@
     },
     "https://thomasosayi.com/websites-for/translation-and-interpreting-services": {
       "requested": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-31"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     "https://thomasosayi.com/websites-for/notaries-and-apostille-services": {
       "requested": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-31"
       ],
       "status": "not_indexed",
-      "checked": "2026-12-24"
+      "checked": "2026-12-31"
     },
     "https://thomasosayi.com/websites-for/painting-contractors": {
       "requested": [
@@ -2558,18 +2561,50 @@
       "checked": "2026-12-30"
     },
     "https://thomasosayi.com/blog/shopify-vs-woocommerce": {
-      "requested": [],
+      "requested": [
+        "2026-12-31"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     "https://thomasosayi.com/blog/saas-landing-page": {
-      "requested": [],
+      "requested": [
+        "2026-12-31"
+      ],
       "status": "not_indexed",
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
+    },
+    "https://thomasosayi.com/websites-for/self-storage-facilities": {
+      "requested": [
+        "2026-12-31"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-31"
+    },
+    "https://thomasosayi.com/websites-for/dance-studios": {
+      "requested": [
+        "2026-12-31"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-31"
+    },
+    "https://thomasosayi.com/fix/kilo-code": {
+      "requested": [
+        "2026-12-31"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-31"
+    },
+    "https://thomasosayi.com/fix/google-stitch": {
+      "requested": [
+        "2026-12-31"
+      ],
+      "status": "not_indexed",
+      "checked": "2026-12-31"
     }
   },
   "report": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "indexed": 384,
     "not_indexed": 35,
     "reasons": {
