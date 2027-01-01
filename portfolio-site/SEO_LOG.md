@@ -1078,7 +1078,7 @@ Fix queue: /fix/lovable cost block already present in the guide (three packages 
 
 AI visibility: Friday, not run (panel B was missed 12-30). Run panel B Wednesday 01-06.
 
-Technical checks: see verify line.
+Technical checks (after deploy): /llms.txt 200, /robots.txt 200 (User-Agent * Allow /, disallows /admin and /api/ only); no AI crawler blocked. All 17 new URLs return 200 and are in /sitemap.xml and /llms.txt; stripe-tax-for-saas lastmod 2027-01-01.
 Verify: tsc and next build pass; eslint shows only the pre-existing Studio.tsx error; check.mjs ok on all 5 new files and the 2 changed files (firebase-security-rules-checklist pre-existing bold flag untouched); no duplicate slugs; no dashes; all image paths exist.
 
 ### Topic backlog additions
