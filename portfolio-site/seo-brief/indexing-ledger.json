@@ -2601,10 +2601,15 @@
       ],
       "status": "not_indexed",
       "checked": "2026-12-31"
+    },
+    "https://thomasosayi.com/blog/agents-md-vs-claude-md-vs-cursor-rules": {
+      "requested": [],
+      "status": "not_indexed",
+      "checked": "2027-01-01"
     }
   },
   "report": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "indexed": 384,
     "not_indexed": 35,
     "reasons": {
